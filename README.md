@@ -1,9 +1,10 @@
 # JKT48 Live History
 
-Total: **23988 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 23.59 WIB
+Total: **23989 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 00.04 WIB
 
 | No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |
 |---:|---|:---:|---|---|---|---:|
+| 23989 | IDN | <img src="https://cdn.idn.app/livestream/65137dbe7a47ef104f62a988df6be980.webp" width="48" alt="Giaa"> | Giaa | p | 07/12/2026 22.57 WIB | 1656 |
 | 23988 | IDN | <img src="https://cdn.idn.app/livestream/dd0c3100795700c1352799e6fd0dde66.webp" width="48" alt="Nayla"> | Nayla | ないら | 07/12/2026 22.17 WIB | 4236 |
 | 23987 | IDN | <img src="https://cdn.idn.app/livestream/4ad54d2625d7eff00f1140721c70b292.webp" width="48" alt="Rilly"> | Rilly | Sma MIMS | 07/12/2026 22.26 WIB | 3491 |
 | 23986 | IDN | <img src="https://cdn.idn.app/livestream/9557ea1f8905adff1ce62d37d4f7bf34.webp" width="48" alt="Jemima"> | Jemima | Ayo ngobrol bareng! | 07/12/2026 22.24 WIB | 4788 |
