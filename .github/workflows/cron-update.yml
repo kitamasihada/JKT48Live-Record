@@ -2,12 +2,16 @@ name: Sync NONTON 48 Live History
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
 
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: sync-history
+  cancel-in-progress: false
 
 jobs:
   sync-history:
