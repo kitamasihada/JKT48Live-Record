@@ -36,6 +36,6 @@ jobs:
         with:
           commit_message: "sync live history from NONTON 48"
           branch: main
-          file_pattern: README.md data/recent.json
+          file_pattern: README.md data/
           commit_user_name: "github-actions"
           commit_user_email: "github-actions@github.com"
