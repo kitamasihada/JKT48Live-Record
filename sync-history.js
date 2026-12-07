@@ -4,6 +4,7 @@ const path = require("node:path");
 const API_URL = process.env.NONTON48_RECENTS_API;
 const PER_PAGE = 100;
 const MAX_PAGES = 10000;
+const PAGE_DELAY_MS = 350;
 
 function markdown(value) {
   return String(value ?? "-")
@@ -38,8 +39,9 @@ async function main() {
     endpoint.searchParams.set("page", String(page));
     endpoint.searchParams.set("perpage", String(PER_PAGE));
     endpoint.searchParams.set("raw", "1");
+    endpoint.searchParams.set("order", "1");
 
-    console.log("Fetching history page " + page);
+    console.log("Fetching oldest-first history page " + page);
     const response = await fetch(endpoint, {
       headers: { accept: "application/json", "user-agent": "JKT48Live-Record GitHub Action" },
     });
@@ -63,6 +65,7 @@ async function main() {
     if (page === MAX_PAGES) {
       throw new Error("Reached MAX_PAGES; refusing to silently truncate history");
     }
+    await new Promise((resolve) => setTimeout(resolve, PAGE_DELAY_MS));
   }
 
   all.sort((a, b) => new Date(b.created_at || b.live_info?.date?.end || 0) -
