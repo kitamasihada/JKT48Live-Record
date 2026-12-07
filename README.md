@@ -1,9 +1,12 @@
 # JKT48 Live History
 
-Total: **23982 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 22.10 WIB
+Total: **23985 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 22.38 WIB
 
 | No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |
 |---:|---|:---:|---|---|---|---:|
+| 23985 | IDN | <img src="https://cdn.idn.app/livestream/f8dfb136d5a6f9c39775baf4cf0cb7f4.webp" width="48" alt="Olla"> | Olla | Ayo ngobrol bareng! | 07/12/2026 20.57 WIB | 9873 |
+| 23984 | IDN | <img src="https://cdn.idn.app/livestream/9e0253fb7040f57111ba51766b8b7630.webp" width="48" alt="Michie"> | Michie | mMAKAN TERUS | 07/12/2026 21.28 WIB | 9679 |
+| 23983 | IDN | <img src="https://cdn.idn.app/livestream/9e6b34cdd870a2d37d5871a2ef664162.webp" width="48" alt="Delynn"> | Delynn | yuk bobo yuk | 07/12/2026 20.05 WIB | 23062 |
 | 23982 | IDN | <img src="https://cdn.idn.app/livestream/109e01bfa28d26e167de039d610e0c33.webp" width="48" alt="Ribka"> | Ribka | P | 07/12/2026 21.04 WIB | 9333 |
 | 23981 | IDN | <img src="https://cdn.idn.app/livestream/1290d6beaea06d429dffbf15c2799e0e.webp" width="48" alt="Christy"> | Christy | Wedeh | 07/12/2026 20.53 WIB | 20606 |
 | 23980 | IDN | <img src="https://cdn.idn.app/livestream/62f48031991b44daf777016a14af5f7f.webp" width="48" alt="Maira"> | Maira | Ayo ngobrol bareng! | 07/12/2026 20.36 WIB | 5628 |
