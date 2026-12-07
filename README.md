@@ -1,9 +1,20 @@
 # JKT48 Live History
 
-Total: **23971 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 21.06 WIB
+Total: **23982 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 22.10 WIB
 
 | No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |
 |---:|---|:---:|---|---|---|---:|
+| 23982 | IDN | <img src="https://cdn.idn.app/livestream/109e01bfa28d26e167de039d610e0c33.webp" width="48" alt="Ribka"> | Ribka | P | 07/12/2026 21.04 WIB | 9333 |
+| 23981 | IDN | <img src="https://cdn.idn.app/livestream/1290d6beaea06d429dffbf15c2799e0e.webp" width="48" alt="Christy"> | Christy | Wedeh | 07/12/2026 20.53 WIB | 20606 |
+| 23980 | IDN | <img src="https://cdn.idn.app/livestream/62f48031991b44daf777016a14af5f7f.webp" width="48" alt="Maira"> | Maira | Ayo ngobrol bareng! | 07/12/2026 20.36 WIB | 5628 |
+| 23979 | IDN | <img src="https://cdn.idn.app/livestream/95821a696d68864164d36c2863b3dcaf.webp" width="48" alt="Greesel"> | Greesel | helow | 07/12/2026 20.41 WIB | 9980 |
+| 23978 | IDN | <img src="https://cdn.idn.app/livestream/e9da3a4deb5aec57099549c832cb27b0.webp" width="48" alt="Lulu"> | Lulu | mlm | 07/12/2026 20.38 WIB | 5524 |
+| 23977 | IDN | <img src="https://cdn.idn.app/livestream/98d14cc4f04af6a9b78197dd1f8d1079.webp" width="48" alt="Danella"> | Danella | Ayo ngobrol bareng! | 07/12/2026 20.30 WIB | 3926 |
+| 23976 | IDN | <img src="https://cdn.idn.app/livestream/696c3a8e21af6b89faf138050d510dea.webp" width="48" alt="Eli"> | Eli | Annyeong | 07/12/2026 19.53 WIB | 9969 |
+| 23975 | IDN | <img src="https://cdn.idn.app/livestream/0b8da743fac71ec133d2c7f93ff6a1e3.webp" width="48" alt="Nala"> | Nala | HEI | 07/12/2026 20.17 WIB | 16340 |
+| 23974 | IDN | <img src="https://cdn.idn.app/livestream/94392e26c4fd5bd0ea3ab8b40fbe54d4.webp" width="48" alt="Daisy"> | Daisy | Hi | 07/12/2026 20.19 WIB | 3790 |
+| 23973 | IDN | <img src="https://cdn.idn.app/livestream/706ea396b087a6c4499bb67fc03f40f6.webp" width="48" alt="Anindya"> | Anindya | hlo | 07/12/2026 20.14 WIB | 7439 |
+| 23972 | IDN | <img src="https://cdn.idn.app/livestream/6b03c4aa2dd63d37982c09041765551f.webp" width="48" alt="Lana"> | Lana | Haii | 07/12/2026 20.05 WIB | 10397 |
 | 23971 | IDN | <img src="https://cdn.idn.app/livestream/56c4e3c4275400a9270a6a8201a997f0.webp" width="48" alt="Eli"> | Eli | Annyeong | 07/12/2026 19.45 WIB | 921 |
 | 23970 | IDN | <img src="https://cdn.idn.app/livestream/75bbeef09c8a267545e42ee4561a7f67.webp" width="48" alt="Gracie"> | Gracie | hiii | 07/12/2026 18.30 WIB | 6948 |
 | 23969 | IDN | <img src="https://cdn.idn.app/livestream/0993f5ce940cd7bcda0f1090e9a0630a.webp" width="48" alt="Gita"> | Gita | Gits | 07/12/2026 18.32 WIB | 6046 |
