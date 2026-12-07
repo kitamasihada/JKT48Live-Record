@@ -94,9 +94,8 @@ async function main() {
       item.live_info?.viewers?.num ?? "-";
 
     return "| " + (index + 1) + " | " + markdown(platform) + " | " +
-      markdown(member) + " | " + markdown(title) + " | " +
-      markdown(formatWib(date)) + " | " + imageCell + " | " +
-      markdown(viewers) + " |";
+      imageCell + " | " + markdown(member) + " | " + markdown(title) + " | " +
+      markdown(formatWib(date)) + " | " + markdown(viewers) + " |";
   });
 
   const updated = formatWib(new Date().toISOString());
@@ -105,8 +104,8 @@ async function main() {
     "",
     "Total: **" + all.length + " live** · Urutan: live pertama hingga terbaru · Diperbarui: " + updated,
     "",
-    "| No | Platform | Member | Judul | Waktu | Thumbnail | Jumlah penonton |",
-    "|---:|---|---|---|---|:---:|---:|",
+    "| No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |",
+    "|---:|---|:---:|---|---|---|---:|",
     ...rows,
     "",
   ].join(String.fromCharCode(10));
