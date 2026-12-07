@@ -13252,5 +13252,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470721796657062",
+    "data_id": "125470721796657062",
+    "slug": "Jemima07Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261207222408",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-12-07T16:26:46.335Z",
+    "live_info": {
+      "duration": 3752335,
+      "date": {
+        "start": "2026-12-07T15:24:14.000Z",
+        "end": "2026-12-07T16:26:46.335Z"
+      },
+      "viewers": {
+        "peak": 4788,
+        "num": 4788,
+        "active": 2019,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1468,
+        "users": 210
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "username": "jkt48_jemima",
+      "slug": "ayo-ngobrol-bareng-261207222408",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/9557ea1f8905adff1ce62d37d4f7bf34.webp"
+    },
+    "points": 2445,
+    "total_gifts": 2445,
+    "c_gift": 6112500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631796657200",
+    "data_id": "125470631796657200",
+    "slug": "Rilly07Dec2026Part1",
+    "live_id": "sma-mims-261207222626",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-12-07T16:27:58.341Z",
+    "live_info": {
+      "duration": 3683341,
+      "date": {
+        "start": "2026-12-07T15:26:35.000Z",
+        "end": "2026-12-07T16:27:58.341Z"
+      },
+      "viewers": {
+        "peak": 3491,
+        "num": 3491,
+        "active": 989,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 366,
+        "users": 79
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+      "username": "jkt48_rilly",
+      "slug": "sma-mims-261207222626",
+      "title": "Sma MIMS",
+      "image": "https://cdn.idn.app/livestream/4ad54d2625d7eff00f1140721c70b292.webp"
+    },
+    "points": 882,
+    "total_gifts": 882,
+    "c_gift": 2205000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100641796656648",
+    "data_id": "125100641796656648",
+    "slug": "Nayla07Dec2026Part1",
+    "live_id": "naira-261207221714",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-07T16:29:58.351Z",
+    "live_info": {
+      "duration": 4356351,
+      "date": {
+        "start": "2026-12-07T15:17:22.000Z",
+        "end": "2026-12-07T16:29:58.351Z"
+      },
+      "viewers": {
+        "peak": 4236,
+        "num": 4236,
+        "active": 1640,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3483,
+        "users": 288
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "naira-261207221714",
+      "title": "ないら",
+      "image": "https://cdn.idn.app/livestream/dd0c3100795700c1352799e6fd0dde66.webp"
+    },
+    "points": 397,
+    "total_gifts": 397,
+    "c_gift": 992500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

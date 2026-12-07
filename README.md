@@ -1,9 +1,12 @@
 # JKT48 Live History
 
-Total: **23985 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 23.19 WIB
+Total: **23988 live** · Terbaru di atas, pertama di bawah · Diperbarui: 07/12/2026 23.36 WIB
 
 | No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |
 |---:|---|:---:|---|---|---|---:|
+| 23988 | IDN | <img src="https://cdn.idn.app/livestream/dd0c3100795700c1352799e6fd0dde66.webp" width="48" alt="Nayla"> | Nayla | ないら | 07/12/2026 22.17 WIB | 4236 |
+| 23987 | IDN | <img src="https://cdn.idn.app/livestream/4ad54d2625d7eff00f1140721c70b292.webp" width="48" alt="Rilly"> | Rilly | Sma MIMS | 07/12/2026 22.26 WIB | 3491 |
+| 23986 | IDN | <img src="https://cdn.idn.app/livestream/9557ea1f8905adff1ce62d37d4f7bf34.webp" width="48" alt="Jemima"> | Jemima | Ayo ngobrol bareng! | 07/12/2026 22.24 WIB | 4788 |
 | 23985 | IDN | <img src="https://cdn.idn.app/livestream/f8dfb136d5a6f9c39775baf4cf0cb7f4.webp" width="48" alt="Olla"> | Olla | Ayo ngobrol bareng! | 07/12/2026 20.57 WIB | 9873 |
 | 23984 | IDN | <img src="https://cdn.idn.app/livestream/9e0253fb7040f57111ba51766b8b7630.webp" width="48" alt="Michie"> | Michie | mMAKAN TERUS | 07/12/2026 21.28 WIB | 9679 |
 | 23983 | IDN | <img src="https://cdn.idn.app/livestream/9e6b34cdd870a2d37d5871a2ef664162.webp" width="48" alt="Delynn"> | Delynn | yuk bobo yuk | 07/12/2026 20.05 WIB | 23062 |
