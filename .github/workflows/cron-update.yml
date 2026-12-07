@@ -1,42 +1,36 @@
-name: JKT48Live Data Update
+name: Sync NONTON 48 Live History
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "17 */1 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  sync-history:
     runs-on: ubuntu-latest
+    env:
+      NONTON48_RECENTS_API: ${{ secrets.NONTON48_RECENTS_API }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: npm
+          node-version: 22
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Fetch all pages and generate README
+        run: node sync-history.js
 
-      - name: Ensure data directories
-        run: mkdir -p data/idn data/showroom
-
-      - name: Fetch live data and generate README
-        run: node index.js
-
-      - name: Commit and push if changed
-        uses: stefanzweifel/git-auto-commit-action@v5
+      - name: Commit and push changes
+        uses: stefanzweifel/git-auto-commit-action@v6
         with:
-          commit_message: "update live data"
+          commit_message: "sync live history from NONTON 48"
           branch: main
-          file_pattern: README.md data/idn/*.json data/showroom/*.json
+          file_pattern: README.md data/recent.json
           commit_user_name: "github-actions"
           commit_user_email: "github-actions@github.com"
