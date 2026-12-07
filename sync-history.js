@@ -18,27 +18,23 @@ function formatWib(value) {
   if (!value) return "-";
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return markdown(value);
-
   const day = date.toLocaleDateString("id-ID", {
     timeZone: "Asia/Jakarta",
-    weekday: "long",
     day: "2-digit",
-    month: "long",
+    month: "2-digit",
     year: "numeric",
   });
   const time = date.toLocaleTimeString("id-ID", {
     timeZone: "Asia/Jakarta",
     hour: "2-digit",
     minute: "2-digit",
-    second: "2-digit",
     hourCycle: "h23",
   }).replaceAll(":", ".");
-  return day + " pukul " + time + " WIB";
+  return day + " " + time + " WIB";
 }
 
 async function main() {
   if (!API_URL) throw new Error("Missing Actions secret: NONTON48_RECENTS_API");
-
   const endpoint = new URL(API_URL);
   const all = [];
   const seen = new Set();
@@ -48,15 +44,14 @@ async function main() {
     endpoint.searchParams.set("perpage", String(PER_PAGE));
     endpoint.searchParams.set("raw", "1");
     endpoint.searchParams.set("order", "1");
-
     console.log("Fetching oldest-first history page " + page);
+
     const response = await fetch(endpoint, {
       headers: { accept: "application/json", "user-agent": "JKT48Live-Record GitHub Action" },
     });
     if (!response.ok) {
       throw new Error("History API returned HTTP " + response.status + " on page " + page);
     }
-
     const payload = await response.json();
     if (!payload || !Array.isArray(payload.recents)) {
       throw new Error("Unexpected API response: expected a recents array");
@@ -69,7 +64,6 @@ async function main() {
       seen.add(key);
       all.push(item);
     }
-
     if (page === MAX_PAGES) {
       throw new Error("Reached MAX_PAGES; refusing to silently truncate history");
     }
@@ -85,16 +79,15 @@ async function main() {
     const title = item.idn?.title || item.showroom?.title || item.title || "-";
     const image = item.idn?.image || item.showroom?.image || item.member?.img;
     const imageCell = image
-      ? '<img src="' + markdown(image).replaceAll('"', "&quot;") + '" width="90" alt="' +
+      ? '<img src="' + markdown(image).replaceAll('"', "&quot;") + '" width="48" alt="' +
         markdown(member).replaceAll('"', "&quot;") + '">'
       : "-";
     const platform = String(item.type || "-").toUpperCase();
     const date = item.live_info?.date?.start || item.created_at;
     const viewers = item.live_info?.viewers?.peak ??
       item.live_info?.viewers?.num ?? "-";
-
-    return "| " + (index + 1) + " | " + markdown(platform) + " | " +
-      imageCell + " | " + markdown(member) + " | " + markdown(title) + " | " +
+    return "| " + (index + 1) + " | " + markdown(platform) + " | " + imageCell +
+      " | " + markdown(member) + " | " + markdown(title) + " | " +
       markdown(formatWib(date)) + " | " + markdown(viewers) + " |";
   });
 
@@ -102,19 +95,16 @@ async function main() {
   const readme = [
     "# JKT48 Live History",
     "",
-    "Total: **" + all.length + " live** · Urutan: live pertama hingga terbaru · Diperbarui: " + updated,
+    "Total: **" + all.length + " live** · Terbaru di atas, pertama di bawah · Diperbarui: " + updated,
     "",
     "| No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |",
     "|---:|---|:---:|---|---|---|---:|",
-    ...rows,
+    ...rows.reverse(),
     "",
   ].join(String.fromCharCode(10));
 
   fs.mkdirSync("data", { recursive: true });
-  fs.writeFileSync(
-    path.join("data", "recent.json"),
-    JSON.stringify(all, null, 2) + String.fromCharCode(10),
-  );
+  fs.writeFileSync("data/recent.json", JSON.stringify(all, null, 2) + String.fromCharCode(10));
   fs.writeFileSync("README.md", readme);
   console.log("Saved " + all.length + " live records.");
 }
