@@ -18,14 +18,22 @@ function formatWib(value) {
   if (!value) return "-";
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return markdown(value);
-  return date.toLocaleString("id-ID", {
+
+  const day = date.toLocaleDateString("id-ID", {
     timeZone: "Asia/Jakarta",
+    weekday: "long",
     day: "2-digit",
-    month: "short",
+    month: "long",
     year: "numeric",
+  });
+  const time = date.toLocaleTimeString("id-ID", {
+    timeZone: "Asia/Jakarta",
     hour: "2-digit",
     minute: "2-digit",
-  }) + " WIB";
+    second: "2-digit",
+    hourCycle: "h23",
+  }).replaceAll(":", ".");
+  return day + " pukul " + time + " WIB";
 }
 
 async function main() {
@@ -71,40 +79,38 @@ async function main() {
   all.sort((a, b) => new Date(b.created_at || b.live_info?.date?.end || 0) -
     new Date(a.created_at || a.live_info?.date?.end || 0));
 
-  const rows = all.map((item) => {
-    const member = item.member?.nickname || item.member?.name || item.idn?.username ||
-      item.showroom?.name || "-";
+  const rows = all.map((item, index) => {
+    const member = item.member?.nickname || item.member?.name ||
+      item.idn?.username || item.showroom?.name || "-";
     const title = item.idn?.title || item.showroom?.title || item.title || "-";
     const image = item.idn?.image || item.showroom?.image || item.member?.img;
-    const imageCell = image ? '<img src="' + markdown(image).replaceAll('"', "&quot;") +
-      '" width="90" alt="live thumbnail">' : "-";
-    const platform = String(item.type || "-").toUpperCase();
+    const imageCell = image
+      ? '<img src="' + markdown(image).replaceAll('"', "&quot;") + '" width="90" alt="' +
+        markdown(member).replaceAll('"', "&quot;") + '">'
+      : "-";
     const date = item.live_info?.date?.start || item.created_at;
-    const viewers = item.live_info?.viewers?.peak ?? item.live_info?.viewers?.num ?? "-";
-    const comments = item.live_info?.comments?.num ?? "-";
-    const gifts = item.total_gifts ?? item.points ?? "-";
-    return "| " + markdown(formatWib(date)) + " | " + markdown(platform) + " | " +
-      markdown(member) + " | " + markdown(item.slug) + " | " + imageCell + " | " +
-      markdown(title) + " | " + markdown(viewers) + " | " + markdown(comments) +
-      " | " + markdown(gifts) + " |";
+
+    return "| " + (index + 1) + " | " + imageCell + " | " + markdown(member) +
+      " | " + markdown(title) + " | " + markdown(formatWib(date)) + " |";
   });
 
   const updated = formatWib(new Date().toISOString());
   const readme = [
     "# JKT48 Live History",
     "",
-    "Disinkronkan otomatis dari situs NONTON 48. Total: **" + all.length + "** live.",
+    "Total: **" + all.length + " live** · Terakhir diperbarui: " + updated,
     "",
-    "**Terakhir diperbarui:** " + updated,
-    "",
-    "| Waktu | Platform | Member | Slug | Thumbnail | Judul | Puncak penonton | Komentar | Gift |",
-    "|---|---|---|---|---|---|---:|---:|---:|",
+    "| No | Image | Member | Judul | Waktu |",
+    "|---:|:---:|---|---|---|",
     ...rows,
     "",
   ].join(String.fromCharCode(10));
 
   fs.mkdirSync("data", { recursive: true });
-  fs.writeFileSync(path.join("data", "recent.json"), JSON.stringify(all, null, 2) + String.fromCharCode(10));
+  fs.writeFileSync(
+    path.join("data", "recent.json"),
+    JSON.stringify(all, null, 2) + String.fromCharCode(10),
+  );
   fs.writeFileSync("README.md", readme);
   console.log("Saved " + all.length + " live records.");
 }
