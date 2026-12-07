@@ -76,10 +76,10 @@ async function main() {
     await new Promise((resolve) => setTimeout(resolve, PAGE_DELAY_MS));
   }
 
-  all.sort((a, b) => new Date(b.created_at || b.live_info?.date?.end || 0) -
-    new Date(a.created_at || a.live_info?.date?.end || 0));
+  all.sort((a, b) => new Date(a.created_at || a.live_info?.date?.start || 0) -
+    new Date(b.created_at || b.live_info?.date?.start || 0));
 
-  const rows = all.map((item) => {
+  const rows = all.map((item, index) => {
     const member = item.member?.nickname || item.member?.name ||
       item.idn?.username || item.showroom?.name || "-";
     const title = item.idn?.title || item.showroom?.title || item.title || "-";
@@ -93,19 +93,20 @@ async function main() {
     const viewers = item.live_info?.viewers?.peak ??
       item.live_info?.viewers?.num ?? "-";
 
-    return "| " + markdown(platform) + " | " + markdown(member) + " | " +
-      markdown(title) + " | " + markdown(formatWib(date)) + " | " + imageCell +
-      " | " + markdown(viewers) + " |";
+    return "| " + (index + 1) + " | " + markdown(platform) + " | " +
+      markdown(member) + " | " + markdown(title) + " | " +
+      markdown(formatWib(date)) + " | " + imageCell + " | " +
+      markdown(viewers) + " |";
   });
 
   const updated = formatWib(new Date().toISOString());
   const readme = [
     "# JKT48 Live History",
     "",
-    "Total: **" + all.length + " live** · Terakhir diperbarui: " + updated,
+    "Total: **" + all.length + " live** · Urutan: live pertama hingga terbaru · Diperbarui: " + updated,
     "",
-    "| Platform | Member | Judul | Waktu | Thumbnail | Jumlah penonton |",
-    "|---|---|---|---|:---:|---:|",
+    "| No | Platform | Member | Judul | Waktu | Thumbnail | Jumlah penonton |",
+    "|---:|---|---|---|---|:---:|---:|",
     ...rows,
     "",
   ].join(String.fromCharCode(10));
