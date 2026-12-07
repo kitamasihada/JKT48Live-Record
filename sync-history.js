@@ -79,7 +79,7 @@ async function main() {
   all.sort((a, b) => new Date(b.created_at || b.live_info?.date?.end || 0) -
     new Date(a.created_at || a.live_info?.date?.end || 0));
 
-  const rows = all.map((item, index) => {
+  const rows = all.map((item) => {
     const member = item.member?.nickname || item.member?.name ||
       item.idn?.username || item.showroom?.name || "-";
     const title = item.idn?.title || item.showroom?.title || item.title || "-";
@@ -88,10 +88,14 @@ async function main() {
       ? '<img src="' + markdown(image).replaceAll('"', "&quot;") + '" width="90" alt="' +
         markdown(member).replaceAll('"', "&quot;") + '">'
       : "-";
+    const platform = String(item.type || "-").toUpperCase();
     const date = item.live_info?.date?.start || item.created_at;
+    const viewers = item.live_info?.viewers?.peak ??
+      item.live_info?.viewers?.num ?? "-";
 
-    return "| " + (index + 1) + " | " + imageCell + " | " + markdown(member) +
-      " | " + markdown(title) + " | " + markdown(formatWib(date)) + " |";
+    return "| " + markdown(platform) + " | " + markdown(member) + " | " +
+      markdown(title) + " | " + markdown(formatWib(date)) + " | " + imageCell +
+      " | " + markdown(viewers) + " |";
   });
 
   const updated = formatWib(new Date().toISOString());
@@ -100,8 +104,8 @@ async function main() {
     "",
     "Total: **" + all.length + " live** · Terakhir diperbarui: " + updated,
     "",
-    "| No | Image | Member | Judul | Waktu |",
-    "|---:|:---:|---|---|---|",
+    "| Platform | Member | Judul | Waktu | Thumbnail | Jumlah penonton |",
+    "|---|---|---|---|:---:|---:|",
     ...rows,
     "",
   ].join(String.fromCharCode(10));
