@@ -2,7 +2,8 @@ name: Sync NONTON 48 Live History
 
 on:
   schedule:
-    - cron: "17 */1 * * *"
+    - cron: "*/5 * * * *"
+
   workflow_dispatch:
 
 permissions:
