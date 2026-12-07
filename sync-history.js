@@ -33,6 +33,19 @@ function formatWib(value) {
   return day + " " + time + " WIB";
 }
 
+function monthKeyWib(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "undated";
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Jakarta",
+    year: "numeric",
+    month: "2-digit",
+  }).formatToParts(date);
+  const year = parts.find((part) => part.type === "year").value;
+  const month = parts.find((part) => part.type === "month").value;
+  return year + "-" + month;
+}
+
 async function main() {
   if (!API_URL) throw new Error("Missing Actions secret: NONTON48_RECENTS_API");
   const endpoint = new URL(API_URL);
@@ -103,10 +116,35 @@ async function main() {
     "",
   ].join(String.fromCharCode(10));
 
-  fs.mkdirSync("data", { recursive: true });
-  fs.writeFileSync("data/recent.json", JSON.stringify(all, null, 2) + String.fromCharCode(10));
+  const dataDir = "data";
+  fs.mkdirSync(dataDir, { recursive: true });
+  const monthly = new Map();
+  for (const item of all) {
+    const date = item.live_info?.date?.start || item.created_at;
+    const key = monthKeyWib(date);
+    if (!monthly.has(key)) monthly.set(key, []);
+    monthly.get(key).push(item);
+  }
+
+  const expectedFiles = new Set();
+  for (const [month, records] of monthly) {
+    const filename = month + ".json";
+    expectedFiles.add(filename);
+    fs.writeFileSync(
+      path.join(dataDir, filename),
+      JSON.stringify(records, null, 2) + String.fromCharCode(10),
+    );
+    console.log("Saved " + records.length + " records to " + filename);
+  }
+
+  for (const filename of fs.readdirSync(dataDir)) {
+    if (/^\d{4}-\d{2}\.json$/.test(filename) && !expectedFiles.has(filename)) {
+      fs.rmSync(path.join(dataDir, filename));
+    }
+  }
+  fs.rmSync(path.join(dataDir, "recent.json"), { force: true });
   fs.writeFileSync("README.md", readme);
-  console.log("Saved " + all.length + " live records.");
+  console.log("Saved " + all.length + " live records across " + monthly.size + " monthly files.");
 }
 
 main().catch((error) => {
