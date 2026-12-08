@@ -14083,5 +14083,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614791796716458",
+    "data_id": "124614791796716458",
+    "slug": "Greesel08Dec2026Part1",
+    "live_id": "helow-261208145406",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-12-08T08:51:06.628Z",
+    "live_info": {
+      "duration": 3414628,
+      "date": {
+        "start": "2026-12-08T07:54:12.000Z",
+        "end": "2026-12-08T08:51:06.628Z"
+      },
+      "viewers": {
+        "peak": 8587,
+        "num": 8587,
+        "active": 2811,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1261,
+        "users": 290
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+      "username": "jkt48_greesel",
+      "slug": "helow-261208145406",
+      "title": "helow",
+      "image": "https://cdn.idn.app/livestream/1fe1450e060d357fec4a314449154b7a.webp"
+    },
+    "points": 926,
+    "total_gifts": 926,
+    "c_gift": 2315000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100111796715948",
+    "data_id": "125100111796715948",
+    "slug": "Fritzy08Dec2026Part1",
+    "live_id": "hii-261208144536",
+    "room_id": 510011,
+    "type": "idn",
+    "created_at": "2026-12-08T08:52:18.631Z",
+    "live_info": {
+      "duration": 3997631,
+      "date": {
+        "start": "2026-12-08T07:45:41.000Z",
+        "end": "2026-12-08T08:52:18.631Z"
+      },
+      "viewers": {
+        "peak": 8373,
+        "num": 8373,
+        "active": 2690,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3342,
+        "users": 322
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+      "username": "jkt48_fritzy",
+      "slug": "hii-261208144536",
+      "title": "HII",
+      "image": "https://cdn.idn.app/livestream/d47c42997c61dade1d38d6ceff33881d.webp"
+    },
+    "points": 772,
+    "total_gifts": 772,
+    "c_gift": 1930000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fritzy Rosmerian",
+      "nickname": "Fritzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "url": "fritzy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

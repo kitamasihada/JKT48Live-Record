@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24003 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 15.48 WIB
+Total: **24005 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 15.54 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24005</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d47c42997c61dade1d38d6ceff33881d.webp" width="56" alt="Fritzy"></td><td width="56">Fritzy</td><td width="90">HII</td><td width="70">08/12 14.45</td><td width="72" align="right">8373</td></tr>
+<tr><td width="28" align="right">24004</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1fe1450e060d357fec4a314449154b7a.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">08/12 14.54</td><td width="72" align="right">8587</td></tr>
 <tr><td width="28" align="right">24003</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b13b727fbb582c93319eaada7b470f9a.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 15.07</td><td width="72" align="right">5283</td></tr>
 <tr><td width="28" align="right">24002</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6b23b7eb89eaf79e202a351e30476ec6.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">08/12 14.36</td><td width="72" align="right">3058</td></tr>
 <tr><td width="28" align="right">24001</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0f9b9d8edc550fb268ec501be68903f1.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 14.12</td><td width="72" align="right">7343</td></tr>
