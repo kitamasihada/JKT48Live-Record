@@ -14221,5 +14221,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182181796721858",
+    "data_id": "123182181796721858",
+    "slug": "Oniel08Dec2026Part1",
+    "live_id": "sebelum-vc-261208162406",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-12-08T10:27:37.027Z",
+    "live_info": {
+      "duration": 3805027,
+      "date": {
+        "start": "2026-12-08T09:24:12.000Z",
+        "end": "2026-12-08T10:27:37.027Z"
+      },
+      "viewers": {
+        "peak": 5008,
+        "num": 5008,
+        "active": 2359,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2501,
+        "users": 289
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+      "username": "jkt48_oniel",
+      "slug": "sebelum-vc-261208162406",
+      "title": "sebelum vc😚",
+      "image": "https://cdn.idn.app/livestream/6438020e21991a4abd6bcfac06e32a56.webp"
+    },
+    "points": 669,
+    "total_gifts": 669,
+    "c_gift": 1672500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
