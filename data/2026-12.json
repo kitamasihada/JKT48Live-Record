@@ -13761,5 +13761,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614661796714628",
+    "data_id": "124614661796714628",
+    "slug": "Danella08Dec2026Part2",
+    "live_id": "yu-261208142338",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-12-08T07:54:12.443Z",
+    "live_info": {
+      "duration": 1827443,
+      "date": {
+        "start": "2026-12-08T07:23:45.000Z",
+        "end": "2026-12-08T07:54:12.443Z"
+      },
+      "viewers": {
+        "peak": 1995,
+        "num": 1995,
+        "active": 610,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 143,
+        "users": 56
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+      "username": "jkt48_danella",
+      "slug": "yu-261208142338",
+      "title": "yu",
+      "image": "https://cdn.idn.app/livestream/99e779a5df2d97e7cc229e8c1638d3b2.webp"
+    },
+    "points": 116,
+    "total_gifts": 116,
+    "c_gift": 290000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
