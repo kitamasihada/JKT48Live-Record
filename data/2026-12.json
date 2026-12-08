@@ -13482,5 +13482,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124007171796711400",
+    "data_id": "124007171796711400",
+    "slug": "Lyn08Dec2026Part1",
+    "live_id": "hi-261208132951",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-12-08T07:02:30.270Z",
+    "live_info": {
+      "duration": 1954270,
+      "date": {
+        "start": "2026-12-08T06:29:56.000Z",
+        "end": "2026-12-08T07:02:30.270Z"
+      },
+      "viewers": {
+        "peak": 1730,
+        "num": 1730,
+        "active": 719,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 321,
+        "users": 80
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+      "username": "jkt48_lyn",
+      "slug": "hi-261208132951",
+      "title": "hi",
+      "image": "https://cdn.idn.app/livestream/4b6d6c17b57d04d947fd7b4b76b30d5e.webp"
+    },
+    "points": 158,
+    "total_gifts": 158,
+    "c_gift": 395000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182301796709707",
+    "data_id": "123182301796709707",
+    "slug": "Kathrina08Dec2026Part1",
+    "live_id": "temenin-pergi-261208130119",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2026-12-08T07:06:54.282Z",
+    "live_info": {
+      "duration": 3918282,
+      "date": {
+        "start": "2026-12-08T06:01:36.000Z",
+        "end": "2026-12-08T07:06:54.282Z"
+      },
+      "viewers": {
+        "peak": 5779,
+        "num": 5779,
+        "active": 2824,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1668,
+        "users": 322
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "temenin-pergi-261208130119",
+      "title": "temenin pergi",
+      "image": "https://cdn.idn.app/livestream/d12feed48d66757ac7af5b0be9191bbe.webp"
+    },
+    "points": 1049,
+    "total_gifts": 1049,
+    "c_gift": 2622500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
