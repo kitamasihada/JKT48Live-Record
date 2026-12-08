@@ -15233,5 +15233,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725721796741822",
+    "data_id": "125725721796741822",
+    "slug": "Carissa08Dec2026Part1",
+    "live_id": "hi-malam-261208215650",
+    "room_id": 572572,
+    "type": "idn",
+    "created_at": "2026-12-08T16:05:44.835Z",
+    "live_info": {
+      "duration": 4129835,
+      "date": {
+        "start": "2026-12-08T14:56:55.000Z",
+        "end": "2026-12-08T16:05:44.835Z"
+      },
+      "viewers": {
+        "peak": 3839,
+        "num": 3839,
+        "active": 1293,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 686,
+        "users": 119
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uFfgGxueaWlO",
+      "username": "jkt48_carissa",
+      "slug": "hi-malam-261208215650",
+      "title": "Hi malam ✨",
+      "image": "https://cdn.idn.app/livestream/bd83d1c11c63a047344b35b1fbc942f1.webp"
+    },
+    "points": 1009,
+    "total_gifts": 1009,
+    "c_gift": 2522500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Carissa Dini",
+      "nickname": "Carissa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "url": "carissa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725741796741774",
+    "data_id": "125725741796741774",
+    "slug": "Fahira08Dec2026Part1",
+    "live_id": "ada-apa-261208215605",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-08T16:06:32.836Z",
+    "live_info": {
+      "duration": 4222836,
+      "date": {
+        "start": "2026-12-08T14:56:10.000Z",
+        "end": "2026-12-08T16:06:32.836Z"
+      },
+      "viewers": {
+        "peak": 4733,
+        "num": 4733,
+        "active": 1763,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1171,
+        "users": 171
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "ada-apa-261208215605",
+      "title": "ada apa???",
+      "image": "https://cdn.idn.app/livestream/8cf37eccd43caa0174aacf7b3ec4144e.webp"
+    },
+    "points": 547,
+    "total_gifts": 547,
+    "c_gift": 1367500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
