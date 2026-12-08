@@ -13853,5 +13853,189 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470731796715150",
+    "data_id": "125470731796715150",
+    "slug": "Intan08Dec2026Part2",
+    "live_id": "p-ulg-261208143220",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-12-08T08:13:00.505Z",
+    "live_info": {
+      "duration": 2433505,
+      "date": {
+        "start": "2026-12-08T07:32:27.000Z",
+        "end": "2026-12-08T08:13:00.505Z"
+      },
+      "viewers": {
+        "peak": 5302,
+        "num": 5302,
+        "active": 1950,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1171,
+        "users": 215
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "username": "jkt48_intan",
+      "slug": "p-ulg-261208143220",
+      "title": "p ulg",
+      "image": "https://cdn.idn.app/livestream/3a651ed7125a78f35c4e7ca945ed0a6f.webp"
+    },
+    "points": 2988,
+    "total_gifts": 2988,
+    "c_gift": 7470000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725761796713284",
+    "data_id": "125725761796713284",
+    "slug": "Maxine08Dec2026Part1",
+    "live_id": "jreng-261208140111",
+    "room_id": 572576,
+    "type": "idn",
+    "created_at": "2026-12-08T08:13:24.505Z",
+    "live_info": {
+      "duration": 4326505,
+      "date": {
+        "start": "2026-12-08T07:01:18.000Z",
+        "end": "2026-12-08T08:13:24.505Z"
+      },
+      "viewers": {
+        "peak": 5595,
+        "num": 5595,
+        "active": 1587,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2535,
+        "users": 253
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+      "username": "jkt48_maxine",
+      "slug": "jreng-261208140111",
+      "title": "jreng",
+      "image": "https://cdn.idn.app/livestream/c27b063dc006bab150d1880069699c26.webp"
+    },
+    "points": 1472,
+    "total_gifts": 1472,
+    "c_gift": 3680000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Maxine Faye",
+      "nickname": "Maxine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "url": "maxine",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721796713956",
+    "data_id": "125470721796713956",
+    "slug": "Jemima08Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261208141226",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-12-08T08:14:18.507Z",
+    "live_info": {
+      "duration": 3707507,
+      "date": {
+        "start": "2026-12-08T07:12:31.000Z",
+        "end": "2026-12-08T08:14:18.507Z"
+      },
+      "viewers": {
+        "peak": 7343,
+        "num": 7343,
+        "active": 2443,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1528,
+        "users": 242
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "username": "jkt48_jemima",
+      "slug": "ayo-ngobrol-bareng-261208141226",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/0f9b9d8edc550fb268ec501be68903f1.webp"
+    },
+    "points": 2979,
+    "total_gifts": 2979,
+    "c_gift": 7447500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671796715366",
+    "data_id": "125470671796715366",
+    "slug": "Giaa08Dec2026Part1",
+    "live_id": "p-261208143551",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-12-08T08:16:00.512Z",
+    "live_info": {
+      "duration": 2399512,
+      "date": {
+        "start": "2026-12-08T07:36:01.000Z",
+        "end": "2026-12-08T08:16:00.512Z"
+      },
+      "viewers": {
+        "peak": 3058,
+        "num": 3058,
+        "active": 843,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 142,
+        "users": 56
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "username": "jkt48_giaa",
+      "slug": "p-261208143551",
+      "title": "p",
+      "image": "https://cdn.idn.app/livestream/6b23b7eb89eaf79e202a351e30476ec6.webp"
+    },
+    "points": 791,
+    "total_gifts": 791,
+    "c_gift": 1977500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
