@@ -19,12 +19,13 @@ function html(value) {
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
-    .replaceAll("'", "&#39;");
+    .replaceAll("'", "&#39;")
+    .replaceAll("_", "_<wbr>");
 }
 
 function shortTitle(value) {
   const chars = Array.from(textValue(value));
-  return chars.length > 30 ? chars.slice(0, 29).join("") + "…" : chars.join("");
+  return chars.length > 22 ? chars.slice(0, 21).join("") + "…" : chars.join("");
 }
 
 function formatWib(value) {
@@ -129,13 +130,13 @@ async function main() {
       : "-";
 
     return "<tr>" +
-      '<td width="32" align="right">' + (index + 1) + "</td>" +
-      '<td width="52">' + html(platform) + "</td>" +
-      '<td width="62" align="center">' + thumbnail + "</td>" +
-      '<td width="70">' + html(member) + "</td>" +
-      '<td width="125">' + html(shortTitle(title)) + "</td>" +
-      '<td width="88">' + html(formatTableTime(date)) + "</td>" +
-      '<td width="96" align="right">' + html(viewers) + "</td>" +
+      '<td width="28" align="right">' + (index + 1) + "</td>" +
+      '<td width="44">' + html(platform) + "</td>" +
+      '<td width="60" align="center">' + thumbnail + "</td>" +
+      '<td width="56">' + html(member) + "</td>" +
+      '<td width="90">' + html(shortTitle(title)) + "</td>" +
+      '<td width="70">' + html(formatTableTime(date)) + "</td>" +
+      '<td width="72" align="right">' + html(viewers) + "</td>" +
       "</tr>";
   });
 
