@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24005 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 16.49 WIB
+Total: **24006 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 16.54 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24006</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3886ba52ded6cf3d1aea79bfae86b130.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">helo</td><td width="70">08/12 15.43</td><td width="72" align="right">5343</td></tr>
 <tr><td width="28" align="right">24005</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d47c42997c61dade1d38d6ceff33881d.webp" width="56" alt="Fritzy"></td><td width="56">Fritzy</td><td width="90">HII</td><td width="70">08/12 14.45</td><td width="72" align="right">8373</td></tr>
 <tr><td width="28" align="right">24004</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1fe1450e060d357fec4a314449154b7a.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">08/12 14.54</td><td width="72" align="right">8587</td></tr>
 <tr><td width="28" align="right">24003</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b13b727fbb582c93319eaada7b470f9a.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 15.07</td><td width="72" align="right">5283</td></tr>
