@@ -13530,52 +13530,6 @@
     }
   },
   {
-    "_id": "125470731796713968",
-    "data_id": "125470731796713968",
-    "slug": "Intan08Dec2026Part1",
-    "live_id": "ayo-grwm-ama-jemima-261208141237",
-    "room_id": 547073,
-    "type": "idn",
-    "created_at": "2026-12-08T07:14:12.307Z",
-    "live_info": {
-      "duration": 88307,
-      "date": {
-        "start": "2026-12-08T07:12:44.000Z",
-        "end": "2026-12-08T07:14:12.307Z"
-      },
-      "viewers": {
-        "peak": 292,
-        "num": 292,
-        "active": 184,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 38,
-        "users": 28
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
-      "username": "jkt48_intan",
-      "slug": "ayo-grwm-ama-jemima-261208141237",
-      "title": "ayo grwm ama jemima",
-      "image": "https://cdn.idn.app/livestream/7cc22a94c261de58554f16487d5f71d8.webp"
-    },
-    "points": 0,
-    "total_gifts": 0,
-    "c_gift": 0,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Nur Intan",
-      "nickname": "Intan",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
-      "url": "intan",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "124614651796710410",
     "data_id": "124614651796710410",
     "slug": "Daisy08Dec2026Part1",
@@ -13712,6 +13666,52 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
       "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731796713968",
+    "data_id": "125470731796713968",
+    "slug": "Intan08Dec2026Part1",
+    "live_id": "ayo-grwm-ama-jemima-261208141237",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-12-08T07:29:24.361Z",
+    "live_info": {
+      "duration": 1000361,
+      "date": {
+        "start": "2026-12-08T07:12:44.000Z",
+        "end": "2026-12-08T07:29:24.361Z"
+      },
+      "viewers": {
+        "peak": 2737,
+        "num": 2737,
+        "active": 989,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 625,
+        "users": 159
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "username": "jkt48_intan",
+      "slug": "ayo-grwm-ama-jemima-261208141237",
+      "title": "ayo grwm ama jemima",
+      "image": "https://cdn.idn.app/livestream/7cc22a94c261de58554f16487d5f71d8.webp"
+    },
+    "points": 131,
+    "total_gifts": 131,
+    "c_gift": 327500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
       "is_graduate": false,
       "is_official": false
     }
