@@ -14727,5 +14727,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182321796731621",
+    "data_id": "123182321796731621",
+    "slug": "Lulu08Dec2026Part1",
+    "live_id": "mlm-261208190652",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-12-08T13:07:19.709Z",
+    "live_info": {
+      "duration": 3619709,
+      "date": {
+        "start": "2026-12-08T12:07:00.000Z",
+        "end": "2026-12-08T13:07:19.709Z"
+      },
+      "viewers": {
+        "peak": 4053,
+        "num": 4053,
+        "active": 1257,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 461,
+        "users": 116
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+      "username": "jkt48_lulu",
+      "slug": "mlm-261208190652",
+      "title": "mlm",
+      "image": "https://cdn.idn.app/livestream/70ea99333dc7bb96184ca94fe2e64c5a.webp"
+    },
+    "points": 123,
+    "total_gifts": 123,
+    "c_gift": 307500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
