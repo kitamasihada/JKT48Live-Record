@@ -14773,5 +14773,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614631796731591",
+    "data_id": "124614631796731591",
+    "slug": "Cynthia08Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261208190617",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-12-08T13:09:43.726Z",
+    "live_info": {
+      "duration": 3800726,
+      "date": {
+        "start": "2026-12-08T12:06:23.000Z",
+        "end": "2026-12-08T13:09:43.726Z"
+      },
+      "viewers": {
+        "peak": 4105,
+        "num": 4105,
+        "active": 1754,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1616,
+        "users": 184
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+      "username": "jkt48_cynthia",
+      "slug": "ayo-ngobrol-bareng-261208190617",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/2e0f4d271cbf6686c3456201e6cda23a.webp"
+    },
+    "points": 827,
+    "total_gifts": 827,
+    "c_gift": 2067500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
