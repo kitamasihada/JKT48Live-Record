@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **23992 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 14.14 WIB
+Total: **23994 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 14.18 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">23994</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/184eeb309d87299c76c763cf2d6b1301.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 13.13</td><td width="72" align="right">4196</td></tr>
+<tr><td width="28" align="right">23993</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7cc22a94c261de58554f16487d5f71d8.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">ayo grwm ama jemima</td><td width="70">08/12 14.12</td><td width="72" align="right">292</td></tr>
 <tr><td width="28" align="right">23992</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d12feed48d66757ac7af5b0be9191bbe.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">temenin pergi</td><td width="70">08/12 13.01</td><td width="72" align="right">5779</td></tr>
 <tr><td width="28" align="right">23991</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4b6d6c17b57d04d947fd7b4b76b30d5e.webp" width="56" alt="Lyn"></td><td width="56">Lyn</td><td width="90">hi</td><td width="70">08/12 13.29</td><td width="72" align="right">1730</td></tr>
 <tr><td width="28" align="right">23990</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e5a35535fc003b010fd29670f8d79025.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">yu</td><td width="70">08/12 13.17</td><td width="72" align="right">1161</td></tr>
