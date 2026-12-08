@@ -13438,52 +13438,6 @@
     }
   },
   {
-    "_id": "124614661796710680",
-    "data_id": "124614661796710680",
-    "slug": "Danella08Dec2026Part1",
-    "live_id": "yu-261208131749",
-    "room_id": 461466,
-    "type": "idn",
-    "created_at": "2026-12-08T06:34:06.164Z",
-    "live_info": {
-      "duration": 970164,
-      "date": {
-        "start": "2026-12-08T06:17:56.000Z",
-        "end": "2026-12-08T06:34:06.164Z"
-      },
-      "viewers": {
-        "peak": 1161,
-        "num": 1161,
-        "active": 491,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 69,
-        "users": 34
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
-      "username": "jkt48_danella",
-      "slug": "yu-261208131749",
-      "title": "yu",
-      "image": "https://cdn.idn.app/livestream/e5a35535fc003b010fd29670f8d79025.webp"
-    },
-    "points": 20,
-    "total_gifts": 20,
-    "c_gift": 50000,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Dena Natalia",
-      "nickname": "Danella",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
-      "url": "danella",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "124007171796711400",
     "data_id": "124007171796711400",
     "slug": "Lyn08Dec2026Part1",
@@ -13628,21 +13582,21 @@
     "live_id": "ayo-ngobrol-bareng-261208131308",
     "room_id": 461465,
     "type": "idn",
-    "created_at": "2026-12-08T07:14:12.307Z",
+    "created_at": "2026-12-08T07:18:18.323Z",
     "live_info": {
-      "duration": 3657307,
+      "duration": 3903323,
       "date": {
         "start": "2026-12-08T06:13:15.000Z",
-        "end": "2026-12-08T07:14:12.307Z"
+        "end": "2026-12-08T07:18:18.323Z"
       },
       "viewers": {
-        "peak": 4196,
-        "num": 4196,
+        "peak": 4265,
+        "num": 4265,
         "active": 1105,
         "is_excitement": false
       },
       "comments": {
-        "num": 103,
+        "num": 104,
         "users": 43
       }
     },
@@ -13663,6 +13617,101 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
       "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661796710680",
+    "data_id": "124614661796710680",
+    "slug": "Danella08Dec2026Part1",
+    "live_id": "yu-261208131749",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-12-08T07:19:42.327Z",
+    "live_info": {
+      "duration": 3706327,
+      "date": {
+        "start": "2026-12-08T06:17:56.000Z",
+        "end": "2026-12-08T07:19:42.327Z",
+        "active_start": "2026-12-08T06:53:42.208Z"
+      },
+      "viewers": {
+        "peak": 2522,
+        "num": 2522,
+        "active": 440,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 98,
+        "users": 35
+      },
+      "active_duration": 1560119,
+      "active_duration_source": "gift_log"
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+      "username": "jkt48_danella",
+      "slug": "yu-261208131749",
+      "title": "yu",
+      "image": "https://cdn.idn.app/livestream/e5a35535fc003b010fd29670f8d79025.webp"
+    },
+    "points": 89,
+    "total_gifts": 89,
+    "c_gift": 222500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781796710536",
+    "data_id": "124614781796710536",
+    "slug": "Gracie08Dec2026Part1",
+    "live_id": "hiii-261208131530",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-08T07:20:06.329Z",
+    "live_info": {
+      "duration": 3871329,
+      "date": {
+        "start": "2026-12-08T06:15:35.000Z",
+        "end": "2026-12-08T07:20:06.329Z"
+      },
+      "viewers": {
+        "peak": 6382,
+        "num": 6382,
+        "active": 2463,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3074,
+        "users": 379
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "hiii-261208131530",
+      "title": "hiii",
+      "image": "https://cdn.idn.app/livestream/07ab89a04e0e5889172c678e57cbac3c.webp"
+    },
+    "points": 1278,
+    "total_gifts": 1278,
+    "c_gift": 3195000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
       "is_graduate": false,
       "is_official": false
     }
