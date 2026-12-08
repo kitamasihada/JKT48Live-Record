@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24010 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 18.44 WIB
+Total: **24011 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 18.49 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24011</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4d15ce066c5074ffd86ea48461c46609.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 17.43</td><td width="72" align="right">12762</td></tr>
 <tr><td width="28" align="right">24010</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a47ef9afa3f1d9927fc325ab2b880931.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">08/12 17.46</td><td width="72" align="right">13377</td></tr>
 <tr><td width="28" align="right">24009</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cc912f52e35462dec161389625a01389.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 17.00</td><td width="72" align="right">2012</td></tr>
 <tr><td width="28" align="right">24008</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0df8d0bab55bc843da7563b93e2dcccd.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">TEMEN MASAK EP.2</td><td width="70">08/12 15.57</td><td width="72" align="right">11915</td></tr>
