@@ -6,18 +6,31 @@ const PER_PAGE = 100;
 const MAX_PAGES = 10000;
 const PAGE_DELAY_MS = 350;
 
-function markdown(value) {
+function textValue(value) {
   return String(value ?? "-")
-    .replaceAll("|", " ")
     .replaceAll(String.fromCharCode(10), " ")
     .replaceAll(String.fromCharCode(13), " ")
     .trim() || "-";
 }
 
+function html(value) {
+  return textValue(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function shortTitle(value) {
+  const chars = Array.from(textValue(value));
+  return chars.length > 30 ? chars.slice(0, 29).join("") + "…" : chars.join("");
+}
+
 function formatWib(value) {
   if (!value) return "-";
   const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return markdown(value);
+  if (Number.isNaN(date.getTime())) return textValue(value);
   const day = date.toLocaleDateString("id-ID", {
     timeZone: "Asia/Jakarta",
     day: "2-digit",
@@ -31,6 +44,22 @@ function formatWib(value) {
     hourCycle: "h23",
   }).replaceAll(":", ".");
   return day + " " + time + " WIB";
+}
+
+function formatTableTime(value) {
+  if (!value) return "-";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return textValue(value);
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Jakarta",
+    day: "2-digit",
+    month: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(date);
+  const get = (type) => parts.find((part) => part.type === type).value;
+  return get("day") + "/" + get("month") + " " + get("hour") + "." + get("minute");
 }
 
 function monthKeyWib(value) {
@@ -91,17 +120,23 @@ async function main() {
       item.idn?.username || item.showroom?.name || "-";
     const title = item.idn?.title || item.showroom?.title || item.title || "-";
     const image = item.idn?.image || item.showroom?.image || item.member?.img;
-    const imageCell = image
-      ? '<img src="' + markdown(image).replaceAll('"', "&quot;") + '" width="48" alt="' +
-        markdown(member).replaceAll('"', "&quot;") + '">'
-      : "-";
     const platform = String(item.type || "-").toUpperCase();
     const date = item.live_info?.date?.start || item.created_at;
     const viewers = item.live_info?.viewers?.peak ??
       item.live_info?.viewers?.num ?? "-";
-    return "| " + (index + 1) + " | " + markdown(platform) + " | " + imageCell +
-      " | " + markdown(member) + " | " + markdown(title) + " | " +
-      markdown(formatWib(date)) + " | " + markdown(viewers) + " |";
+    const thumbnail = image
+      ? '<img src="' + html(image) + '" width="56" alt="' + html(member) + '">'
+      : "-";
+
+    return "<tr>" +
+      '<td width="32" align="right">' + (index + 1) + "</td>" +
+      '<td width="52">' + html(platform) + "</td>" +
+      '<td width="62" align="center">' + thumbnail + "</td>" +
+      '<td width="70">' + html(member) + "</td>" +
+      '<td width="125">' + html(shortTitle(title)) + "</td>" +
+      '<td width="88">' + html(formatTableTime(date)) + "</td>" +
+      '<td width="96" align="right">' + html(viewers) + "</td>" +
+      "</tr>";
   });
 
   const updated = formatWib(new Date().toISOString());
@@ -110,9 +145,22 @@ async function main() {
     "",
     "Total: **" + all.length + " live** · Terbaru di atas, pertama di bawah · Diperbarui: " + updated,
     "",
-    "| No | Platform | Thumbnail | Member | Judul | Waktu | Jumlah penonton |",
-    "|---:|---|:---:|---|---|---|---:|",
+    "Semua waktu pada tabel menggunakan WIB.",
+    "",
+    '<table width="100%">',
+    "<thead><tr>" +
+      '<th width="32" align="right">No</th>' +
+      '<th width="52">Platform</th>' +
+      '<th width="62" align="center">Thumbnail</th>' +
+      '<th width="70">Member</th>' +
+      '<th width="125">Judul</th>' +
+      '<th width="88">Waktu</th>' +
+      '<th width="96" align="right">Jumlah penonton</th>' +
+      "</tr></thead>",
+    "<tbody>",
     ...rows.reverse(),
+    "</tbody>",
+    "</table>",
     "",
   ].join(String.fromCharCode(10));
 
