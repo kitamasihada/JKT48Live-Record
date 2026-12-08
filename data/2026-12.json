@@ -15003,5 +15003,235 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725791796741708",
+    "data_id": "125725791796741708",
+    "slug": "Sona08Dec2026Part1",
+    "live_id": "haloooo-261208215501",
+    "room_id": 572579,
+    "type": "idn",
+    "created_at": "2026-12-08T15:57:44.796Z",
+    "live_info": {
+      "duration": 3758796,
+      "date": {
+        "start": "2026-12-08T14:55:06.000Z",
+        "end": "2026-12-08T15:57:44.796Z"
+      },
+      "viewers": {
+        "peak": 3794,
+        "num": 3794,
+        "active": 1269,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1419,
+        "users": 121
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+      "username": "jkt48_sona",
+      "slug": "haloooo-261208215501",
+      "title": "haloooo",
+      "image": "https://cdn.idn.app/livestream/2116bfd72ea92a040cf3b6b8cd3bdd75.webp"
+    },
+    "points": 550,
+    "total_gifts": 550,
+    "c_gift": 1375000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Sona Kalyana",
+      "nickname": "Sona",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "url": "sona",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725731796741858",
+    "data_id": "125725731796741858",
+    "slug": "Bella08Dec2026Part1",
+    "live_id": "hellooo-261208215730",
+    "room_id": 572573,
+    "type": "idn",
+    "created_at": "2026-12-08T16:00:26.811Z",
+    "live_info": {
+      "duration": 3770811,
+      "date": {
+        "start": "2026-12-08T14:57:36.000Z",
+        "end": "2026-12-08T16:00:26.811Z"
+      },
+      "viewers": {
+        "peak": 4385,
+        "num": 4385,
+        "active": 1521,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 476,
+        "users": 112
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+      "username": "jkt48_bella",
+      "slug": "hellooo-261208215730",
+      "title": "Hellooo",
+      "image": "https://cdn.idn.app/livestream/9a70deefaa8364afa7256e5c18589266.webp"
+    },
+    "points": 1044,
+    "total_gifts": 1044,
+    "c_gift": 2610000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Christabella Bonita",
+      "nickname": "Bella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "url": "bella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725891796741864",
+    "data_id": "125725891796741864",
+    "slug": "Fera08Dec2026Part1",
+    "live_id": "ayo-masuk-261208215738",
+    "room_id": 572589,
+    "type": "idn",
+    "created_at": "2026-12-08T16:00:38.811Z",
+    "live_info": {
+      "duration": 3777811,
+      "date": {
+        "start": "2026-12-08T14:57:41.000Z",
+        "end": "2026-12-08T16:00:38.811Z"
+      },
+      "viewers": {
+        "peak": 2585,
+        "num": 2585,
+        "active": 1038,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 974,
+        "users": 101
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/POC6D488qiQY",
+      "username": "jkt48_fera",
+      "slug": "ayo-masuk-261208215738",
+      "title": "Ayo masuk",
+      "image": "https://cdn.idn.app/livestream/ff9e54651b4d2851ad16e1c5955dc0b5.webp"
+    },
+    "points": 739,
+    "total_gifts": 739,
+    "c_gift": 1847500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Afera Thalia",
+      "nickname": "Fera",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "url": "fera",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725751796741666",
+    "data_id": "125725751796741666",
+    "slug": "Rara08Dec2026Part1",
+    "live_id": "hiii-261208215412",
+    "room_id": 572575,
+    "type": "idn",
+    "created_at": "2026-12-08T16:02:20.823Z",
+    "live_info": {
+      "duration": 4084823,
+      "date": {
+        "start": "2026-12-08T14:54:16.000Z",
+        "end": "2026-12-08T16:02:20.823Z"
+      },
+      "viewers": {
+        "peak": 2981,
+        "num": 2981,
+        "active": 813,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 541,
+        "users": 81
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+      "username": "jkt48_rara",
+      "slug": "hiii-261208215412",
+      "title": "Hiii",
+      "image": "https://cdn.idn.app/livestream/3e907309ad89700e20b7dd07ab055fd8.webp"
+    },
+    "points": 394,
+    "total_gifts": 394,
+    "c_gift": 985000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fatimah Azzahra",
+      "nickname": "Rara",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "url": "rara",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725771796741708",
+    "data_id": "125725771796741708",
+    "slug": "Jazzy08Dec2026Part1",
+    "live_id": "jeji-pokonya-261208215501",
+    "room_id": 572577,
+    "type": "idn",
+    "created_at": "2026-12-08T16:03:02.822Z",
+    "live_info": {
+      "duration": 4076822,
+      "date": {
+        "start": "2026-12-08T14:55:06.000Z",
+        "end": "2026-12-08T16:03:02.822Z"
+      },
+      "viewers": {
+        "peak": 4254,
+        "num": 4254,
+        "active": 1347,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2718,
+        "users": 162
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/AxffR6zxB39X",
+      "username": "jkt48_jazzy",
+      "slug": "jeji-pokonya-261208215501",
+      "title": "jeji pokonya",
+      "image": "https://cdn.idn.app/livestream/db055e1c1d8e45a3d1ae2830841bcb5d.webp"
+    },
+    "points": 960,
+    "total_gifts": 960,
+    "c_gift": 2400000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Putry Jazyta",
+      "nickname": "Jazzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "url": "jazzy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
