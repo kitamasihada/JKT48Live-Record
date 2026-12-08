@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24020 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 21.29 WIB
+Total: **24022 live** · Terbaru di atas, pertama di bawah · Diperbarui: 08/12/2026 21.34 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24022</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1d28733f7a5cd239fb4723960198e95b.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">08/12 20.29</td><td width="72" align="right">4281</td></tr>
+<tr><td width="28" align="right">24021</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/011e8e41ab89e23cc3053308ef3c45b4.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 20.29</td><td width="72" align="right">5454</td></tr>
 <tr><td width="28" align="right">24020</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/375de78972243ba4e8172b90ed571a7e.webp" width="56" alt="Lia"></td><td width="56">Lia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 19.28</td><td width="72" align="right">2580</td></tr>
 <tr><td width="28" align="right">24019</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2e0f4d271cbf6686c3456201e6cda23a.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">08/12 19.06</td><td width="72" align="right">4105</td></tr>
 <tr><td width="28" align="right">24018</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/70ea99333dc7bb96184ca94fe2e64c5a.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">mlm</td><td width="70">08/12 19.07</td><td width="72" align="right">4053</td></tr>
