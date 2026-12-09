@@ -15831,5 +15831,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123181171796804203",
+    "data_id": "123181171796804203",
+    "slug": "Gita09Dec2026Part1",
+    "live_id": "gits-261209151631",
+    "room_id": 318117,
+    "type": "idn",
+    "created_at": "2026-12-09T09:18:19.605Z",
+    "live_info": {
+      "duration": 3702605,
+      "date": {
+        "start": "2026-12-09T08:16:37.000Z",
+        "end": "2026-12-09T09:18:19.605Z"
+      },
+      "viewers": {
+        "peak": 6569,
+        "num": 6569,
+        "active": 1735,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 723,
+        "users": 172
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/jmcS5HF2Xazj",
+      "username": "jkt48_gita",
+      "slug": "gits-261209151631",
+      "title": "Gits",
+      "image": "https://cdn.idn.app/livestream/659abcd4d5fec565b95d8e48a716b117.webp"
+    },
+    "points": 1192,
+    "total_gifts": 1192,
+    "c_gift": 2980000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
