@@ -16751,5 +16751,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470671796819174",
+    "data_id": "125470671796819174",
+    "slug": "Giaa09Dec2026Part1",
+    "live_id": "p-261209192605",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-12-09T13:00:20.617Z",
+    "live_info": {
+      "duration": 2049617,
+      "date": {
+        "start": "2026-12-09T12:26:11.000Z",
+        "end": "2026-12-09T13:00:20.617Z"
+      },
+      "viewers": {
+        "peak": 1851,
+        "num": 1851,
+        "active": 739,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 615,
+        "users": 100
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "username": "jkt48_giaa",
+      "slug": "p-261209192605",
+      "title": "p",
+      "image": "https://cdn.idn.app/livestream/d8c849f9afc8b5ec3abe8a2227d900a3.webp"
+    },
+    "points": 397,
+    "total_gifts": 397,
+    "c_gift": 992500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100651796818172",
+    "data_id": "125100651796818172",
+    "slug": "Nachia09Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261209190921",
+    "room_id": 510065,
+    "type": "idn",
+    "created_at": "2026-12-09T13:03:44.635Z",
+    "live_info": {
+      "duration": 3256635,
+      "date": {
+        "start": "2026-12-09T12:09:28.000Z",
+        "end": "2026-12-09T13:03:44.635Z"
+      },
+      "viewers": {
+        "peak": 6460,
+        "num": 6460,
+        "active": 2604,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3250,
+        "users": 431
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/7GRCSbmwgd4L",
+      "username": "jkt48_nachia",
+      "slug": "ayo-ngobrol-bareng-261209190921",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/a033fc6eb33cfb628539b99636796bfd.webp"
+    },
+    "points": 2108,
+    "total_gifts": 2108,
+    "c_gift": 5270000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nina Tutachia",
+      "nickname": "Nachia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "url": "nachia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

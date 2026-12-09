@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24061 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 19.59 WIB
+Total: **24063 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 20.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24063</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a033fc6eb33cfb628539b99636796bfd.webp" width="56" alt="Nachia"></td><td width="56">Nachia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 19.09</td><td width="72" align="right">6460</td></tr>
+<tr><td width="28" align="right">24062</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d8c849f9afc8b5ec3abe8a2227d900a3.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">09/12 19.26</td><td width="72" align="right">1851</td></tr>
 <tr><td width="28" align="right">24061</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ee0f4879f8032879d3a3024f7311186e.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">p</td><td width="70">09/12 18.51</td><td width="72" align="right">5372</td></tr>
 <tr><td width="28" align="right">24060</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f4fc7b0c187f3c069470a9534817eea8.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 18.46</td><td width="72" align="right">4719</td></tr>
 <tr><td width="28" align="right">24059</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0915945856fdbfdccf54fc62dad9f7f1.webp" width="56" alt="Heidi"></td><td width="56">Heidi</td><td width="90">sore</td><td width="70">09/12 18.30</td><td width="72" align="right">3217</td></tr>
