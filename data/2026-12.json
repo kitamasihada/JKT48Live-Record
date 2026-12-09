@@ -17073,5 +17073,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124007171796824430",
+    "data_id": "124007171796824430",
+    "slug": "Lyn09Dec2026Part1",
+    "live_id": "hi-261209205336",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-12-09T14:26:02.975Z",
+    "live_info": {
+      "duration": 1937975,
+      "date": {
+        "start": "2026-12-09T13:53:45.000Z",
+        "end": "2026-12-09T14:26:02.975Z"
+      },
+      "viewers": {
+        "peak": 2523,
+        "num": 2523,
+        "active": 995,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 279,
+        "users": 84
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+      "username": "jkt48_lyn",
+      "slug": "hi-261209205336",
+      "title": "hi",
+      "image": "https://cdn.idn.app/livestream/ed2940ea5ea9f944da2169a9bc0e9198.webp"
+    },
+    "points": 1886,
+    "total_gifts": 1886,
+    "c_gift": 4715000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007181796825222",
+    "data_id": "124007181796825222",
+    "slug": "Raisha09Dec2026Part2",
+    "live_id": "ayo-ngobrol-bareng-261209210636",
+    "room_id": 400718,
+    "type": "idn",
+    "created_at": "2026-12-09T14:26:56.975Z",
+    "live_info": {
+      "duration": 1201975,
+      "date": {
+        "start": "2026-12-09T14:06:55.000Z",
+        "end": "2026-12-09T14:26:56.975Z"
+      },
+      "viewers": {
+        "peak": 1394,
+        "num": 1394,
+        "active": 699,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 371,
+        "users": 59
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+      "username": "jkt48_raisha",
+      "slug": "ayo-ngobrol-bareng-261209210636",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/95512f5c12f978f12439cb83d0421ee2.webp"
+    },
+    "points": 139,
+    "total_gifts": 139,
+    "c_gift": 347500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007151796824430",
+    "data_id": "124007151796824430",
+    "slug": "Ella09Dec2026Part1",
+    "live_id": "yey-261209205339",
+    "room_id": 400715,
+    "type": "idn",
+    "created_at": "2026-12-09T14:28:02.980Z",
+    "live_info": {
+      "duration": 2058980,
+      "date": {
+        "start": "2026-12-09T13:53:44.000Z",
+        "end": "2026-12-09T14:28:02.980Z"
+      },
+      "viewers": {
+        "peak": 4529,
+        "num": 4529,
+        "active": 1774,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 752,
+        "users": 146
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/i5RIo9CuCp8b",
+      "username": "jkt48_ella",
+      "slug": "yey-261209205339",
+      "title": "yey",
+      "image": "https://cdn.idn.app/livestream/61f2ec05bfd33dfdbd1bdb3da4decd52.webp"
+    },
+    "points": 408,
+    "total_gifts": 408,
+    "c_gift": 1020000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gabriela Abigail Mewengkang",
+      "nickname": "Ella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "url": "ella",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
