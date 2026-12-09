@@ -16981,5 +16981,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614521796823998",
+    "data_id": "124614521796823998",
+    "slug": "Anindya09Dec2026Part1",
+    "live_id": "hlo-261209204625",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-12-09T14:17:08.950Z",
+    "live_info": {
+      "duration": 1836950,
+      "date": {
+        "start": "2026-12-09T13:46:32.000Z",
+        "end": "2026-12-09T14:17:08.950Z"
+      },
+      "viewers": {
+        "peak": 3105,
+        "num": 3105,
+        "active": 1361,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 315,
+        "users": 81
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
+      "username": "jkt48_anindya",
+      "slug": "hlo-261209204625",
+      "title": "hlo",
+      "image": "https://cdn.idn.app/livestream/fd28b14985e8bb198f9f3e240a73804e.webp"
+    },
+    "points": 187,
+    "total_gifts": 187,
+    "c_gift": 467500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100701796823374",
+    "data_id": "125100701796823374",
+    "slug": "Ribka09Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261209203602",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-12-09T14:17:44.951Z",
+    "live_info": {
+      "duration": 2497951,
+      "date": {
+        "start": "2026-12-09T13:36:07.000Z",
+        "end": "2026-12-09T14:17:44.951Z"
+      },
+      "viewers": {
+        "peak": 6831,
+        "num": 6831,
+        "active": 2443,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 598,
+        "users": 163
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
+      "username": "jkt48_ribka",
+      "slug": "ayo-ngobrol-bareng-261209203602",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/1da9425eddd467fef8fff9d1994eb382.webp"
+    },
+    "points": 559,
+    "total_gifts": 559,
+    "c_gift": 1397500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24066 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 21.15 WIB
+Total: **24068 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 21.23 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24068</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1da9425eddd467fef8fff9d1994eb382.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 20.36</td><td width="72" align="right">6831</td></tr>
+<tr><td width="28" align="right">24067</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fd28b14985e8bb198f9f3e240a73804e.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">09/12 20.46</td><td width="72" align="right">3105</td></tr>
 <tr><td width="28" align="right">24066</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8f92ae428604c19dfa32111ee9f4ec18.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">09/12 20.08</td><td width="72" align="right">12210</td></tr>
 <tr><td width="28" align="right">24065</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cd3bad3139c03c3f289bd6ae16899498.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 20.53</td><td width="72" align="right">1410</td></tr>
 <tr><td width="28" align="right">24064</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/733563c6895524c698e9a99b6c643166.webp" width="56" alt="Nala"></td><td width="56">Nala</td><td width="90">lalalaaaa</td><td width="70">09/12 20.08</td><td width="72" align="right">12894</td></tr>
