@@ -15877,5 +15877,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099851796804605",
+    "data_id": "125099851796804605",
+    "slug": "Aralie09Dec2026Part1",
+    "live_id": "absen-dulu-261209152314",
+    "room_id": 509985,
+    "type": "idn",
+    "created_at": "2026-12-09T09:26:19.659Z",
+    "live_info": {
+      "duration": 3779659,
+      "date": {
+        "start": "2026-12-09T08:23:20.000Z",
+        "end": "2026-12-09T09:26:19.659Z"
+      },
+      "viewers": {
+        "peak": 12166,
+        "num": 12166,
+        "active": 3696,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2609,
+        "users": 354
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
+      "username": "jkt48_aralie",
+      "slug": "absen-dulu-261209152314",
+      "title": "absen dulu ",
+      "image": "https://cdn.idn.app/livestream/aa3ba4e97c99495cbd0f5a8e9bd6bd20.webp"
+    },
+    "points": 1179,
+    "total_gifts": 1179,
+    "c_gift": 2947500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Abigail Rachel",
+      "nickname": "Aralie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "url": "aralie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001796804593",
+    "data_id": "125100001796804593",
+    "slug": "Erine09Dec2026Part1",
+    "live_id": "hai-261209152306",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-12-09T09:26:19.659Z",
+    "live_info": {
+      "duration": 3788659,
+      "date": {
+        "start": "2026-12-09T08:23:11.000Z",
+        "end": "2026-12-09T09:26:19.659Z"
+      },
+      "viewers": {
+        "peak": 12303,
+        "num": 12303,
+        "active": 3920,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2595,
+        "users": 340
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+      "username": "jkt48_erine",
+      "slug": "hai-261209152306",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/9f2ade1d8e9a50351cbf174244fb530f.webp"
+    },
+    "points": 976,
+    "total_gifts": 976,
+    "c_gift": 2440000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001796808403",
+    "data_id": "125100001796808403",
+    "slug": "Erine09Dec2026Part2",
+    "live_id": "hai-261209162631",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-12-09T09:28:07.666Z",
+    "live_info": {
+      "duration": 91666,
+      "date": {
+        "start": "2026-12-09T09:26:36.000Z",
+        "end": "2026-12-09T09:28:07.666Z"
+      },
+      "viewers": {
+        "peak": 440,
+        "num": 440,
+        "active": 245,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 52,
+        "users": 37
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+      "username": "jkt48_erine",
+      "slug": "hai-261209162631",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/631c0d578bf25ef6ba878b3431f8ed1b.webp"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

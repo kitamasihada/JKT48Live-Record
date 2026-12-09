@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24042 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 16.24 WIB
+Total: **24045 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 16.29 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24045</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/631c0d578bf25ef6ba878b3431f8ed1b.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">09/12 16.26</td><td width="72" align="right">440</td></tr>
+<tr><td width="28" align="right">24044</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9f2ade1d8e9a50351cbf174244fb530f.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">09/12 15.23</td><td width="72" align="right">12303</td></tr>
+<tr><td width="28" align="right">24043</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aa3ba4e97c99495cbd0f5a8e9bd6bd20.webp" width="56" alt="Aralie"></td><td width="56">Aralie</td><td width="90">absen dulu</td><td width="70">09/12 15.23</td><td width="72" align="right">12166</td></tr>
 <tr><td width="28" align="right">24042</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/659abcd4d5fec565b95d8e48a716b117.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">09/12 15.16</td><td width="72" align="right">6569</td></tr>
 <tr><td width="28" align="right">24041</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/61cd9a9645c8f0b4ab5da812ab572c26.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">09/12 14.45</td><td width="72" align="right">5056</td></tr>
 <tr><td width="28" align="right">24040</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c7bf5a67653789de5649d91ddfb40219.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 14.33</td><td width="72" align="right">5652</td></tr>
