@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24045 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 16.29 WIB
+Total: **24047 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 16.34 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24047</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/adfabd508d3a651eb2809918e9c705bd.webp" width="56" alt="Lana"></td><td width="56">Lana</td><td width="90">Haii</td><td width="70">09/12 15.29</td><td width="72" align="right">7971</td></tr>
+<tr><td width="28" align="right">24046</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/46f7783db953fb0b89774920c48b195a.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">09/12 16.28</td><td width="72" align="right">198</td></tr>
 <tr><td width="28" align="right">24045</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/631c0d578bf25ef6ba878b3431f8ed1b.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">09/12 16.26</td><td width="72" align="right">440</td></tr>
 <tr><td width="28" align="right">24044</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9f2ade1d8e9a50351cbf174244fb530f.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">09/12 15.23</td><td width="72" align="right">12303</td></tr>
 <tr><td width="28" align="right">24043</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aa3ba4e97c99495cbd0f5a8e9bd6bd20.webp" width="56" alt="Aralie"></td><td width="56">Aralie</td><td width="90">absen dulu</td><td width="70">09/12 15.23</td><td width="72" align="right">12166</td></tr>
