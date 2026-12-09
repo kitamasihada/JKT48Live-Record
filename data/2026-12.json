@@ -16843,5 +16843,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100711796821730",
+    "data_id": "125100711796821730",
+    "slug": "Nala09Dec2026Part1",
+    "live_id": "lalalaaaa-261209200835",
+    "room_id": 510071,
+    "type": "idn",
+    "created_at": "2026-12-09T14:05:20.905Z",
+    "live_info": {
+      "duration": 3397905,
+      "date": {
+        "start": "2026-12-09T13:08:43.000Z",
+        "end": "2026-12-09T14:05:20.905Z"
+      },
+      "viewers": {
+        "peak": 12894,
+        "num": 12894,
+        "active": 4016,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2489,
+        "users": 532
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/Pqb57KR18YXr",
+      "username": "jkt48_nala",
+      "slug": "lalalaaaa-261209200835",
+      "title": "lalalaaaa",
+      "image": "https://cdn.idn.app/livestream/733563c6895524c698e9a99b6c643166.webp"
+    },
+    "points": 1317,
+    "total_gifts": 1317,
+    "c_gift": 3292500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Shabilqis Naila",
+      "nickname": "Nala",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "url": "nala",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007181796824406",
+    "data_id": "124007181796824406",
+    "slug": "Raisha09Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261209205312",
+    "room_id": 400718,
+    "type": "idn",
+    "created_at": "2026-12-09T14:06:14.908Z",
+    "live_info": {
+      "duration": 776908,
+      "date": {
+        "start": "2026-12-09T13:53:18.000Z",
+        "end": "2026-12-09T14:06:14.908Z"
+      },
+      "viewers": {
+        "peak": 1410,
+        "num": 1410,
+        "active": 461,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 141,
+        "users": 45
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+      "username": "jkt48_raisha",
+      "slug": "ayo-ngobrol-bareng-261209205312",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/cd3bad3139c03c3f289bd6ae16899498.webp"
+    },
+    "points": 11,
+    "total_gifts": 11,
+    "c_gift": 27500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614791796821718",
+    "data_id": "124614791796821718",
+    "slug": "Greesel09Dec2026Part1",
+    "live_id": "helow-261209200830",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-12-09T14:06:14.908Z",
+    "live_info": {
+      "duration": 3459908,
+      "date": {
+        "start": "2026-12-09T13:08:35.000Z",
+        "end": "2026-12-09T14:06:14.908Z"
+      },
+      "viewers": {
+        "peak": 12210,
+        "num": 12210,
+        "active": 3380,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 964,
+        "users": 254
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+      "username": "jkt48_greesel",
+      "slug": "helow-261209200830",
+      "title": "helow",
+      "image": "https://cdn.idn.app/livestream/8f92ae428604c19dfa32111ee9f4ec18.webp"
+    },
+    "points": 866,
+    "total_gifts": 866,
+    "c_gift": 2165000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
