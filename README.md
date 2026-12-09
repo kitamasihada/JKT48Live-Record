@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24057 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 19.35 WIB
+Total: **24059 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 19.39 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24059</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0915945856fdbfdccf54fc62dad9f7f1.webp" width="56" alt="Heidi"></td><td width="56">Heidi</td><td width="90">sore</td><td width="70">09/12 18.30</td><td width="72" align="right">3217</td></tr>
+<tr><td width="28" align="right">24058</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c984974872db96492e35747b2b3dbf78.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">yu</td><td width="70">09/12 19.05</td><td width="72" align="right">1702</td></tr>
 <tr><td width="28" align="right">24057</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/33e97cd33f39b3ce9eb4460e45bf8898.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">ada apa???</td><td width="70">09/12 17.40</td><td width="72" align="right">3405</td></tr>
 <tr><td width="28" align="right">24056</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/199c8543e3ce154536f95136ec39df3e.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Hiii</td><td width="70">09/12 17.44</td><td width="72" align="right">2377</td></tr>
 <tr><td width="28" align="right">24055</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e7a5d1055051be9089d62439117409ac.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">jeji pokonya</td><td width="70">09/12 17.11</td><td width="72" align="right">3800</td></tr>
