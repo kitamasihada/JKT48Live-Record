@@ -17211,5 +17211,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182271796823092",
+    "data_id": "123182271796823092",
+    "slug": "Indah09Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261209203117",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-12-09T14:29:44.985Z",
+    "live_info": {
+      "duration": 3498985,
+      "date": {
+        "start": "2026-12-09T13:31:26.000Z",
+        "end": "2026-12-09T14:29:44.985Z"
+      },
+      "viewers": {
+        "peak": 12418,
+        "num": 12418,
+        "active": 3369,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1660,
+        "users": 262
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+      "username": "jkt48_indah",
+      "slug": "ayo-ngobrol-bareng-261209203117",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/5860c7f6d2606facdd799767277c7294.webp"
+    },
+    "points": 191,
+    "total_gifts": 191,
+    "c_gift": 477500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182331796822996",
+    "data_id": "123182331796822996",
+    "slug": "Marsha09Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261209202944",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-09T14:29:50.985Z",
+    "live_info": {
+      "duration": 3601985,
+      "date": {
+        "start": "2026-12-09T13:29:49.000Z",
+        "end": "2026-12-09T14:29:50.985Z"
+      },
+      "viewers": {
+        "peak": 16059,
+        "num": 16059,
+        "active": 4402,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3077,
+        "users": 382
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-261209202944",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/ecd4e5783c2c122e2d6eaab789267e74.webp"
+    },
+    "points": 956,
+    "total_gifts": 956,
+    "c_gift": 2390000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181121796823152",
+    "data_id": "123181121796823152",
+    "slug": "Christy09Dec2026Part1",
+    "live_id": "wedeh-261209203222",
+    "room_id": 318112,
+    "type": "idn",
+    "created_at": "2026-12-09T14:33:33.001Z",
+    "live_info": {
+      "duration": 3664001,
+      "date": {
+        "start": "2026-12-09T13:32:29.000Z",
+        "end": "2026-12-09T14:33:33.001Z"
+      },
+      "viewers": {
+        "peak": 19296,
+        "num": 19296,
+        "active": 5271,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4613,
+        "users": 658
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/m1hxktxu0xLI",
+      "username": "jkt48_christy",
+      "slug": "wedeh-261209203222",
+      "title": "Wedeh",
+      "image": "https://cdn.idn.app/livestream/56c952a614e33dce58d2ad3b4d60c9ea.webp"
+    },
+    "points": 3184,
+    "total_gifts": 3184,
+    "c_gift": 7960000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Angelina Christy",
+      "nickname": "Christy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "url": "christy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24071 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 21.30 WIB
+Total: **24074 live** · Terbaru di atas, pertama di bawah · Diperbarui: 09/12/2026 21.40 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24074</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/56c952a614e33dce58d2ad3b4d60c9ea.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">09/12 20.32</td><td width="72" align="right">19296</td></tr>
+<tr><td width="28" align="right">24073</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ecd4e5783c2c122e2d6eaab789267e74.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 20.29</td><td width="72" align="right">16059</td></tr>
+<tr><td width="28" align="right">24072</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5860c7f6d2606facdd799767277c7294.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 20.31</td><td width="72" align="right">12418</td></tr>
 <tr><td width="28" align="right">24071</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/61f2ec05bfd33dfdbd1bdb3da4decd52.webp" width="56" alt="Ella"></td><td width="56">Ella</td><td width="90">yey</td><td width="70">09/12 20.53</td><td width="72" align="right">4529</td></tr>
 <tr><td width="28" align="right">24070</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/95512f5c12f978f12439cb83d0421ee2.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">09/12 21.06</td><td width="72" align="right">1394</td></tr>
 <tr><td width="28" align="right">24069</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ed2940ea5ea9f944da2169a9bc0e9198.webp" width="56" alt="Lyn"></td><td width="56">Lyn</td><td width="90">hi</td><td width="70">09/12 20.53</td><td width="72" align="right">2523</td></tr>
