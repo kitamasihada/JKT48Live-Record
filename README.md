@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24093 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 19.58 WIB
+Total: **24096 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 20.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24096</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/69ddd64d28ccfd91852c55ee07d7caf5.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">10/12 19.01</td><td width="72" align="right">5328</td></tr>
+<tr><td width="28" align="right">24095</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/acc576e80293818adf6f0be54c52c0d0.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 19.02</td><td width="72" align="right">6421</td></tr>
+<tr><td width="28" align="right">24094</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/77db5a73462c5683ca58ba1daf2a75c4.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">sebelum vc😚</td><td width="70">10/12 19.01</td><td width="72" align="right">6194</td></tr>
 <tr><td width="28" align="right">24093</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/60b61e35a37ff06e2255d71245fe0984.webp" width="56" alt="Fritzy"></td><td width="56">Fritzy</td><td width="90">lalala hi</td><td width="70">10/12 18.51</td><td width="72" align="right">5385</td></tr>
 <tr><td width="28" align="right">24092</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/715fae064c41243c8e917e6c14a00843.webp" width="56" alt="Elin"></td><td width="56">Elin</td><td width="90">Hai</td><td width="70">10/12 18.05</td><td width="72" align="right">2649</td></tr>
 <tr><td width="28" align="right">24091</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/afc954f3d432f40f03a2889bd27319b2.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">10/12 16.12</td><td width="72" align="right">2602</td></tr>

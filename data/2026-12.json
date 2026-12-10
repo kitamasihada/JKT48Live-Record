@@ -18223,5 +18223,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182181796904121",
+    "data_id": "123182181796904121",
+    "slug": "Oniel10Dec2026Part1",
+    "live_id": "sebelum-vc-261210190153",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-12-10T13:02:14.048Z",
+    "live_info": {
+      "duration": 3616048,
+      "date": {
+        "start": "2026-12-10T12:01:58.000Z",
+        "end": "2026-12-10T13:02:14.048Z"
+      },
+      "viewers": {
+        "peak": 6194,
+        "num": 6194,
+        "active": 2120,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 669,
+        "users": 180
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+      "username": "jkt48_oniel",
+      "slug": "sebelum-vc-261210190153",
+      "title": "sebelum vc😚",
+      "image": "https://cdn.idn.app/livestream/77db5a73462c5683ca58ba1daf2a75c4.webp"
+    },
+    "points": 1189,
+    "total_gifts": 1189,
+    "c_gift": 2972500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182271796904127",
+    "data_id": "123182271796904127",
+    "slug": "Indah10Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261210190155",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-12-10T13:03:02.049Z",
+    "live_info": {
+      "duration": 3661049,
+      "date": {
+        "start": "2026-12-10T12:02:01.000Z",
+        "end": "2026-12-10T13:03:02.049Z"
+      },
+      "viewers": {
+        "peak": 6421,
+        "num": 6421,
+        "active": 2111,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 649,
+        "users": 155
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+      "username": "jkt48_indah",
+      "slug": "ayo-ngobrol-bareng-261210190155",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/acc576e80293818adf6f0be54c52c0d0.webp"
+    },
+    "points": 2755,
+    "total_gifts": 2755,
+    "c_gift": 6887500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181171796904121",
+    "data_id": "123181171796904121",
+    "slug": "Gita10Dec2026Part1",
+    "live_id": "gits-261210190154",
+    "room_id": 318117,
+    "type": "idn",
+    "created_at": "2026-12-10T13:03:08.049Z",
+    "live_info": {
+      "duration": 3669049,
+      "date": {
+        "start": "2026-12-10T12:01:59.000Z",
+        "end": "2026-12-10T13:03:08.049Z"
+      },
+      "viewers": {
+        "peak": 5328,
+        "num": 5328,
+        "active": 1840,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 481,
+        "users": 136
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/jmcS5HF2Xazj",
+      "username": "jkt48_gita",
+      "slug": "gits-261210190154",
+      "title": "Gits",
+      "image": "https://cdn.idn.app/livestream/69ddd64d28ccfd91852c55ee07d7caf5.webp"
+    },
+    "points": 1269,
+    "total_gifts": 1269,
+    "c_gift": 3172500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
