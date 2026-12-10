@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24085 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 16.04 WIB
+Total: **24087 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 16.09 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24087</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f9f5c75b414bfe640a479e736a6f4313.webp" width="56" alt="Lia"></td><td width="56">Lia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 16.05</td><td width="72" align="right">147</td></tr>
+<tr><td width="28" align="right">24086</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/38e31cb98d5ddca80d24c13497a47b24.webp" width="56" alt="Lia"></td><td width="56">Lia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 16.04</td><td width="72" align="right">30</td></tr>
 <tr><td width="28" align="right">24085</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/743b279321f8098b76de3c5bf9c42f1d.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 14.45</td><td width="72" align="right">3708</td></tr>
 <tr><td width="28" align="right">24084</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f771e622fc41be236d1d5139043f7bbd.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">10/12 15.10</td><td width="72" align="right">1621</td></tr>
 <tr><td width="28" align="right">24083</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4ece10b6d9f83fe8b624743134b41909.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">Gereemmmm</td><td width="70">10/12 14.35</td><td width="72" align="right">2868</td></tr>
