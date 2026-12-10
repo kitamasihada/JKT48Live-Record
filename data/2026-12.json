@@ -18591,5 +18591,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123325031796903113",
+    "data_id": "123325031796903113",
+    "slug": "Official10Dec2026Part1",
+    "live_id": "sambil-menggandeng-erat-tanganku-2026-12-10-261203214130",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-12-10T14:17:20.302Z",
+    "live_info": {
+      "duration": 9130302,
+      "date": {
+        "start": "2026-12-10T11:45:10.000Z",
+        "end": "2026-12-10T14:17:20.302Z"
+      },
+      "viewers": {
+        "peak": 778,
+        "num": 778,
+        "active": 151,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 868,
+        "users": 41
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+      "username": "jkt48-official",
+      "slug": "sambil-menggandeng-erat-tanganku-2026-12-10-261203214130",
+      "title": "Sambil Menggandeng Erat Tanganku - 2026/12/10",
+      "image": "https://cdn.idn.app/livestream/1e1246c049ea1bc135e3204de26021ff.webp"
+    },
+    "points": 253,
+    "total_gifts": 253,
+    "c_gift": 632500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
