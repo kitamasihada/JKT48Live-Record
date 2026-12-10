@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24099 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 21.09 WIB
+Total: **24101 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 21.14 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24101</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/34702a91902f96a030e31821c850b2fd.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">Hi</td><td width="70">10/12 20.37</td><td width="72" align="right">5237</td></tr>
+<tr><td width="28" align="right">24100</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/97af214e16d7d955cc21ceb490582c34.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hihihi</td><td width="70">10/12 20.09</td><td width="72" align="right">9553</td></tr>
 <tr><td width="28" align="right">24099</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/849a40e585e9e5755d0cdb6318fafdc6.webp" width="56" alt="Gracie"></td><td width="56">Gracie</td><td width="90">hiii</td><td width="70">10/12 20.01</td><td width="72" align="right">7272</td></tr>
 <tr><td width="28" align="right">24098</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3a5b905fde1321223249913655ea1f06.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">10/12 18.37</td><td width="72" align="right">12410</td></tr>
 <tr><td width="28" align="right">24097</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/145fd188958c895e43e875f88d90bb0c.webp" width="56" alt="Nayla"></td><td width="56">Nayla</td><td width="90">ないら</td><td width="70">10/12 18.37</td><td width="72" align="right">7239</td></tr>
