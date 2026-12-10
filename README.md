@@ -1,12 +1,16 @@
 # JKT48 Live History
 
-Total: **24077 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 15.04 WIB
+Total: **24081 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 15.08 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24081</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5c91db3d55af75cb65fe309a5ff2b282.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai</td><td width="70">10/12 14.00</td><td width="72" align="right">7237</td></tr>
+<tr><td width="28" align="right">24080</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aebd2cd95d35e172ebd4835e75c626ac.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">bub</td><td width="70">10/12 14.00</td><td width="72" align="right">7091</td></tr>
+<tr><td width="28" align="right">24079</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/931090505503e4299d04c91e2248be46.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 14.00</td><td width="72" align="right">5027</td></tr>
+<tr><td width="28" align="right">24078</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/00b9970a93c3372e39ead0d3e192aaf8.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">terimakaacii vc</td><td width="70">10/12 13.47</td><td width="72" align="right">4896</td></tr>
 <tr><td width="28" align="right">24077</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/dc95990caa370be2bf10990fea96dbc0.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">makan</td><td width="70">10/12 13.51</td><td width="72" align="right">4002</td></tr>
 <tr><td width="28" align="right">24076</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/552a9de2656aa3894321024eaa4b6f18.webp" width="56" alt="Aralie"></td><td width="56">Aralie</td><td width="90">absen dulu</td><td width="70">10/12 13.12</td><td width="72" align="right">6554</td></tr>
 <tr><td width="28" align="right">24075</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f3b5cd0f6a0226b27334bc462c12687d.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">10/12 12.02</td><td width="72" align="right">1851</td></tr>
