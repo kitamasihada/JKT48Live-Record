@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24102 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 21.44 WIB
+Total: **24104 live** · Terbaru di atas, pertama di bawah · Diperbarui: 10/12/2026 21.49 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24104</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b37ada3fbb3058f6a76bbf1d7f109481.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">10/12 20.41</td><td width="72" align="right">5495</td></tr>
+<tr><td width="28" align="right">24103</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e3564fbabeb145a01c1c70b031e81e2e.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">10/12 20.44</td><td width="72" align="right">5121</td></tr>
 <tr><td width="28" align="right">24102</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1e1246c049ea1bc135e3204de26021ff.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Sambil Menggandeng Er…</td><td width="70">10/12 18.45</td><td width="72" align="right">778</td></tr>
 <tr><td width="28" align="right">24101</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/34702a91902f96a030e31821c850b2fd.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">Hi</td><td width="70">10/12 20.37</td><td width="72" align="right">5237</td></tr>
 <tr><td width="28" align="right">24100</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/97af214e16d7d955cc21ceb490582c34.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hihihi</td><td width="70">10/12 20.09</td><td width="72" align="right">9553</td></tr>
