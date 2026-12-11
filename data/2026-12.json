@@ -19652,5 +19652,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182271796985101",
+    "data_id": "123182271796985101",
+    "slug": "Indah11Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261211173126",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-12-11T11:33:36.243Z",
+    "live_info": {
+      "duration": 3721243,
+      "date": {
+        "start": "2026-12-11T10:31:35.000Z",
+        "end": "2026-12-11T11:33:36.243Z"
+      },
+      "viewers": {
+        "peak": 8679,
+        "num": 8679,
+        "active": 2479,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1268,
+        "users": 208
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+      "username": "jkt48_indah",
+      "slug": "ayo-ngobrol-bareng-261211173126",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/2d676c38b6363dfa538111b40944e096.webp"
+    },
+    "points": 1039,
+    "total_gifts": 1039,
+    "c_gift": 2597500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007131796985089",
+    "data_id": "124007131796985089",
+    "slug": "Lia11Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261211173122",
+    "room_id": 400713,
+    "type": "idn",
+    "created_at": "2026-12-11T11:35:48.252Z",
+    "live_info": {
+      "duration": 3860252,
+      "date": {
+        "start": "2026-12-11T10:31:28.000Z",
+        "end": "2026-12-11T11:35:48.252Z"
+      },
+      "viewers": {
+        "peak": 5131,
+        "num": 5131,
+        "active": 1564,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 683,
+        "users": 130
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/QT8qkwRki3O9",
+      "username": "jkt48_lia",
+      "slug": "ayo-ngobrol-bareng-261211173122",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/60bc4ba7b7bd4f6e25d91e1d61a5b11b.webp"
+    },
+    "points": 838,
+    "total_gifts": 838,
+    "c_gift": 2095000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

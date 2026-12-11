@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24124 live** · Terbaru di atas, pertama di bawah · Diperbarui: 11/12/2026 18.34 WIB
+Total: **24126 live** · Terbaru di atas, pertama di bawah · Diperbarui: 11/12/2026 18.38 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24126</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/60bc4ba7b7bd4f6e25d91e1d61a5b11b.webp" width="56" alt="Lia"></td><td width="56">Lia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 17.31</td><td width="72" align="right">5131</td></tr>
+<tr><td width="28" align="right">24125</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2d676c38b6363dfa538111b40944e096.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 17.31</td><td width="72" align="right">8679</td></tr>
 <tr><td width="28" align="right">24124</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c1f85c2fddaa8d862c118285fe1f9a45.webp" width="56" alt="Lyn"></td><td width="56">Lyn</td><td width="90">hi</td><td width="70">11/12 17.26</td><td width="72" align="right">5050</td></tr>
 <tr><td width="28" align="right">24123</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7bbd73d35540c6719d110542d86bac01.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 17.14</td><td width="72" align="right">5037</td></tr>
 <tr><td width="28" align="right">24122</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b6f7deca407eff43d7cafe80154a38d8.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">Hellowww</td><td width="70">11/12 16.31</td><td width="72" align="right">2036</td></tr>
