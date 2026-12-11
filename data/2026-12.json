@@ -18913,5 +18913,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100111796969248",
+    "data_id": "125100111796969248",
+    "slug": "Fritzy11Dec2026Part1",
+    "live_id": "grwm-261211130713",
+    "room_id": 510011,
+    "type": "idn",
+    "created_at": "2026-12-11T07:29:59.060Z",
+    "live_info": {
+      "duration": 4961060,
+      "date": {
+        "start": "2026-12-11T06:07:18.000Z",
+        "end": "2026-12-11T07:29:59.060Z"
+      },
+      "viewers": {
+        "peak": 5971,
+        "num": 5971,
+        "active": 2757,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3480,
+        "users": 360
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+      "username": "jkt48_fritzy",
+      "slug": "grwm-261211130713",
+      "title": "GRWM",
+      "image": "https://cdn.idn.app/livestream/61cce06eafab230137b290f724330293.webp"
+    },
+    "points": 1826,
+    "total_gifts": 1826,
+    "c_gift": 4565000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fritzy Rosmerian",
+      "nickname": "Fritzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "url": "fritzy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
