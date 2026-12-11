@@ -19928,5 +19928,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182041796994174",
+    "data_id": "123182041796994174",
+    "slug": "Muthe11Dec2026Part1",
+    "live_id": "hi-261211200248",
+    "room_id": 318204,
+    "type": "idn",
+    "created_at": "2026-12-11T14:04:49.044Z",
+    "live_info": {
+      "duration": 3717044,
+      "date": {
+        "start": "2026-12-11T13:02:52.000Z",
+        "end": "2026-12-11T14:04:49.044Z"
+      },
+      "viewers": {
+        "peak": 6835,
+        "num": 6835,
+        "active": 2270,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1694,
+        "users": 305
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/vhoHIReOw6Av",
+      "username": "jkt48_muthe",
+      "slug": "hi-261211200248",
+      "title": "Hi",
+      "image": "https://cdn.idn.app/livestream/c609181d54206343a44062d14c025aee.webp"
+    },
+    "points": 1411,
+    "total_gifts": 1411,
+    "c_gift": 3527500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mutiara Azzahra",
+      "nickname": "Muthe",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "url": "muthe",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182281796994324",
+    "data_id": "123182281796994324",
+    "slug": "Jessi11Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261211200516",
+    "room_id": 318228,
+    "type": "idn",
+    "created_at": "2026-12-11T14:05:37.045Z",
+    "live_info": {
+      "duration": 3616045,
+      "date": {
+        "start": "2026-12-11T13:05:21.000Z",
+        "end": "2026-12-11T14:05:37.045Z"
+      },
+      "viewers": {
+        "peak": 5837,
+        "num": 5837,
+        "active": 1779,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 979,
+        "users": 170
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+      "username": "jkt48_jessi",
+      "slug": "ayo-ngobrol-bareng-261211200516",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/95d8b4f9e9c5e8b7cedac1059b979aa6.webp"
+    },
+    "points": 695,
+    "total_gifts": 695,
+    "c_gift": 1737500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031796989794",
+    "data_id": "123325031796989794",
+    "slug": "Official11Dec2026Part1",
+    "live_id": "kira-kira-girls-2026-12-11-261203214315",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-12-11T14:08:19.068Z",
+    "live_info": {
+      "duration": 8316068,
+      "date": {
+        "start": "2026-12-11T11:49:43.000Z",
+        "end": "2026-12-11T14:08:19.068Z"
+      },
+      "viewers": {
+        "peak": 316,
+        "num": 316,
+        "active": 102,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 484,
+        "users": 26
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+      "username": "jkt48-official",
+      "slug": "kira-kira-girls-2026-12-11-261203214315",
+      "title": "KIRA KIRA GIRLS - 2026/12/11",
+      "image": "https://cdn.idn.app/livestream/4890368dac677aeff2b0b1281c6e0b86.webp"
+    },
+    "points": 393,
+    "total_gifts": 393,
+    "c_gift": 982500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
