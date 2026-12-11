@@ -19191,52 +19191,6 @@
     }
   },
   {
-    "_id": "124614631796981369",
-    "data_id": "124614631796981369",
-    "slug": "Cynthia11Dec2026Part1",
-    "live_id": "ayo-ngobrol-bareng-261211162915",
-    "room_id": 461463,
-    "type": "idn",
-    "created_at": "2026-12-11T09:49:05.782Z",
-    "live_info": {
-      "duration": 1182782,
-      "date": {
-        "start": "2026-12-11T09:29:23.000Z",
-        "end": "2026-12-11T09:49:05.782Z"
-      },
-      "viewers": {
-        "peak": 2006,
-        "num": 2006,
-        "active": 819,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 359,
-        "users": 92
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
-      "username": "jkt48_cynthia",
-      "slug": "ayo-ngobrol-bareng-261211162915",
-      "title": "Ayo ngobrol bareng!",
-      "image": "https://cdn.idn.app/livestream/3c52c14df70cf8b5c8ac446f4e9e1722.webp"
-    },
-    "points": 340,
-    "total_gifts": 340,
-    "c_gift": 850000,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Cynthia Yaputera",
-      "nickname": "Cynthia",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
-      "url": "cynthia",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "124614661796979893",
     "data_id": "124614661796979893",
     "slug": "Danella11Dec2026Part1",
@@ -19370,6 +19324,52 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
       "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631796981369",
+    "data_id": "124614631796981369",
+    "slug": "Cynthia11Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261211162915",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-12-11T10:14:05.876Z",
+    "live_info": {
+      "duration": 2682876,
+      "date": {
+        "start": "2026-12-11T09:29:23.000Z",
+        "end": "2026-12-11T10:14:05.876Z"
+      },
+      "viewers": {
+        "peak": 2426,
+        "num": 2426,
+        "active": 819,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 373,
+        "users": 92
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+      "username": "jkt48_cynthia",
+      "slug": "ayo-ngobrol-bareng-261211162915",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/3c52c14df70cf8b5c8ac446f4e9e1722.webp"
+    },
+    "points": 340,
+    "total_gifts": 340,
+    "c_gift": 850000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
       "is_graduate": false,
       "is_official": false
     }
