@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24113 live** · Terbaru di atas, pertama di bawah · Diperbarui: 11/12/2026 16.49 WIB
+Total: **24116 live** · Terbaru di atas, pertama di bawah · Diperbarui: 11/12/2026 16.54 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24116</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f91ec523faca25b5af6bfb5917c899b9.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 16.04</td><td width="72" align="right">2284</td></tr>
+<tr><td width="28" align="right">24115</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3c52c14df70cf8b5c8ac446f4e9e1722.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 16.29</td><td width="72" align="right">2006</td></tr>
+<tr><td width="28" align="right">24114</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b6f7deca407eff43d7cafe80154a38d8.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">Hellowww</td><td width="70">11/12 16.31</td><td width="72" align="right">784</td></tr>
 <tr><td width="28" align="right">24113</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a14e33d71bcce6d8405a963c935cdfe8.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 16.00</td><td width="72" align="right">2311</td></tr>
 <tr><td width="28" align="right">24112</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/11e4deb9da9f47d0e3b6857cb3ca761f.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">11/12 15.22</td><td width="72" align="right">4124</td></tr>
 <tr><td width="28" align="right">24111</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5e84f3d332a25738cf316d618f56f2b5.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">11/12 14.48</td><td width="72" align="right">2810</td></tr>
