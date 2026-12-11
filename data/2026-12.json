@@ -19606,5 +19606,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124007171796984813",
+    "data_id": "124007171796984813",
+    "slug": "Lyn11Dec2026Part1",
+    "live_id": "hi-261211172642",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-12-11T11:28:24.227Z",
+    "live_info": {
+      "duration": 3694227,
+      "date": {
+        "start": "2026-12-11T10:26:50.000Z",
+        "end": "2026-12-11T11:28:24.227Z"
+      },
+      "viewers": {
+        "peak": 5050,
+        "num": 5050,
+        "active": 1135,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 566,
+        "users": 92
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+      "username": "jkt48_lyn",
+      "slug": "hi-261211172642",
+      "title": "hi",
+      "image": "https://cdn.idn.app/livestream/c1f85c2fddaa8d862c118285fe1f9a45.webp"
+    },
+    "points": 469,
+    "total_gifts": 469,
+    "c_gift": 1172500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
