@@ -20756,5 +20756,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182221797065405",
+    "data_id": "123182221797065405",
+    "slug": "Olla12Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261212154954",
+    "room_id": 318222,
+    "type": "idn",
+    "created_at": "2026-12-12T10:05:05.641Z",
+    "live_info": {
+      "duration": 4506641,
+      "date": {
+        "start": "2026-12-12T08:49:59.000Z",
+        "end": "2026-12-12T10:05:05.641Z"
+      },
+      "viewers": {
+        "peak": 6261,
+        "num": 6261,
+        "active": 1937,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1217,
+        "users": 197
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
+      "username": "jkt48_olla",
+      "slug": "ayo-ngobrol-bareng-261212154954",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/e90ab1c40ec186163c1f6c09fe4d7bf4.webp"
+    },
+    "points": 439,
+    "total_gifts": 439,
+    "c_gift": 1097500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182281797065327",
+    "data_id": "123182281797065327",
+    "slug": "Jessi12Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261212154831",
+    "room_id": 318228,
+    "type": "idn",
+    "created_at": "2026-12-12T10:05:05.641Z",
+    "live_info": {
+      "duration": 4586641,
+      "date": {
+        "start": "2026-12-12T08:48:39.000Z",
+        "end": "2026-12-12T10:05:05.641Z"
+      },
+      "viewers": {
+        "peak": 5812,
+        "num": 5812,
+        "active": 1844,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1101,
+        "users": 200
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+      "username": "jkt48_jessi",
+      "slug": "ayo-ngobrol-bareng-261212154831",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/10d0e436a8539a16a00a33174994e242.webp"
+    },
+    "points": 347,
+    "total_gifts": 347,
+    "c_gift": 867500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182331797065969",
+    "data_id": "123182331797065969",
+    "slug": "Marsha12Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261212155916",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-12T10:05:35.643Z",
+    "live_info": {
+      "duration": 3974643,
+      "date": {
+        "start": "2026-12-12T08:59:21.000Z",
+        "end": "2026-12-12T10:05:35.643Z"
+      },
+      "viewers": {
+        "peak": 6760,
+        "num": 6760,
+        "active": 2699,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 898,
+        "users": 195
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-261212155916",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/13c5271b2a332a39423fa17b4782e84a.webp"
+    },
+    "points": 1005,
+    "total_gifts": 1005,
+    "c_gift": 2512500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
