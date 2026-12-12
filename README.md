@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24144 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 16.05 WIB
+Total: **24145 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 16.14 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24145</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/092393da8579e5f6245c033f3c7ab2bb.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Cara Meminum Ramune -…</td><td width="70">12/12 13.44</td><td width="72" align="right">595</td></tr>
 <tr><td width="28" align="right">24144</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9029ce5569e2135f18dafffb64b1f64b.webp" width="56" alt="Elin"></td><td width="56">Elin</td><td width="90">Hai</td><td width="70">12/12 14.47</td><td width="72" align="right">2270</td></tr>
 <tr><td width="28" align="right">24143</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4c7909a4aa16a75f74b5ae26e9be5a1a.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Ayo ngobrol bareng!</td><td width="70">12/12 14.28</td><td width="72" align="right">2325</td></tr>
 <tr><td width="28" align="right">24142</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/178705eac6bef3a8885cab4e726d50c3.webp" width="56" alt="Virgi"></td><td width="56">Virgi</td><td width="90">iya</td><td width="70">12/12 14.28</td><td width="72" align="right">3580</td></tr>

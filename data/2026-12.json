@@ -20572,5 +20572,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123325031797057886",
+    "data_id": "123325031797057886",
+    "slug": "Official12Dec2026Part1",
+    "live_id": "cara-meminum-ramune-2026-12-12-261203214457",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-12-12T09:08:53.432Z",
+    "live_info": {
+      "duration": 8654432,
+      "date": {
+        "start": "2026-12-12T06:44:39.000Z",
+        "end": "2026-12-12T09:08:53.432Z"
+      },
+      "viewers": {
+        "peak": 595,
+        "num": 595,
+        "active": 172,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1109,
+        "users": 56
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+      "username": "jkt48-official",
+      "slug": "cara-meminum-ramune-2026-12-12-261203214457",
+      "title": "Cara Meminum Ramune - 2026/12/12",
+      "image": "https://cdn.idn.app/livestream/092393da8579e5f6245c033f3c7ab2bb.webp"
+    },
+    "points": 302,
+    "total_gifts": 302,
+    "c_gift": 755000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
