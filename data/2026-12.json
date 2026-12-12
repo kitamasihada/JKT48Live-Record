@@ -20666,98 +20666,6 @@
     }
   },
   {
-    "_id": "124614661797068861",
-    "data_id": "124614661797068861",
-    "slug": "Danella12Dec2026Part1",
-    "live_id": "ayo-ngobrol-bareng-261212164730",
-    "room_id": 461466,
-    "type": "idn",
-    "created_at": "2026-12-12T09:59:05.626Z",
-    "live_info": {
-      "duration": 688626,
-      "date": {
-        "start": "2026-12-12T09:47:37.000Z",
-        "end": "2026-12-12T09:59:05.626Z"
-      },
-      "viewers": {
-        "peak": 515,
-        "num": 515,
-        "active": 237,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 85,
-        "users": 27
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
-      "username": "jkt48_danella",
-      "slug": "ayo-ngobrol-bareng-261212164730",
-      "title": "Ayo ngobrol bareng!",
-      "image": "https://cdn.idn.app/livestream/7f6f89fc6c7673712f81dec568046506.webp"
-    },
-    "points": 200,
-    "total_gifts": 200,
-    "c_gift": 500000,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Dena Natalia",
-      "nickname": "Danella",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
-      "url": "danella",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
-    "_id": "124614651797068849",
-    "data_id": "124614651797068849",
-    "slug": "Daisy12Dec2026Part1",
-    "live_id": "ayo-ngobrol-bareng-261212164720",
-    "room_id": 461465,
-    "type": "idn",
-    "created_at": "2026-12-12T09:59:11.626Z",
-    "live_info": {
-      "duration": 706626,
-      "date": {
-        "start": "2026-12-12T09:47:25.000Z",
-        "end": "2026-12-12T09:59:11.626Z"
-      },
-      "viewers": {
-        "peak": 711,
-        "num": 711,
-        "active": 233,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 50,
-        "users": 15
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
-      "username": "jkt48_daisy",
-      "slug": "ayo-ngobrol-bareng-261212164720",
-      "title": "Ayo ngobrol bareng!",
-      "image": "https://cdn.idn.app/livestream/ce6eebb9e8c71b62633c624d372ec66d.webp"
-    },
-    "points": 5,
-    "total_gifts": 5,
-    "c_gift": 12500,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Desy Natalia",
-      "nickname": "Daisy",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
-      "url": "daisy",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "123182221797065405",
     "data_id": "123182221797065405",
     "slug": "Olla12Dec2026Part1",
@@ -20891,6 +20799,98 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
       "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651797068849",
+    "data_id": "124614651797068849",
+    "slug": "Daisy12Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261212164720",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-12-12T10:25:05.754Z",
+    "live_info": {
+      "duration": 2260754,
+      "date": {
+        "start": "2026-12-12T09:47:25.000Z",
+        "end": "2026-12-12T10:25:05.754Z"
+      },
+      "viewers": {
+        "peak": 1913,
+        "num": 1913,
+        "active": 469,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 110,
+        "users": 38
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
+      "username": "jkt48_daisy",
+      "slug": "ayo-ngobrol-bareng-261212164720",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/ce6eebb9e8c71b62633c624d372ec66d.webp"
+    },
+    "points": 59,
+    "total_gifts": 59,
+    "c_gift": 147500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661797068861",
+    "data_id": "124614661797068861",
+    "slug": "Danella12Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261212164730",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-12-12T10:25:53.758Z",
+    "live_info": {
+      "duration": 2296758,
+      "date": {
+        "start": "2026-12-12T09:47:37.000Z",
+        "end": "2026-12-12T10:25:53.758Z"
+      },
+      "viewers": {
+        "peak": 1609,
+        "num": 1609,
+        "active": 493,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 236,
+        "users": 41
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+      "username": "jkt48_danella",
+      "slug": "ayo-ngobrol-bareng-261212164730",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/7f6f89fc6c7673712f81dec568046506.webp"
+    },
+    "points": 263,
+    "total_gifts": 263,
+    "c_gift": 657500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
       "is_graduate": false,
       "is_official": false
     }
