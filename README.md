@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24134 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 14.09 WIB
+Total: **24136 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 14.14 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24136</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/409a8e2d5681d7c18685797cf10a27b6.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Aku lagi siap siap 🫰🏻</td><td width="70">12/12 14.10</td><td width="72" align="right">26</td></tr>
+<tr><td width="28" align="right">24135</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4a51214560c01fbaaa9c75bf71405575.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">12/12 13.00</td><td width="72" align="right">2908</td></tr>
 <tr><td width="28" align="right">24134</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e6269f2335682e5f64ab308aedeeb9a6.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Kangen ya?</td><td width="70">12/12 12.27</td><td width="72" align="right">2336</td></tr>
 <tr><td width="28" align="right">24133</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4890368dac677aeff2b0b1281c6e0b86.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">KIRA KIRA GIRLS - 202…</td><td width="70">11/12 18.49</td><td width="72" align="right">316</td></tr>
 <tr><td width="28" align="right">24132</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/95d8b4f9e9c5e8b7cedac1059b979aa6.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">Ayo ngobrol bareng!</td><td width="70">11/12 20.05</td><td width="72" align="right">5837</td></tr>
