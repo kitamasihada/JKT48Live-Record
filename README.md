@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24140 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 15.29 WIB
+Total: **24143 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 15.34 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24143</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4c7909a4aa16a75f74b5ae26e9be5a1a.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Ayo ngobrol bareng!</td><td width="70">12/12 14.28</td><td width="72" align="right">2325</td></tr>
+<tr><td width="28" align="right">24142</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/178705eac6bef3a8885cab4e726d50c3.webp" width="56" alt="Virgi"></td><td width="56">Virgi</td><td width="90">iya</td><td width="70">12/12 14.28</td><td width="72" align="right">3580</td></tr>
+<tr><td width="28" align="right">24141</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/975b5fde14639fcc317264bf3a913b20.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">mam</td><td width="70">12/12 14.27</td><td width="72" align="right">2629</td></tr>
 <tr><td width="28" align="right">24140</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7ad742d41bf9f8fa119547418d20784f.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Pppppp</td><td width="70">12/12 14.14</td><td width="72" align="right">3430</td></tr>
 <tr><td width="28" align="right">24139</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ec3bb3ecacd451bdb9447e1ee012260a.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">maaf 💗</td><td width="70">12/12 14.02</td><td width="72" align="right">3362</td></tr>
 <tr><td width="28" align="right">24138</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/342ea4aac4ae968cc204164e996515ef.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">12/12 13.30</td><td width="72" align="right">2692</td></tr>
