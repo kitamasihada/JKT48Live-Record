@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24138 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 15.19 WIB
+Total: **24140 live** · Terbaru di atas, pertama di bawah · Diperbarui: 12/12/2026 15.24 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24140</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7ad742d41bf9f8fa119547418d20784f.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Pppppp</td><td width="70">12/12 14.14</td><td width="72" align="right">3430</td></tr>
+<tr><td width="28" align="right">24139</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ec3bb3ecacd451bdb9447e1ee012260a.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">maaf 💗</td><td width="70">12/12 14.02</td><td width="72" align="right">3362</td></tr>
 <tr><td width="28" align="right">24138</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/342ea4aac4ae968cc204164e996515ef.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">12/12 13.30</td><td width="72" align="right">2692</td></tr>
 <tr><td width="28" align="right">24137</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/19e1a0b237c5db9998b385c8219ac2b9.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Haiiii</td><td width="70">12/12 14.11</td><td width="72" align="right">280</td></tr>
 <tr><td width="28" align="right">24136</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/409a8e2d5681d7c18685797cf10a27b6.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Aku lagi siap siap 🫰🏻</td><td width="70">12/12 14.10</td><td width="72" align="right">26</td></tr>
