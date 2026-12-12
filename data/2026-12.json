@@ -20250,5 +20250,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725891797057046",
+    "data_id": "125725891797057046",
+    "slug": "Fera12Dec2026Part1",
+    "live_id": "ayo-masuk-261212133035",
+    "room_id": 572589,
+    "type": "idn",
+    "created_at": "2026-12-12T07:42:23.075Z",
+    "live_info": {
+      "duration": 4303075,
+      "date": {
+        "start": "2026-12-12T06:30:40.000Z",
+        "end": "2026-12-12T07:42:23.075Z"
+      },
+      "viewers": {
+        "peak": 2692,
+        "num": 2692,
+        "active": 1188,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1220,
+        "users": 177
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/POC6D488qiQY",
+      "username": "jkt48_fera",
+      "slug": "ayo-masuk-261212133035",
+      "title": "Ayo masuk",
+      "image": "https://cdn.idn.app/livestream/342ea4aac4ae968cc204164e996515ef.webp"
+    },
+    "points": 314,
+    "total_gifts": 314,
+    "c_gift": 785000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Afera Thalia",
+      "nickname": "Fera",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "url": "fera",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
