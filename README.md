@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24167 live** · Terbaru di atas, pertama di bawah · Diperbarui: 14/12/2026 18.04 WIB
+Total: **24168 live** · Terbaru di atas, pertama di bawah · Diperbarui: 14/12/2026 18.08 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24168</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2f835d90c94339f92adcbd0231ffa566.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">14/12 17.01</td><td width="72" align="right">4014</td></tr>
 <tr><td width="28" align="right">24167</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/beabf7b913660834b78abb829d40e7e3.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">ada apa???</td><td width="70">14/12 16.32</td><td width="72" align="right">5348</td></tr>
 <tr><td width="28" align="right">24166</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/36dfd993bb138a1aa8ec31baa641eb47.webp" width="56" alt="Lily"></td><td width="56">Lily</td><td width="90">Haii</td><td width="70">14/12 16.16</td><td width="72" align="right">6089</td></tr>
 <tr><td width="28" align="right">24165</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_<wbr>faye.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">-</td><td width="70">14/12 15.38</td><td width="72" align="right">1487</td></tr>
