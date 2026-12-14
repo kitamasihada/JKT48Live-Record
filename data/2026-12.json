@@ -22543,5 +22543,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470671797260415",
+    "data_id": "125470671797260415",
+    "slug": "Giaa14Dec2026Part1",
+    "live_id": "p-261214220003",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-12-14T16:13:10.126Z",
+    "live_info": {
+      "duration": 4380126,
+      "date": {
+        "start": "2026-12-14T15:00:10.000Z",
+        "end": "2026-12-14T16:13:10.126Z"
+      },
+      "viewers": {
+        "peak": 4560,
+        "num": 4560,
+        "active": 1010,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1143,
+        "users": 90
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "username": "jkt48_giaa",
+      "slug": "p-261214220003",
+      "title": "p ",
+      "image": "https://cdn.idn.app/livestream/e4b6c993c0c887318e34071077097d5e.webp"
+    },
+    "points": 1119,
+    "total_gifts": 1119,
+    "c_gift": 2797500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
