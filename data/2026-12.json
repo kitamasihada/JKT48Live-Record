@@ -21899,5 +21899,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725911797253311",
+    "data_id": "125725911797253311",
+    "slug": "Heidi14Dec2026Part1",
+    "live_id": "temenin-261214200139",
+    "room_id": 572591,
+    "type": "idn",
+    "created_at": "2026-12-14T14:14:15.743Z",
+    "live_info": {
+      "duration": 4349743,
+      "date": {
+        "start": "2026-12-14T13:01:46.000Z",
+        "end": "2026-12-14T14:14:15.743Z"
+      },
+      "viewers": {
+        "peak": 5298,
+        "num": 5298,
+        "active": 1594,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2343,
+        "users": 171
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
+      "username": "jkt48_heidi",
+      "slug": "temenin-261214200139",
+      "title": "temenin",
+      "image": "https://cdn.idn.app/livestream/3cd1786059ace30496edb088582356f8.webp"
+    },
+    "points": 1975,
+    "total_gifts": 1975,
+    "c_gift": 4937500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Heidi Suyangga",
+      "nickname": "Heidi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
+      "url": "heidi",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
