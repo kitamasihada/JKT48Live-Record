@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24181 live** · Terbaru di atas, pertama di bawah · Diperbarui: 14/12/2026 22.24 WIB
+Total: **24183 live** · Terbaru di atas, pertama di bawah · Diperbarui: 14/12/2026 22.30 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24183</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5b409fdb642212405e0914b6e53df0d4.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">Hi</td><td width="70">14/12 20.57</td><td width="72" align="right">14400</td></tr>
+<tr><td width="28" align="right">24182</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f0bf97df0471a8855d146ac61e8950b5.webp" width="56" alt="Gracie"></td><td width="56">Gracie</td><td width="90">hiii</td><td width="70">14/12 21.15</td><td width="72" align="right">8838</td></tr>
 <tr><td width="28" align="right">24181</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e2c9b2fd79aae81ad0b0133d16a4bf5d.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">menyelesaikan rakit r…</td><td width="70">14/12 21.00</td><td width="72" align="right">5139</td></tr>
 <tr><td width="28" align="right">24180</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ec019e91bf3c2bf551d80bbae152c361.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">14/12 21.19</td><td width="72" align="right">11336</td></tr>
 <tr><td width="28" align="right">24179</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/635c0d7eb9006e1ed535d210089e31e8.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">Hellowww</td><td width="70">14/12 21.20</td><td width="72" align="right">3159</td></tr>

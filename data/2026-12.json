@@ -22267,5 +22267,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614781797257739",
+    "data_id": "124614781797257739",
+    "slug": "Gracie14Dec2026Part1",
+    "live_id": "hiii-261214211529",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-14T15:25:27.976Z",
+    "live_info": {
+      "duration": 4193976,
+      "date": {
+        "start": "2026-12-14T14:15:34.000Z",
+        "end": "2026-12-14T15:25:27.976Z"
+      },
+      "viewers": {
+        "peak": 8838,
+        "num": 8838,
+        "active": 2884,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2050,
+        "users": 341
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "hiii-261214211529",
+      "title": "hiii",
+      "image": "https://cdn.idn.app/livestream/f0bf97df0471a8855d146ac61e8950b5.webp"
+    },
+    "points": 2014,
+    "total_gifts": 2014,
+    "c_gift": 5035000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125099921797256671",
+    "data_id": "125099921797256671",
+    "slug": "Delynn14Dec2026Part1",
+    "live_id": "hi-261214205733",
+    "room_id": 509992,
+    "type": "idn",
+    "created_at": "2026-12-14T15:25:27.976Z",
+    "live_info": {
+      "duration": 5263976,
+      "date": {
+        "start": "2026-12-14T13:57:44.000Z",
+        "end": "2026-12-14T15:25:27.976Z"
+      },
+      "viewers": {
+        "peak": 14400,
+        "num": 14400,
+        "active": 5503,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5557,
+        "users": 742
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
+      "username": "jkt48_delynn",
+      "slug": "hi-261214205733",
+      "title": "Hi\n",
+      "image": "https://cdn.idn.app/livestream/5b409fdb642212405e0914b6e53df0d4.webp"
+    },
+    "points": 3231,
+    "total_gifts": 3231,
+    "c_gift": 8077500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Adeline Wijaya",
+      "nickname": "Delynn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "url": "delynn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
