@@ -22083,5 +22083,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470651797260745",
+    "data_id": "125470651797260745",
+    "slug": "Ekin14Dec2026Part1",
+    "live_id": "hai-hai-261214220536",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-12-14T15:06:21.917Z",
+    "live_info": {
+      "duration": 39917,
+      "date": {
+        "start": "2026-12-14T15:05:42.000Z",
+        "end": "2026-12-14T15:06:21.917Z"
+      },
+      "viewers": {
+        "peak": 79,
+        "num": 79,
+        "active": 82,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 47,
+        "users": 35
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/3GzmMqHzNnZY",
+      "username": "jkt48_ekin",
+      "slug": "hai-hai-261214220536",
+      "title": "hai hai",
+      "image": "https://cdn.idn.app/livestream/ffccedfa8b62ce8bdc8efcaaecd4c204.webp"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
