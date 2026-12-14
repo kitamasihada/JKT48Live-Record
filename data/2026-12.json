@@ -22175,5 +22175,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614811797257997",
+    "data_id": "124614811797257997",
+    "slug": "Michie14Dec2026Part1",
+    "live_id": "hai-guys-261214211943",
+    "room_id": 461481,
+    "type": "idn",
+    "created_at": "2026-12-14T15:21:15.960Z",
+    "live_info": {
+      "duration": 3683960,
+      "date": {
+        "start": "2026-12-14T14:19:52.000Z",
+        "end": "2026-12-14T15:21:15.960Z"
+      },
+      "viewers": {
+        "peak": 11336,
+        "num": 11336,
+        "active": 4236,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4910,
+        "users": 545
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "username": "jkt48_michie",
+      "slug": "hai-guys-261214211943",
+      "title": "hai guys",
+      "image": "https://cdn.idn.app/livestream/ec019e91bf3c2bf551d80bbae152c361.webp"
+    },
+    "points": 4104,
+    "total_gifts": 4104,
+    "c_gift": 10260000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Alexandra",
+      "nickname": "Michie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "url": "michie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725791797256809",
+    "data_id": "125725791797256809",
+    "slug": "Sona14Dec2026Part1",
+    "live_id": "menyelesaikan-rakit-rakit-261214205959",
+    "room_id": 572579,
+    "type": "idn",
+    "created_at": "2026-12-14T15:22:33.966Z",
+    "live_info": {
+      "duration": 4949966,
+      "date": {
+        "start": "2026-12-14T14:00:04.000Z",
+        "end": "2026-12-14T15:22:33.966Z"
+      },
+      "viewers": {
+        "peak": 5139,
+        "num": 5139,
+        "active": 1587,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2483,
+        "users": 164
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+      "username": "jkt48_sona",
+      "slug": "menyelesaikan-rakit-rakit-261214205959",
+      "title": "menyelesaikan rakit rakit ",
+      "image": "https://cdn.idn.app/livestream/e2c9b2fd79aae81ad0b0133d16a4bf5d.webp"
+    },
+    "points": 1954,
+    "total_gifts": 1954,
+    "c_gift": 4885000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Sona Kalyana",
+      "nickname": "Sona",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "url": "sona",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
