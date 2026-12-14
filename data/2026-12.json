@@ -21308,5 +21308,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614651797227922",
+    "data_id": "124614651797227922",
+    "slug": "Daisy14Dec2026Part1",
+    "live_id": "hellowww-261214125830",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-12-14T07:27:19.186Z",
+    "live_info": {
+      "duration": 5324186,
+      "date": {
+        "start": "2026-12-14T05:58:35.000Z",
+        "end": "2026-12-14T07:27:19.186Z"
+      },
+      "viewers": {
+        "peak": 3218,
+        "num": 3218,
+        "active": 1410,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 568,
+        "users": 167
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
+      "username": "jkt48_daisy",
+      "slug": "hellowww-261214125830",
+      "title": "Hellowww",
+      "image": "https://cdn.idn.app/livestream/bbf7722f6884bfb262c32bc90e0cf8f6.webp"
+    },
+    "points": 410,
+    "total_gifts": 410,
+    "c_gift": 1025000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
