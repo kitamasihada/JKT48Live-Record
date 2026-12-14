@@ -21577,5 +21577,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725741797240770",
+    "data_id": "125725741797240770",
+    "slug": "Fahira14Dec2026Part1",
+    "live_id": "ada-apa-261214163236",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-14T10:52:56.674Z",
+    "live_info": {
+      "duration": 4814674,
+      "date": {
+        "start": "2026-12-14T09:32:42.000Z",
+        "end": "2026-12-14T10:52:56.674Z"
+      },
+      "viewers": {
+        "peak": 5348,
+        "num": 5348,
+        "active": 2225,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2632,
+        "users": 358
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "ada-apa-261214163236",
+      "title": "ada apa???",
+      "image": "https://cdn.idn.app/livestream/beabf7b913660834b78abb829d40e7e3.webp"
+    },
+    "points": 811,
+    "total_gifts": 811,
+    "c_gift": 2027500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
