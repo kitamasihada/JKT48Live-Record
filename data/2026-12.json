@@ -23325,5 +23325,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182321797317926",
+    "data_id": "123182321797317926",
+    "slug": "Lulu15Dec2026Part1",
+    "live_id": "hii-261215135834",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-12-15T07:59:22.532Z",
+    "live_info": {
+      "duration": 3643532,
+      "date": {
+        "start": "2026-12-15T06:58:39.000Z",
+        "end": "2026-12-15T07:59:22.532Z"
+      },
+      "viewers": {
+        "peak": 5223,
+        "num": 5223,
+        "active": 1994,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1156,
+        "users": 217
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+      "username": "jkt48_lulu",
+      "slug": "hii-261215135834",
+      "title": "hii",
+      "image": "https://cdn.idn.app/livestream/c7300b3ce52dd332f7e7b3c2ebfce4b4.webp"
+    },
+    "points": 892,
+    "total_gifts": 892,
+    "c_gift": 2230000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182271797318442",
+    "data_id": "123182271797318442",
+    "slug": "Indah15Dec2026Part2",
+    "live_id": "ayo-ngobrol-bareng-261215140710",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-12-15T08:00:34.537Z",
+    "live_info": {
+      "duration": 3198537,
+      "date": {
+        "start": "2026-12-15T07:07:16.000Z",
+        "end": "2026-12-15T08:00:34.537Z"
+      },
+      "viewers": {
+        "peak": 4494,
+        "num": 4494,
+        "active": 2125,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2459,
+        "users": 279
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+      "username": "jkt48_indah",
+      "slug": "ayo-ngobrol-bareng-261215140710",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/1868556de4a59ff4928a0139ad1ec616.webp"
+    },
+    "points": 2620,
+    "total_gifts": 2620,
+    "c_gift": 6550000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

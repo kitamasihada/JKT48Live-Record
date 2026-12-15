@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24204 live** · Terbaru di atas, pertama di bawah · Diperbarui: 15/12/2026 14.58 WIB
+Total: **24206 live** · Terbaru di atas, pertama di bawah · Diperbarui: 15/12/2026 15.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24206</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1868556de4a59ff4928a0139ad1ec616.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">15/12 14.07</td><td width="72" align="right">4494</td></tr>
+<tr><td width="28" align="right">24205</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c7300b3ce52dd332f7e7b3c2ebfce4b4.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">hii</td><td width="70">15/12 13.58</td><td width="72" align="right">5223</td></tr>
 <tr><td width="28" align="right">24204</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/83e25cbb3f39dd1d6f6a68b8e95ba451.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">15/12 13.44</td><td width="72" align="right">4815</td></tr>
 <tr><td width="28" align="right">24203</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/39894cea56ebbf6d88a457a2b861b4a8.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">pulang kuliah</td><td width="70">15/12 12.21</td><td width="72" align="right">2785</td></tr>
 <tr><td width="28" align="right">24202</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/055928f05a00a57294530c20e38b25b8.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">hiii</td><td width="70">15/12 12.22</td><td width="72" align="right">2309</td></tr>
