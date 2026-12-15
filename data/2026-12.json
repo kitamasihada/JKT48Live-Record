@@ -23233,5 +23233,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614751797312747",
+    "data_id": "124614751797312747",
+    "slug": "Elin15Dec2026Part1",
+    "live_id": "hai-261215123217",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-12-15T06:37:16.172Z",
+    "live_info": {
+      "duration": 3894172,
+      "date": {
+        "start": "2026-12-15T05:32:22.000Z",
+        "end": "2026-12-15T06:37:16.172Z"
+      },
+      "viewers": {
+        "peak": 2451,
+        "num": 2451,
+        "active": 985,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 550,
+        "users": 89
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBuGTLoLJOCV",
+      "username": "jkt48_elin",
+      "slug": "hai-261215123217",
+      "title": "Hai",
+      "image": "https://cdn.idn.app/livestream/930933c38f551e0ad925a3fc381f836f.webp"
+    },
+    "points": 367,
+    "total_gifts": 367,
+    "c_gift": 917500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
