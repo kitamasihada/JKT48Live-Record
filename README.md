@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24217 live** · Terbaru di atas, pertama di bawah · Diperbarui: 16/12/2026 21.14 WIB
+Total: **24218 live** · Terbaru di atas, pertama di bawah · Diperbarui: 16/12/2026 21.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24218</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6773f3edd9c82d3b133f3508b2113986.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Pertaruhan Cinta - 20…</td><td width="70">16/12 18.50</td><td width="72" align="right">461</td></tr>
 <tr><td width="28" align="right">24217</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a1c414899e116610741e6f0b83d51c55.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">16/12 19.59</td><td width="72" align="right">3641</td></tr>
 <tr><td width="28" align="right">24216</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/61e27621318dc435b9cea0fb3cb11a4e.webp" width="56" alt="Nayla"></td><td width="56">Nayla</td><td width="90">ないら</td><td width="70">16/12 18.31</td><td width="72" align="right">4938</td></tr>
 <tr><td width="28" align="right">24215</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9834254500a8d2f5c0739e7c84bb1057.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">GEREMMM</td><td width="70">16/12 18.22</td><td width="72" align="right">3774</td></tr>
