@@ -24107,5 +24107,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614751797431387",
+    "data_id": "124614751797431387",
+    "slug": "Elin16Dec2026Part1",
+    "live_id": "hai-261216212938",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-12-16T15:39:23.442Z",
+    "live_info": {
+      "duration": 4181442,
+      "date": {
+        "start": "2026-12-16T14:29:42.000Z",
+        "end": "2026-12-16T15:39:23.442Z"
+      },
+      "viewers": {
+        "peak": 3594,
+        "num": 3594,
+        "active": 1125,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 387,
+        "users": 109
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBuGTLoLJOCV",
+      "username": "jkt48_elin",
+      "slug": "hai-261216212938",
+      "title": "Hai",
+      "image": "https://cdn.idn.app/livestream/6971e2cf8d29b66ad6e8f3c2abf80de0.webp"
+    },
+    "points": 441,
+    "total_gifts": 441,
+    "c_gift": 1102500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725741797431075",
+    "data_id": "125725741797431075",
+    "slug": "Fahira16Dec2026Part1",
+    "live_id": "siapa-yaah-261216212429",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-16T15:40:53.451Z",
+    "live_info": {
+      "duration": 4581451,
+      "date": {
+        "start": "2026-12-16T14:24:32.000Z",
+        "end": "2026-12-16T15:40:53.451Z"
+      },
+      "viewers": {
+        "peak": 7530,
+        "num": 7530,
+        "active": 2082,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1756,
+        "users": 246
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "siapa-yaah-261216212429",
+      "title": "Siapa yaah?",
+      "image": "https://cdn.idn.app/livestream/718c60f278534ae4df87b27409a83a7b.webp"
+    },
+    "points": 1216,
+    "total_gifts": 1216,
+    "c_gift": 3040000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
