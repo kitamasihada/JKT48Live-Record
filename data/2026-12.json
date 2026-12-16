@@ -23693,5 +23693,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470641797416445",
+    "data_id": "125470641797416445",
+    "slug": "Maira16Dec2026Part1",
+    "live_id": "kangen-maira-join-aja-261216172039",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2026-12-16T11:28:52.146Z",
+    "live_info": {
+      "duration": 4088146,
+      "date": {
+        "start": "2026-12-16T10:20:44.000Z",
+        "end": "2026-12-16T11:28:52.146Z"
+      },
+      "viewers": {
+        "peak": 4192,
+        "num": 4192,
+        "active": 1416,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1699,
+        "users": 204
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+      "username": "jkt48_maira",
+      "slug": "kangen-maira-join-aja-261216172039",
+      "title": "Kangen maira?, join aja",
+      "image": "https://cdn.idn.app/livestream/5f3af0b2d4a9e6d68c5b53b0e80b6827.webp"
+    },
+    "points": 615,
+    "total_gifts": 615,
+    "c_gift": 1537500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100641797420262",
+    "data_id": "125100641797420262",
+    "slug": "Nayla16Dec2026Part1",
+    "live_id": "naira-261216182413",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-16T11:31:10.151Z",
+    "live_info": {
+      "duration": 412151,
+      "date": {
+        "start": "2026-12-16T11:24:18.000Z",
+        "end": "2026-12-16T11:31:10.151Z"
+      },
+      "viewers": {
+        "peak": 817,
+        "num": 817,
+        "active": 424,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 201,
+        "users": 73
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "naira-261216182413",
+      "title": "ないら",
+      "image": "https://cdn.idn.app/livestream/232270169d46aa09fc7ee90052d7fc94.webp"
+    },
+    "points": 7,
+    "total_gifts": 7,
+    "c_gift": 17500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
