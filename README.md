@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24220 live** · Terbaru di atas, pertama di bawah · Diperbarui: 16/12/2026 22.34 WIB
+Total: **24221 live** · Terbaru di atas, pertama di bawah · Diperbarui: 16/12/2026 22.39 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24221</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ba7e25df5877a994f27c474644d41f5e.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">16/12 21.24</td><td width="72" align="right">6111</td></tr>
 <tr><td width="28" align="right">24220</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/028bdb6048bebec5925b5b94cc2ea720.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">bobo 😴</td><td width="70">16/12 21.00</td><td width="72" align="right">6954</td></tr>
 <tr><td width="28" align="right">24219</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/bd50f036af94f3b3821b94a6381fc3e5.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">16/12 20.23</td><td width="72" align="right">5568</td></tr>
 <tr><td width="28" align="right">24218</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6773f3edd9c82d3b133f3508b2113986.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Pertaruhan Cinta - 20…</td><td width="70">16/12 18.50</td><td width="72" align="right">461</td></tr>
