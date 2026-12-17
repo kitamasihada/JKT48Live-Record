@@ -1,12 +1,16 @@
 # JKT48 Live History
 
-Total: **24232 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.24 WIB
+Total: **24236 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.29 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24236</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5c4154752b57c7b0320bac19844d7cc8.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">hai</td><td width="70">17/12 17.50</td><td width="72" align="right">6472</td></tr>
+<tr><td width="28" align="right">24235</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3af0931fc69e9d11f2d8e8bace02eb12.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.50</td><td width="72" align="right">6809</td></tr>
+<tr><td width="28" align="right">24234</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b888a12301a6c2ea60bca793105831b8.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">17/12 17.55</td><td width="72" align="right">11096</td></tr>
+<tr><td width="28" align="right">24233</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/75db0fd4ef44c6171f63feab70bb1e83.webp" width="56" alt="Aralie"></td><td width="56">Aralie</td><td width="90">absen dulu</td><td width="70">17/12 17.50</td><td width="72" align="right">9261</td></tr>
 <tr><td width="28" align="right">24232</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2f2c23e62a0580a990333255d4bcfb8c.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.48</td><td width="72" align="right">5942</td></tr>
 <tr><td width="28" align="right">24231</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fc29ad13a68e420f34da1358f84c350d.webp" width="56" alt="Lyn"></td><td width="56">Lyn</td><td width="90">hi</td><td width="70">17/12 17.43</td><td width="72" align="right">1720</td></tr>
 <tr><td width="28" align="right">24230</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6dc22e003eb8ded5cb3367b38081411b.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">17/12 11.30</td><td width="72" align="right">713</td></tr>
