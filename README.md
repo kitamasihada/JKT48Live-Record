@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24236 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.33 WIB
+Total: **24238 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.39 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24238</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a425e28475e1a254bd415213e7958468.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">17/12 17.34</td><td width="72" align="right">12682</td></tr>
+<tr><td width="28" align="right">24237</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/88813cc8fda188b7ec1e048fe23bb416.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.33</td><td width="72" align="right">13950</td></tr>
 <tr><td width="28" align="right">24236</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5c4154752b57c7b0320bac19844d7cc8.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">hai</td><td width="70">17/12 17.50</td><td width="72" align="right">6472</td></tr>
 <tr><td width="28" align="right">24235</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3af0931fc69e9d11f2d8e8bace02eb12.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.50</td><td width="72" align="right">6809</td></tr>
 <tr><td width="28" align="right">24234</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b888a12301a6c2ea60bca793105831b8.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">17/12 17.55</td><td width="72" align="right">11096</td></tr>
