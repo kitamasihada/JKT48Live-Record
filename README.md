@@ -1,12 +1,19 @@
 # JKT48 Live History
 
-Total: **24247 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.59 WIB
+Total: **24254 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 19.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24254</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aa5de0efe879e7e40c6a22458b12b92d.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">17/12 17.51</td><td width="72" align="right">20825</td></tr>
+<tr><td width="28" align="right">24253</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c982188c667f683c73287ae901b96821.webp" width="56" alt="Lyn"></td><td width="56">Lyn</td><td width="90">hi</td><td width="70">17/12 17.51</td><td width="72" align="right">8493</td></tr>
+<tr><td width="28" align="right">24252</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6c72f70ed71fc3b5e0a9e91efd632e5e.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">hii</td><td width="70">17/12 17.55</td><td width="72" align="right">7924</td></tr>
+<tr><td width="28" align="right">24251</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fb7a53df74cb0b725937178441716322.webp" width="56" alt="Muthe"></td><td width="56">Muthe</td><td width="90">Hi</td><td width="70">17/12 17.44</td><td width="72" align="right">14928</td></tr>
+<tr><td width="28" align="right">24250</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/824f2ad972f48fd3ef47da06ec104aff.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.54</td><td width="72" align="right">7868</td></tr>
+<tr><td width="28" align="right">24249</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/65d89493ceb1e4ac9b893f97e47f231c.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.43</td><td width="72" align="right">16619</td></tr>
+<tr><td width="28" align="right">24248</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d0c4801fefc1c23c97c8d20cf624d5e2.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">17/12 18.20</td><td width="72" align="right">3652</td></tr>
 <tr><td width="28" align="right">24247</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0d623ab75ba804d68d3c5798c84a6a22.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">17/12 17.45</td><td width="72" align="right">25508</td></tr>
 <tr><td width="28" align="right">24246</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e7d1a78365be79d8cd422ce89948aac1.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 18.16</td><td width="72" align="right">3844</td></tr>
 <tr><td width="28" align="right">24245</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b6d9bcfabd497e10cd0af1ce52c9353f.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">17/12 18.11</td><td width="72" align="right">8020</td></tr>

@@ -25303,5 +25303,327 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725771797506434",
+    "data_id": "125725771797506434",
+    "slug": "Jazzy17Dec2026Part1",
+    "live_id": "ini-jeji-261217182022",
+    "room_id": 572577,
+    "type": "idn",
+    "created_at": "2026-12-17T11:59:22.409Z",
+    "live_info": {
+      "duration": 2335409,
+      "date": {
+        "start": "2026-12-17T11:20:27.000Z",
+        "end": "2026-12-17T11:59:22.409Z"
+      },
+      "viewers": {
+        "peak": 3652,
+        "num": 3652,
+        "active": 1201,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1567,
+        "users": 170
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/AxffR6zxB39X",
+      "username": "jkt48_jazzy",
+      "slug": "ini-jeji-261217182022",
+      "title": "ini jeji",
+      "image": "https://cdn.idn.app/livestream/d0c4801fefc1c23c97c8d20cf624d5e2.webp"
+    },
+    "points": 1175,
+    "total_gifts": 1175,
+    "c_gift": 2937500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Putry Jazyta",
+      "nickname": "Jazzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "url": "jazzy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182221797504202",
+    "data_id": "123182221797504202",
+    "slug": "Olla17Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261217174310",
+    "room_id": 318222,
+    "type": "idn",
+    "created_at": "2026-12-17T11:59:46.411Z",
+    "live_info": {
+      "duration": 4586411,
+      "date": {
+        "start": "2026-12-17T10:43:20.000Z",
+        "end": "2026-12-17T11:59:46.411Z"
+      },
+      "viewers": {
+        "peak": 16619,
+        "num": 16619,
+        "active": 4299,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1762,
+        "users": 304
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
+      "username": "jkt48_olla",
+      "slug": "ayo-ngobrol-bareng-261217174310",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/65d89493ceb1e4ac9b893f97e47f231c.webp"
+    },
+    "points": 980,
+    "total_gifts": 980,
+    "c_gift": 2450000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007181797504880",
+    "data_id": "124007181797504880",
+    "slug": "Raisha17Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261217175359",
+    "room_id": 400718,
+    "type": "idn",
+    "created_at": "2026-12-17T12:00:28.412Z",
+    "live_info": {
+      "duration": 3953412,
+      "date": {
+        "start": "2026-12-17T10:54:35.000Z",
+        "end": "2026-12-17T12:00:28.412Z"
+      },
+      "viewers": {
+        "peak": 7868,
+        "num": 7868,
+        "active": 1979,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 697,
+        "users": 91
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+      "username": "jkt48_raisha",
+      "slug": "ayo-ngobrol-bareng-261217175359",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/824f2ad972f48fd3ef47da06ec104aff.webp"
+    },
+    "points": 975,
+    "total_gifts": 975,
+    "c_gift": 2437500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182041797504298",
+    "data_id": "123182041797504298",
+    "slug": "Muthe17Dec2026Part1",
+    "live_id": "hi-261217174448",
+    "room_id": 318204,
+    "type": "idn",
+    "created_at": "2026-12-17T12:00:28.412Z",
+    "live_info": {
+      "duration": 4535412,
+      "date": {
+        "start": "2026-12-17T10:44:53.000Z",
+        "end": "2026-12-17T12:00:28.412Z"
+      },
+      "viewers": {
+        "peak": 14928,
+        "num": 14928,
+        "active": 3867,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1550,
+        "users": 284
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/vhoHIReOw6Av",
+      "username": "jkt48_muthe",
+      "slug": "hi-261217174448",
+      "title": "Hi",
+      "image": "https://cdn.idn.app/livestream/fb7a53df74cb0b725937178441716322.webp"
+    },
+    "points": 1219,
+    "total_gifts": 1219,
+    "c_gift": 3047500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mutiara Azzahra",
+      "nickname": "Muthe",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "url": "muthe",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182321797504910",
+    "data_id": "123182321797504910",
+    "slug": "Lulu17Dec2026Part1",
+    "live_id": "hii-261217175402",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-12-17T12:00:52.414Z",
+    "live_info": {
+      "duration": 3947414,
+      "date": {
+        "start": "2026-12-17T10:55:05.000Z",
+        "end": "2026-12-17T12:00:52.414Z"
+      },
+      "viewers": {
+        "peak": 7924,
+        "num": 7924,
+        "active": 2863,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 630,
+        "users": 153
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+      "username": "jkt48_lulu",
+      "slug": "hii-261217175402",
+      "title": "hii",
+      "image": "https://cdn.idn.app/livestream/6c72f70ed71fc3b5e0a9e91efd632e5e.webp"
+    },
+    "points": 1092,
+    "total_gifts": 1092,
+    "c_gift": 2730000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007171797504730",
+    "data_id": "124007171797504730",
+    "slug": "Lyn17Dec2026Part2",
+    "live_id": "hi-261217175147",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-12-17T12:01:16.417Z",
+    "live_info": {
+      "duration": 4165417,
+      "date": {
+        "start": "2026-12-17T10:51:51.000Z",
+        "end": "2026-12-17T12:01:16.417Z"
+      },
+      "viewers": {
+        "peak": 8493,
+        "num": 8493,
+        "active": 2274,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 227,
+        "users": 80
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+      "username": "jkt48_lyn",
+      "slug": "hi-261217175147",
+      "title": "hi",
+      "image": "https://cdn.idn.app/livestream/c982188c667f683c73287ae901b96821.webp"
+    },
+    "points": 635,
+    "total_gifts": 635,
+    "c_gift": 1587500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100131797504688",
+    "data_id": "125100131797504688",
+    "slug": "Trisha17Dec2026Part1",
+    "live_id": "haai-261217175121",
+    "room_id": 510013,
+    "type": "idn",
+    "created_at": "2026-12-17T12:03:34.422Z",
+    "live_info": {
+      "duration": 4329422,
+      "date": {
+        "start": "2026-12-17T10:51:25.000Z",
+        "end": "2026-12-17T12:03:34.422Z"
+      },
+      "viewers": {
+        "peak": 20825,
+        "num": 20825,
+        "active": 5641,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4569,
+        "users": 711
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/equ1oZqbsyJW",
+      "username": "jkt48_trisha",
+      "slug": "haai-261217175121",
+      "title": "haai",
+      "image": "https://cdn.idn.app/livestream/aa5de0efe879e7e40c6a22458b12b92d.webp"
+    },
+    "points": 4981,
+    "total_gifts": 4981,
+    "c_gift": 12452500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jazzlyn Trisha",
+      "nickname": "Trisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "url": "trisha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
