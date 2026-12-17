@@ -26131,5 +26131,44 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "113182231797508654",
+    "data_id": "113182231797508654",
+    "slug": "Fiony17Dec2026Part1",
+    "live_id": "sr_318223_1797508607",
+    "room_id": 318223,
+    "type": "showroom",
+    "created_at": "2026-12-17T13:15:40.697Z",
+    "live_info": {
+      "duration": 4733697,
+      "date": {
+        "start": "2026-12-17T11:56:47.000Z",
+        "end": "2026-12-17T13:15:40.697Z"
+      },
+      "viewers": {
+        "peak": 17961,
+        "num": 17961,
+        "active": 17961,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6399,
+        "users": 648
+      }
+    },
+    "points": 64383,
+    "total_gifts": 64383,
+    "c_gift": 7356402,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Fiony Alveria",
+      "nickname": "Fiony",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "url": "fiony",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
