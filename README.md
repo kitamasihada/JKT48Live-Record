@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24264 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 19.59 WIB
+Total: **24265 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 20.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24265</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0492fac508c1d95146db2ca5bfa61090.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">17/12 19.01</td><td width="72" align="right">8113</td></tr>
 <tr><td width="28" align="right">24264</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6f94ad682f80a5167d6ea57c3f647580.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">piye kabare</td><td width="70">17/12 19.08</td><td width="72" align="right">3188</td></tr>
 <tr><td width="28" align="right">24263</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7699cad72db46e35e7ee579299fb8c9c.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">17/12 19.02</td><td width="72" align="right">4009</td></tr>
 <tr><td width="28" align="right">24262</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0cb8e6ca8301f9983f6c0a7a6e65e48c.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Sama fera best 👍🏻</td><td width="70">17/12 19.01</td><td width="72" align="right">4177</td></tr>
