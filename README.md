@@ -1,12 +1,18 @@
 # JKT48 Live History
 
-Total: **24256 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 19.39 WIB
+Total: **24262 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 19.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24262</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0cb8e6ca8301f9983f6c0a7a6e65e48c.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Sama fera best 👍🏻</td><td width="70">17/12 19.01</td><td width="72" align="right">4177</td></tr>
+<tr><td width="28" align="right">24261</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3b3bbc48e6d6f0827adfd52113d9656c.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Siapa yaah?</td><td width="70">17/12 18.23</td><td width="72" align="right">9524</td></tr>
+<tr><td width="28" align="right">24260</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/178bce914c39ef64ee3977b0d76ca37c.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Hallo</td><td width="70">17/12 19.01</td><td width="72" align="right">2452</td></tr>
+<tr><td width="28" align="right">24259</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a397bf72a893aeb8e032ea6f78552380.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 19.07</td><td width="72" align="right">9032</td></tr>
+<tr><td width="28" align="right">24258</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b3aa158ef77f708d509c09441840dda1.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">sebelum vc😚</td><td width="70">17/12 19.07</td><td width="72" align="right">6864</td></tr>
+<tr><td width="28" align="right">24257</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4c2a4bdb584c3f6f41c9562fb7f29e1c.webp" width="56" alt="Heidi"></td><td width="56">Heidi</td><td width="90">hii</td><td width="70">17/12 18.23</td><td width="72" align="right">7376</td></tr>
 <tr><td width="28" align="right">24256</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/28536a1b3c2750015c72bfc9bd59a239.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">17/12 19.00</td><td width="72" align="right">2810</td></tr>
 <tr><td width="28" align="right">24255</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/30438157f32b1e416a875c186ff55410.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">h hai</td><td width="70">17/12 17.43</td><td width="72" align="right">31269</td></tr>
 <tr><td width="28" align="right">24254</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aa5de0efe879e7e40c6a22458b12b92d.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">17/12 17.51</td><td width="72" align="right">20825</td></tr>

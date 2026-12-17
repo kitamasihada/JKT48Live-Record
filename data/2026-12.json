@@ -25717,5 +25717,281 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725911797506602",
+    "data_id": "125725911797506602",
+    "slug": "Heidi17Dec2026Part1",
+    "live_id": "hii-261217182309",
+    "room_id": 572591,
+    "type": "idn",
+    "created_at": "2026-12-17T12:38:34.519Z",
+    "live_info": {
+      "duration": 4519519,
+      "date": {
+        "start": "2026-12-17T11:23:15.000Z",
+        "end": "2026-12-17T12:38:34.519Z"
+      },
+      "viewers": {
+        "peak": 7376,
+        "num": 7376,
+        "active": 2156,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1363,
+        "users": 147
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
+      "username": "jkt48_heidi",
+      "slug": "hii-261217182309",
+      "title": "hii",
+      "image": "https://cdn.idn.app/livestream/4c2a4bdb584c3f6f41c9562fb7f29e1c.webp"
+    },
+    "points": 2676,
+    "total_gifts": 2676,
+    "c_gift": 6690000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Heidi Suyangga",
+      "nickname": "Heidi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
+      "url": "heidi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182181797509278",
+    "data_id": "123182181797509278",
+    "slug": "Oniel17Dec2026Part1",
+    "live_id": "sebelum-vc-261217190749",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-12-17T12:40:10.525Z",
+    "live_info": {
+      "duration": 1934525,
+      "date": {
+        "start": "2026-12-17T12:07:56.000Z",
+        "end": "2026-12-17T12:40:10.525Z"
+      },
+      "viewers": {
+        "peak": 6864,
+        "num": 6864,
+        "active": 2962,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1265,
+        "users": 259
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+      "username": "jkt48_oniel",
+      "slug": "sebelum-vc-261217190749",
+      "title": "sebelum vc😚",
+      "image": "https://cdn.idn.app/livestream/b3aa158ef77f708d509c09441840dda1.webp"
+    },
+    "points": 1263,
+    "total_gifts": 1263,
+    "c_gift": 3157500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182331797509272",
+    "data_id": "123182331797509272",
+    "slug": "Marsha17Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261217190739",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-17T12:40:22.524Z",
+    "live_info": {
+      "duration": 1957524,
+      "date": {
+        "start": "2026-12-17T12:07:45.000Z",
+        "end": "2026-12-17T12:40:22.524Z"
+      },
+      "viewers": {
+        "peak": 9032,
+        "num": 9032,
+        "active": 4258,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1014,
+        "users": 298
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-261217190739",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/a397bf72a893aeb8e032ea6f78552380.webp"
+    },
+    "points": 282,
+    "total_gifts": 282,
+    "c_gift": 705000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725751797508894",
+    "data_id": "125725751797508894",
+    "slug": "Rara17Dec2026Part1",
+    "live_id": "hallo-261217190126",
+    "room_id": 572575,
+    "type": "idn",
+    "created_at": "2026-12-17T12:40:40.526Z",
+    "live_info": {
+      "duration": 2348526,
+      "date": {
+        "start": "2026-12-17T12:01:32.000Z",
+        "end": "2026-12-17T12:40:40.526Z"
+      },
+      "viewers": {
+        "peak": 2452,
+        "num": 2452,
+        "active": 833,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 334,
+        "users": 62
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+      "username": "jkt48_rara",
+      "slug": "hallo-261217190126",
+      "title": "Hallo",
+      "image": "https://cdn.idn.app/livestream/178bce914c39ef64ee3977b0d76ca37c.webp"
+    },
+    "points": 152,
+    "total_gifts": 152,
+    "c_gift": 380000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fatimah Azzahra",
+      "nickname": "Rara",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "url": "rara",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725741797506602",
+    "data_id": "125725741797506602",
+    "slug": "Fahira17Dec2026Part1",
+    "live_id": "siapa-yaah-261217182310",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-17T12:40:40.526Z",
+    "live_info": {
+      "duration": 4644526,
+      "date": {
+        "start": "2026-12-17T11:23:16.000Z",
+        "end": "2026-12-17T12:40:40.526Z"
+      },
+      "viewers": {
+        "peak": 9524,
+        "num": 9524,
+        "active": 3058,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1389,
+        "users": 281
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "siapa-yaah-261217182310",
+      "title": "Siapa yaah?",
+      "image": "https://cdn.idn.app/livestream/3b3bbc48e6d6f0827adfd52113d9656c.webp"
+    },
+    "points": 1045,
+    "total_gifts": 1045,
+    "c_gift": 2612500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725721797508864",
+    "data_id": "125725721797508864",
+    "slug": "Carissa17Dec2026Part1",
+    "live_id": "sama-fera-best-261217190056",
+    "room_id": 572572,
+    "type": "idn",
+    "created_at": "2026-12-17T12:40:58.529Z",
+    "live_info": {
+      "duration": 2396529,
+      "date": {
+        "start": "2026-12-17T12:01:02.000Z",
+        "end": "2026-12-17T12:40:58.529Z"
+      },
+      "viewers": {
+        "peak": 4177,
+        "num": 4177,
+        "active": 1336,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 818,
+        "users": 131
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uFfgGxueaWlO",
+      "username": "jkt48_carissa",
+      "slug": "sama-fera-best-261217190056",
+      "title": "Sama fera best 👍🏻",
+      "image": "https://cdn.idn.app/livestream/0cb8e6ca8301f9983f6c0a7a6e65e48c.webp"
+    },
+    "points": 1218,
+    "total_gifts": 1218,
+    "c_gift": 3045000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Carissa Dini",
+      "nickname": "Carissa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "url": "carissa",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
