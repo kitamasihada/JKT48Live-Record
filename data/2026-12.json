@@ -25625,5 +25625,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099921797504244",
+    "data_id": "125099921797504244",
+    "slug": "Delynn17Dec2026Part1",
+    "live_id": "h-hai-261217174352",
+    "room_id": 509992,
+    "type": "idn",
+    "created_at": "2026-12-17T12:09:40.440Z",
+    "live_info": {
+      "duration": 5143440,
+      "date": {
+        "start": "2026-12-17T10:43:57.000Z",
+        "end": "2026-12-17T12:09:40.440Z"
+      },
+      "viewers": {
+        "peak": 31269,
+        "num": 31269,
+        "active": 8035,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 8016,
+        "users": 1163
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
+      "username": "jkt48_delynn",
+      "slug": "h-hai-261217174352",
+      "title": "h hai",
+      "image": "https://cdn.idn.app/livestream/30438157f32b1e416a875c186ff55410.webp"
+    },
+    "points": 2797,
+    "total_gifts": 2797,
+    "c_gift": 6992500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Adeline Wijaya",
+      "nickname": "Delynn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "url": "delynn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
