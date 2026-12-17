@@ -1,12 +1,21 @@
 # JKT48 Live History
 
-Total: **24238 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.54 WIB
+Total: **24247 live** · Terbaru di atas, pertama di bawah · Diperbarui: 17/12/2026 18.59 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24247</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0d623ab75ba804d68d3c5798c84a6a22.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">17/12 17.45</td><td width="72" align="right">25508</td></tr>
+<tr><td width="28" align="right">24246</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e7d1a78365be79d8cd422ce89948aac1.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 18.16</td><td width="72" align="right">3844</td></tr>
+<tr><td width="28" align="right">24245</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b6d9bcfabd497e10cd0af1ce52c9353f.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">17/12 18.11</td><td width="72" align="right">8020</td></tr>
+<tr><td width="28" align="right">24244</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b0f94d22b17025224bfadd0964be2c61.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">yu temenin JERI</td><td width="70">17/12 18.11</td><td width="72" align="right">7378</td></tr>
+<tr><td width="28" align="right">24243</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/29407f384e819ce4fa06ac6686e150d7.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAUR</td><td width="70">17/12 18.11</td><td width="72" align="right">3822</td></tr>
+<tr><td width="28" align="right">24242</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a0704c9d968657a50f8f0e98495d0f87.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 18.11</td><td width="72" align="right">5713</td></tr>
+<tr><td width="28" align="right">24241</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8d25a66e3f517149609ee2ad6e42bc3f.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">haii</td><td width="70">17/12 18.22</td><td width="72" align="right">2916</td></tr>
+<tr><td width="28" align="right">24240</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/590e137ffe592fc5e6353f3b2c995064.webp" width="56" alt="Elin"></td><td width="56">Elin</td><td width="90">Hai</td><td width="70">17/12 17.34</td><td width="72" align="right">10550</td></tr>
+<tr><td width="28" align="right">24239</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b71bf3b9dcbfe34db2a4cc8c5638e21f.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">17/12 18.15</td><td width="72" align="right">2345</td></tr>
 <tr><td width="28" align="right">24238</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a425e28475e1a254bd415213e7958468.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">17/12 17.34</td><td width="72" align="right">12682</td></tr>
 <tr><td width="28" align="right">24237</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/88813cc8fda188b7ec1e048fe23bb416.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">17/12 17.33</td><td width="72" align="right">13950</td></tr>
 <tr><td width="28" align="right">24236</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5c4154752b57c7b0320bac19844d7cc8.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">hai</td><td width="70">17/12 17.50</td><td width="72" align="right">6472</td></tr>
