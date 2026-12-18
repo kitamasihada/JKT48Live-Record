@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24267 live** · Terbaru di atas, pertama di bawah · Diperbarui: 18/12/2026 09.39 WIB
+Total: **24269 live** · Terbaru di atas, pertama di bawah · Diperbarui: 18/12/2026 09.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24269</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/81aea7942e8121ca88625abb8faa30b2.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">18/12 09.01</td><td width="72" align="right">4539</td></tr>
+<tr><td width="28" align="right">24268</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/df6de1ce42ceddc11dd81c28a83c3a8a.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">sby</td><td width="70">18/12 08.39</td><td width="72" align="right">7205</td></tr>
 <tr><td width="28" align="right">24267</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/edef530b686e144fc654d6312306cde9.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">18/12 07.52</td><td width="72" align="right">6442</td></tr>
 <tr><td width="28" align="right">24266</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_<wbr>alveria.webp" width="56" alt="Fiony"></td><td width="56">Fiony</td><td width="90">-</td><td width="70">17/12 18.56</td><td width="72" align="right">17961</td></tr>
 <tr><td width="28" align="right">24265</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0492fac508c1d95146db2ca5bfa61090.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">17/12 19.01</td><td width="72" align="right">8113</td></tr>
