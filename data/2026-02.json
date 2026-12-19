@@ -14810,5 +14810,5626 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470621771737770",
+    "data_id": "125470621771737770",
+    "slug": "Member22Feb2026Part1",
+    "live_id": "grwm-kiw-260222122229",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-22T06:29:40.526",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T06:29:40.526Z",
+        "start": "2026-02-22T05:22:50.507Z"
+      },
+      "viewers": {
+        "peak": 4229,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4229
+      },
+      "duration": 4010019
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "grwm-kiw-260222122229",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/f9500eb4-9d6d-491d-a857-40ca6f862d61-260222122229.jpg",
+      "title": "GRWM KIW",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 297,
+    "c_gift": 297,
+    "gift_rate": 2500,
+    "member": {
+      "name": "GRWM KIW",
+      "nickname": "GRWM",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260222/f9500eb4-9d6d-491d-a857-40ca6f862d61-260222122229.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260222/f9500eb4-9d6d-491d-a857-40ca6f862d61-260222122229.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121771742444",
+    "data_id": "125100121771742444",
+    "slug": "Lily22Feb2026Part1",
+    "live_id": "grwm-260222134031",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-22T07:11:40.902",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T07:11:40.902Z",
+        "start": "2026-02-22T06:40:44.283Z"
+      },
+      "viewers": {
+        "peak": 6320,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6320
+      },
+      "duration": 1856619
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "grwm-260222134031",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260222134031.jpg",
+      "title": "Grwm",
+      "username": "jkt48_lily"
+    },
+    "points": 1,
+    "total_gifts": 1798,
+    "c_gift": 1798,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614541771744571",
+    "data_id": "124614541771744571",
+    "slug": "Cathy22Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260222141558",
+    "room_id": 461454,
+    "type": "idn",
+    "created_at": "2026-02-22T07:16:50.013",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T07:16:50.013Z",
+        "start": "2026-02-22T07:16:11.996Z"
+      },
+      "viewers": {
+        "peak": 0,
+        "active": 0,
+        "is_excitement": false,
+        "num": 0
+      },
+      "duration": 38017
+    },
+    "idn": {
+      "id": "f740e9da-772f-4ae2-8ddd-49f717aacf63",
+      "slug": "ayo-ngobrol-bareng-260222141558",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/f740e9da-772f-4ae2-8ddd-49f717aacf63-260222141558.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cathy"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cathleen Nixie",
+      "nickname": "Cathy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "url": "cathy",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614541771745091",
+    "data_id": "124614541771745091",
+    "slug": "Cathy22Feb2026Part2",
+    "live_id": "cathy-cakep-260222142440",
+    "room_id": 461454,
+    "type": "idn",
+    "created_at": "2026-02-22T07:27:25.698",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T07:27:25.698Z",
+        "start": "2026-02-22T07:24:51.960Z"
+      },
+      "viewers": {
+        "peak": 530,
+        "active": 0,
+        "is_excitement": false,
+        "num": 530
+      },
+      "duration": 153738
+    },
+    "idn": {
+      "id": "f740e9da-772f-4ae2-8ddd-49f717aacf63",
+      "slug": "cathy-cakep-260222142440",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/f740e9da-772f-4ae2-8ddd-49f717aacf63-260222142440.jpg",
+      "title": "cathy cakep",
+      "username": "jkt48_cathy"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cathleen Nixie",
+      "nickname": "Cathy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "url": "cathy",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181171771745873",
+    "data_id": "123181171771745873",
+    "slug": "Gita22Feb2026Part1",
+    "live_id": "gits-260222143734",
+    "room_id": 318117,
+    "type": "idn",
+    "created_at": "2026-02-22T08:42:15.838",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T08:42:15.838Z",
+        "start": "2026-02-22T07:37:53.344Z"
+      },
+      "viewers": {
+        "peak": 7940,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7940
+      },
+      "duration": 3862494
+    },
+    "idn": {
+      "id": "82ffac10-ee56-43d0-ad38-ce432384cfe5",
+      "slug": "gits-260222143734",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/82ffac10-ee56-43d0-ad38-ce432384cfe5-260222143734.jpg",
+      "title": "Gits",
+      "username": "jkt48_gita"
+    },
+    "points": 1,
+    "total_gifts": 1584,
+    "c_gift": 1584,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614541771745490",
+    "data_id": "124614541771745490",
+    "slug": "Cathy22Feb2026Part3",
+    "live_id": "ayo-ngobrol-bareng-260222142735",
+    "room_id": 461454,
+    "type": "idn",
+    "created_at": "2026-02-22T09:21:22.043",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T09:21:22.043Z",
+        "start": "2026-02-22T07:31:30.069Z"
+      },
+      "viewers": {
+        "peak": 4769,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4769
+      },
+      "duration": 6591974
+    },
+    "idn": {
+      "id": "f740e9da-772f-4ae2-8ddd-49f717aacf63",
+      "slug": "ayo-ngobrol-bareng-260222142735",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/f740e9da-772f-4ae2-8ddd-49f717aacf63-260222142735.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cathy"
+    },
+    "points": 0,
+    "total_gifts": 182,
+    "c_gift": 182,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cathleen Nixie",
+      "nickname": "Cathy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "url": "cathy",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007131771761803",
+    "data_id": "124007131771761803",
+    "slug": "Lia22Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260222190259",
+    "room_id": 400713,
+    "type": "idn",
+    "created_at": "2026-02-22T13:05:52.48",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T13:05:52.480Z",
+        "start": "2026-02-22T12:03:23.770Z"
+      },
+      "viewers": {
+        "peak": 8132,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8132
+      },
+      "duration": 3748710
+    },
+    "idn": {
+      "id": "15dfee86-a928-4a15-8c90-6aa21097d0ff",
+      "slug": "ayo-ngobrol-bareng-260222190259",
+      "image": "https://cdn.idntimes.com/content-images/post/20260222/15dfee86-a928-4a15-8c90-6aa21097d0ff-260222190259.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_lia"
+    },
+    "points": 0,
+    "total_gifts": 182,
+    "c_gift": 182,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031771762710",
+    "data_id": "123325031771762710",
+    "slug": "Official22Feb2026Part1",
+    "live_id": "jkt48-school-2026-02-22-260218132006",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-02-22T14:28:43.111",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T14:28:43.111Z",
+        "start": "2026-02-22T12:18:30.319Z"
+      },
+      "viewers": {
+        "peak": 931,
+        "active": 0,
+        "is_excitement": false,
+        "num": 931
+      },
+      "duration": 7812792
+    },
+    "idn": {
+      "id": "50a27780-93e7-4e40-8474-60f6e0cca6da",
+      "slug": "jkt48-school-2026-02-22-260218132006",
+      "image": "https://cdn.idntimes.com/content-images/post/20260218/50a27780-93e7-4e40-8474-60f6e0cca6da-260218132006.jpg",
+      "title": "JKT48 SCHOOL - 2026/02/22",
+      "username": "jkt48-official"
+    },
+    "points": 0,
+    "total_gifts": 193,
+    "c_gift": 193,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182181771787167",
+    "data_id": "123182181771787167",
+    "slug": "Oniel23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223020548",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-02-22T20:09:29.962",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T20:09:29.962Z",
+        "start": "2026-02-22T19:06:07.187Z"
+      },
+      "viewers": {
+        "peak": 6400,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6400
+      },
+      "duration": 3802775
+    },
+    "idn": {
+      "id": "0078fe3c-8f4d-495b-bb7c-bdb2b98d0598",
+      "slug": "ayo-ngobrol-bareng-260223020548",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/0078fe3c-8f4d-495b-bb7c-bdb2b98d0598-260223020548.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_oniel"
+    },
+    "points": 0,
+    "total_gifts": 534,
+    "c_gift": 534,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671771790597",
+    "data_id": "125470671771790597",
+    "slug": "Giaa23Feb2026Part1",
+    "live_id": "giayosahur-260223030304",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-22T21:05:25.234",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:05:25.234Z",
+        "start": "2026-02-22T20:03:17.922Z"
+      },
+      "viewers": {
+        "peak": 9829,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9829
+      },
+      "duration": 3727312
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "giayosahur-260223030304",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260223030304.jpg",
+      "title": "#GiAyoSahur",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 90,
+    "c_gift": 90,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001771791697",
+    "data_id": "125100001771791697",
+    "slug": "Erine23Feb2026Part1",
+    "live_id": "first-time-radio-kinda-nervous-260223032125",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-02-22T21:14:34.985",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:14:34.985Z",
+        "start": "2026-02-22T20:21:37.666Z"
+      },
+      "viewers": {
+        "peak": 33006,
+        "active": 0,
+        "is_excitement": false,
+        "num": 33006
+      },
+      "duration": 3177319
+    },
+    "idn": {
+      "id": "b0e628c8-0b0a-40c7-aa6a-a1c7660c25ce",
+      "slug": "first-time-radio-kinda-nervous-260223032125",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/b0e628c8-0b0a-40c7-aa6a-a1c7660c25ce-260223032125.jpg",
+      "title": "first time radio kinda nervous ",
+      "username": "jkt48_erine"
+    },
+    "points": 0,
+    "total_gifts": 1060,
+    "c_gift": 1060,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614751771788972",
+    "data_id": "124614751771788972",
+    "slug": "Elin23Feb2026Part1",
+    "live_id": "hai-260223023552",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-02-22T21:21:28.245",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:21:28.245Z",
+        "start": "2026-02-22T19:36:12.817Z"
+      },
+      "viewers": {
+        "peak": 14818,
+        "active": 0,
+        "is_excitement": false,
+        "num": 14818
+      },
+      "duration": 6315428
+    },
+    "idn": {
+      "id": "e0ececb4-71d8-4f32-a221-ef21634a746a",
+      "slug": "hai-260223023552",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/e0ececb4-71d8-4f32-a221-ef21634a746a-260223023552.jpg",
+      "title": "Hai",
+      "username": "jkt48_elin"
+    },
+    "points": 0,
+    "total_gifts": 193,
+    "c_gift": 193,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470651771792250",
+    "data_id": "125470651771792250",
+    "slug": "Ekin23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223033031",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-02-22T21:32:27.365",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:32:27.365Z",
+        "start": "2026-02-22T20:30:50.311Z"
+      },
+      "viewers": {
+        "peak": 15568,
+        "active": 0,
+        "is_excitement": false,
+        "num": 15568
+      },
+      "duration": 3697054
+    },
+    "idn": {
+      "id": "85f369d7-6525-41c0-94b8-9a56686713eb",
+      "slug": "ayo-ngobrol-bareng-260223033031",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/85f369d7-6525-41c0-94b8-9a56686713eb-260223033031.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ekin"
+    },
+    "points": 1,
+    "total_gifts": 1436,
+    "c_gift": 1436,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614511771794038",
+    "data_id": "124614511771794038",
+    "slug": "Alya23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223040025",
+    "room_id": 461451,
+    "type": "idn",
+    "created_at": "2026-02-22T21:34:34.888",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:34:34.888Z",
+        "start": "2026-02-22T21:00:38.438Z"
+      },
+      "viewers": {
+        "peak": 9542,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9542
+      },
+      "duration": 2036450
+    },
+    "idn": {
+      "id": "74e76417-0353-487f-b9b7-7520c0398e87",
+      "slug": "ayo-ngobrol-bareng-260223040025",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/74e76417-0353-487f-b9b7-7520c0398e87-260223040025.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_alya"
+    },
+    "points": 0,
+    "total_gifts": 258,
+    "c_gift": 258,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Alya Amanda",
+      "nickname": "Alya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "url": "alya",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651771792620",
+    "data_id": "124614651771792620",
+    "slug": "Daisy23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223033645",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-22T21:38:14.839",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:38:14.839Z",
+        "start": "2026-02-22T20:37:00.813Z"
+      },
+      "viewers": {
+        "peak": 7034,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7034
+      },
+      "duration": 3674026
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "ayo-ngobrol-bareng-260223033645",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/b11b0692-d0b8-464c-849a-9e81439a048c-260223033645.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 264,
+    "c_gift": 264,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521771790877",
+    "data_id": "124614521771790877",
+    "slug": "Anindya23Feb2026Part1",
+    "live_id": "sabarin-daaayy-fiveeee-260223030737",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-22T21:48:22.03",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T21:48:22.030Z",
+        "start": "2026-02-22T20:07:57.258Z"
+      },
+      "viewers": {
+        "peak": 29817,
+        "active": 0,
+        "is_excitement": false,
+        "num": 29817
+      },
+      "duration": 6024772
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-daaayy-fiveeee-260223030737",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/a5c72141-65a3-47be-86ef-1dc1feaab10d-260223030737.jpg",
+      "title": "#SABARIN DAAAYY FIVEEEE",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 678,
+    "c_gift": 678,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631771792900",
+    "data_id": "124614631771792900",
+    "slug": "Cynthia23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223034121",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-22T22:04:01.664",
+    "live_info": {
+      "date": {
+        "end": "2026-02-22T22:04:01.664Z",
+        "start": "2026-02-22T20:41:40.983Z"
+      },
+      "viewers": {
+        "peak": 16660,
+        "active": 0,
+        "is_excitement": false,
+        "num": 16660
+      },
+      "duration": 4940681
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260223034121",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/4f795073-38c9-4df7-9388-74b83de69801-260223034121.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 911,
+    "c_gift": 911,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121771827947",
+    "data_id": "125100121771827947",
+    "slug": "Lily23Feb2026Part1",
+    "live_id": "hii-260223132534",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-23T06:39:40.199",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T06:39:40.199Z",
+        "start": "2026-02-23T06:25:47.720Z"
+      },
+      "viewers": {
+        "peak": 3472,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3472
+      },
+      "duration": 832479
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "hii-260223132534",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260223132534.jpg",
+      "title": "Hii",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 635,
+    "c_gift": 635,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121771829024",
+    "data_id": "125100121771829024",
+    "slug": "Lily23Feb2026Part2",
+    "live_id": "sorrry-260223134003",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-23T06:58:37.036",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T06:58:37.036Z",
+        "start": "2026-02-23T06:43:44.773Z"
+      },
+      "viewers": {
+        "peak": 3566,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3566
+      },
+      "duration": 892263
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "sorrry-260223134003",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260223134003.jpg",
+      "title": "Sorrry",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 650,
+    "c_gift": 650,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470621771834596",
+    "data_id": "125470621771834596",
+    "slug": "Member23Feb2026Part1",
+    "live_id": "grwm-ngobrol-260223151615",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-23T09:17:47.624",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T09:17:47.624Z",
+        "start": "2026-02-23T08:16:36.942Z"
+      },
+      "viewers": {
+        "peak": 9274,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9274
+      },
+      "duration": 3670682
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "grwm-ngobrol-260223151615",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/f9500eb4-9d6d-491d-a857-40ca6f862d61-260223151615.jpg",
+      "title": "Grwm ngobrol",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 327,
+    "c_gift": 327,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grwm ngobrol",
+      "nickname": "Grwm",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260223/f9500eb4-9d6d-491d-a857-40ca6f862d61-260223151615.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260223/f9500eb4-9d6d-491d-a857-40ca6f862d61-260223151615.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611771839333",
+    "data_id": "125470611771839333",
+    "slug": "Virgi23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223163520",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-02-23T10:06:51.441",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T10:06:51.441Z",
+        "start": "2026-02-23T09:35:33.902Z"
+      },
+      "viewers": {
+        "peak": 4545,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4545
+      },
+      "duration": 1877539
+    },
+    "idn": {
+      "id": "147e83c8-f3ac-4680-9141-2f518b4b7810",
+      "slug": "ayo-ngobrol-bareng-260223163520",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/147e83c8-f3ac-4680-9141-2f518b4b7810-260223163520.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_virgi"
+    },
+    "points": 0,
+    "total_gifts": 814,
+    "c_gift": 814,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007101771838561",
+    "data_id": "124007101771838561",
+    "slug": "Amanda23Feb2026Part1",
+    "live_id": "baru-bangun-juga-260223162232",
+    "room_id": 400710,
+    "type": "idn",
+    "created_at": "2026-02-23T10:23:23.092",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T10:23:23.092Z",
+        "start": "2026-02-23T09:22:41.941Z"
+      },
+      "viewers": {
+        "peak": 5913,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5913
+      },
+      "duration": 3641151
+    },
+    "idn": {
+      "id": "e8aa0877-684a-4430-8a3b-d96302e53aab",
+      "slug": "baru-bangun-juga-260223162232",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/e8aa0877-684a-4430-8a3b-d96302e53aab-260223162232.jpg",
+      "title": "Baru bangun juga",
+      "username": "jkt48_amanda"
+    },
+    "points": 0,
+    "total_gifts": 167,
+    "c_gift": 167,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181171771842161",
+    "data_id": "123181171771842161",
+    "slug": "Gita23Feb2026Part1",
+    "live_id": "gits-260223172225",
+    "room_id": 318117,
+    "type": "idn",
+    "created_at": "2026-02-23T10:52:57.028",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T10:52:57.028Z",
+        "start": "2026-02-23T10:22:41.372Z"
+      },
+      "viewers": {
+        "peak": 5820,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5820
+      },
+      "duration": 1815656
+    },
+    "idn": {
+      "id": "82ffac10-ee56-43d0-ad38-ce432384cfe5",
+      "slug": "gits-260223172225",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/82ffac10-ee56-43d0-ad38-ce432384cfe5-260223172225.jpg",
+      "title": "Gits",
+      "username": "jkt48_gita"
+    },
+    "points": 0,
+    "total_gifts": 926,
+    "c_gift": 926,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614791771842021",
+    "data_id": "124614791771842021",
+    "slug": "Greesel23Feb2026Part1",
+    "live_id": "ngabubugrees-260223172008",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-02-23T11:03:51.262",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T11:03:51.262Z",
+        "start": "2026-02-23T10:20:21.359Z"
+      },
+      "viewers": {
+        "peak": 8428,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8428
+      },
+      "duration": 2609903
+    },
+    "idn": {
+      "id": "0b6b1a63-a0d6-4f4b-be5a-563a63fe279e",
+      "slug": "ngabubugrees-260223172008",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/0b6b1a63-a0d6-4f4b-be5a-563a63fe279e-260223172008.jpg",
+      "title": "#NgabubuGrees",
+      "username": "jkt48_greesel"
+    },
+    "points": 1,
+    "total_gifts": 1318,
+    "c_gift": 1318,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611771845138",
+    "data_id": "125470611771845138",
+    "slug": "Virgi23Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260223181159",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-02-23T12:16:22.723",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T12:16:22.723Z",
+        "start": "2026-02-23T11:12:18.626Z"
+      },
+      "viewers": {
+        "peak": 10331,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10331
+      },
+      "duration": 3844097
+    },
+    "idn": {
+      "id": "147e83c8-f3ac-4680-9141-2f518b4b7810",
+      "slug": "ayo-ngobrol-bareng-260223181159",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/147e83c8-f3ac-4680-9141-2f518b4b7810-260223181159.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_virgi"
+    },
+    "points": 0,
+    "total_gifts": 680,
+    "c_gift": 680,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631771860003",
+    "data_id": "125470631771860003",
+    "slug": "Rilly23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223221952",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-23T16:32:33.586",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T16:32:33.586Z",
+        "start": "2026-02-23T15:20:03.989Z"
+      },
+      "viewers": {
+        "peak": 8505,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8505
+      },
+      "duration": 4349597
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260223221952",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/e9170998-f026-4186-bbc5-a17a3b5b2af1-260223221952.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 651,
+    "c_gift": 651,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1771859939547065",
+    "data_id": "1771859939547065",
+    "slug": "Ekin23Feb2026Part2",
+    "live_id": "1771859939547065",
+    "room_id": 547065,
+    "type": "showroom",
+    "created_at": "2026-02-23T16:33:39.084",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T16:33:39.084Z",
+        "start": "2026-02-23T15:18:59.000Z"
+      },
+      "viewers": {
+        "peak": 8077,
+        "active": 0,
+        "is_excitement": true,
+        "num": 8077
+      },
+      "duration": 4480084
+    },
+    "points": 166,
+    "total_gifts": 17936,
+    "c_gift": 17936,
+    "gift_rate": 108,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661771862866",
+    "data_id": "124614661771862866",
+    "slug": "Danella23Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260223230730",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-02-23T16:55:15.211",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T16:55:15.211Z",
+        "start": "2026-02-23T16:07:46.609Z"
+      },
+      "viewers": {
+        "peak": 1841,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1841
+      },
+      "duration": 2848602
+    },
+    "idn": {
+      "id": "33139b05-1c43-4b48-bba3-ec960b18b36e",
+      "slug": "ayo-ngobrol-bareng-260223230730",
+      "image": "https://cdn.idntimes.com/content-images/post/20260223/33139b05-1c43-4b48-bba3-ec960b18b36e-260223230730.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_danella"
+    },
+    "points": 0,
+    "total_gifts": 104,
+    "c_gift": 104,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614511771875937",
+    "data_id": "124614511771875937",
+    "slug": "Alya24Feb2026Part1",
+    "live_id": "alsahurya-260224024527",
+    "room_id": 461451,
+    "type": "idn",
+    "created_at": "2026-02-23T20:48:06.267",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T20:48:06.267Z",
+        "start": "2026-02-23T19:45:37.164Z"
+      },
+      "viewers": {
+        "peak": 9400,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9400
+      },
+      "duration": 3749103
+    },
+    "idn": {
+      "id": "74e76417-0353-487f-b9b7-7520c0398e87",
+      "slug": "alsahurya-260224024527",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/74e76417-0353-487f-b9b7-7520c0398e87-260224024527.jpg",
+      "title": "#AlsahurYa ",
+      "username": "jkt48_alya"
+    },
+    "points": 0,
+    "total_gifts": 579,
+    "c_gift": 579,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Alya Amanda",
+      "nickname": "Alya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "url": "alya",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614751771875857",
+    "data_id": "124614751771875857",
+    "slug": "Elin24Feb2026Part1",
+    "live_id": "yuksahurlin-260224024405",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-02-23T20:52:36.843",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T20:52:36.843Z",
+        "start": "2026-02-23T19:44:17.808Z"
+      },
+      "viewers": {
+        "peak": 7008,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7008
+      },
+      "duration": 4099035
+    },
+    "idn": {
+      "id": "e0ececb4-71d8-4f32-a221-ef21634a746a",
+      "slug": "yuksahurlin-260224024405",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e0ececb4-71d8-4f32-a221-ef21634a746a-260224024405.jpg",
+      "title": "YukSahurLin",
+      "username": "jkt48_elin"
+    },
+    "points": 0,
+    "total_gifts": 145,
+    "c_gift": 145,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121771878683",
+    "data_id": "125100121771878683",
+    "slug": "Lily24Feb2026Part1",
+    "live_id": "hii-260224033107",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-23T21:00:39.696",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:00:39.696Z",
+        "start": "2026-02-23T20:31:23.259Z"
+      },
+      "viewers": {
+        "peak": 9907,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9907
+      },
+      "duration": 1756437
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "hii-260224033107",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260224033107.jpg",
+      "title": "Hii",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 1025,
+    "c_gift": 1025,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611771877588",
+    "data_id": "125470611771877588",
+    "slug": "Virgi24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224031248",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-02-23T21:04:05.132",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:04:05.132Z",
+        "start": "2026-02-23T20:13:08.130Z"
+      },
+      "viewers": {
+        "peak": 9049,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9049
+      },
+      "duration": 3057002
+    },
+    "idn": {
+      "id": "147e83c8-f3ac-4680-9141-2f518b4b7810",
+      "slug": "ayo-ngobrol-bareng-260224031248",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/147e83c8-f3ac-4680-9141-2f518b4b7810-260224031248.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_virgi"
+    },
+    "points": 0,
+    "total_gifts": 688,
+    "c_gift": 688,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671771878493",
+    "data_id": "125470671771878493",
+    "slug": "Giaa24Feb2026Part1",
+    "live_id": "giayosahur-260224032800",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-23T21:30:45.385",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:30:45.385Z",
+        "start": "2026-02-23T20:28:13.896Z"
+      },
+      "viewers": {
+        "peak": 6283,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6283
+      },
+      "duration": 3751489
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "giayosahur-260224032800",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260224032800.jpg",
+      "title": "#GiAyoSahur",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 863,
+    "c_gift": 863,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651771878616",
+    "data_id": "124614651771878616",
+    "slug": "Daisy24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224033003",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-23T21:31:14.233",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:31:14.233Z",
+        "start": "2026-02-23T20:30:16.053Z"
+      },
+      "viewers": {
+        "peak": 5889,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5889
+      },
+      "duration": 3658180
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "ayo-ngobrol-bareng-260224033003",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/b11b0692-d0b8-464c-849a-9e81439a048c-260224033003.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 334,
+    "c_gift": 334,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731771878689",
+    "data_id": "125470731771878689",
+    "slug": "Intan24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224033112",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-23T21:43:35.992",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:43:35.992Z",
+        "start": "2026-02-23T20:31:29.621Z"
+      },
+      "viewers": {
+        "peak": 21422,
+        "active": 0,
+        "is_excitement": false,
+        "num": 21422
+      },
+      "duration": 4326371
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "ayo-ngobrol-bareng-260224033112",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260224033112.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_intan"
+    },
+    "points": 0,
+    "total_gifts": 1121,
+    "c_gift": 1121,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007101771879304",
+    "data_id": "124007101771879304",
+    "slug": "Amanda24Feb2026Part1",
+    "live_id": "tts-ke-brp-260224034129",
+    "room_id": 400710,
+    "type": "idn",
+    "created_at": "2026-02-23T21:43:54.113",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:43:54.113Z",
+        "start": "2026-02-23T20:41:44.991Z"
+      },
+      "viewers": {
+        "peak": 7002,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7002
+      },
+      "duration": 3729122
+    },
+    "idn": {
+      "id": "e8aa0877-684a-4430-8a3b-d96302e53aab",
+      "slug": "tts-ke-brp-260224034129",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e8aa0877-684a-4430-8a3b-d96302e53aab-260224034129.jpg",
+      "title": "#TTS KE BRP?",
+      "username": "jkt48_amanda"
+    },
+    "points": 0,
+    "total_gifts": 260,
+    "c_gift": 260,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521771877490",
+    "data_id": "124614521771877490",
+    "slug": "Anindya24Feb2026Part1",
+    "live_id": "sabarin-day-sixx-260224031110",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-23T21:48:05.55",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T21:48:05.550Z",
+        "start": "2026-02-23T20:11:30.377Z"
+      },
+      "viewers": {
+        "peak": 19003,
+        "active": 0,
+        "is_excitement": false,
+        "num": 19003
+      },
+      "duration": 5795173
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-day-sixx-260224031110",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/a5c72141-65a3-47be-86ef-1dc1feaab10d-260224031110.jpg",
+      "title": "#SABARIN DAY SIXX",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 364,
+    "c_gift": 364,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181771878794",
+    "data_id": "123181181771878794",
+    "slug": "Eli24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224033253",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-23T22:28:09.927",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T22:28:09.927Z",
+        "start": "2026-02-23T20:33:14.020Z"
+      },
+      "viewers": {
+        "peak": 18172,
+        "active": 0,
+        "is_excitement": false,
+        "num": 18172
+      },
+      "duration": 6895907
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260224033253",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260224033253.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 216,
+    "c_gift": 216,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631771880777",
+    "data_id": "124614631771880777",
+    "slug": "Cynthia24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224040602",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-23T22:58:02.086",
+    "live_info": {
+      "date": {
+        "end": "2026-02-23T22:58:02.086Z",
+        "start": "2026-02-23T21:06:17.962Z"
+      },
+      "viewers": {
+        "peak": 11152,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11152
+      },
+      "duration": 6704124
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260224040602",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/4f795073-38c9-4df7-9388-74b83de69801-260224040602.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 1058,
+    "c_gift": 1058,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731771922009",
+    "data_id": "125470731771922009",
+    "slug": "Intan24Feb2026Part2",
+    "live_id": "ayo-rayain-ultah-aku-bubbb-260224153321",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-24T10:08:21.96",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T10:08:21.960Z",
+        "start": "2026-02-24T08:33:29.474Z"
+      },
+      "viewers": {
+        "peak": 17467,
+        "active": 0,
+        "is_excitement": false,
+        "num": 17467
+      },
+      "duration": 5692486
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "ayo-rayain-ultah-aku-bubbb-260224153321",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260224153321.jpg",
+      "title": "ayo rayain ultah aku bubbb🥳",
+      "username": "jkt48_intan"
+    },
+    "points": 1,
+    "total_gifts": 3307,
+    "c_gift": 3307,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470621771931086",
+    "data_id": "125470621771931086",
+    "slug": "Member24Feb2026Part1",
+    "live_id": "bukauw-260224180426",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-24T11:29:35.521",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T11:29:35.521Z",
+        "start": "2026-02-24T11:04:46.983Z"
+      },
+      "viewers": {
+        "peak": 4340,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4340
+      },
+      "duration": 1488538
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "bukauw-260224180426",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224180426.jpg",
+      "title": "#BukAuw",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 99,
+    "c_gift": 99,
+    "gift_rate": 2500,
+    "member": {
+      "name": "#BukAuw",
+      "nickname": "#BukAuw",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224180426.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224180426.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031771926764",
+    "data_id": "123325031771926764",
+    "slug": "Official24Feb2026Part1",
+    "live_id": "nunggu-bedug-ep-1-260224165234",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-02-24T11:35:30.311",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T11:35:30.311Z",
+        "start": "2026-02-24T09:52:44.395Z"
+      },
+      "viewers": {
+        "peak": 58424,
+        "active": 0,
+        "is_excitement": false,
+        "num": 58424
+      },
+      "duration": 6165916
+    },
+    "idn": {
+      "id": "50a27780-93e7-4e40-8474-60f6e0cca6da",
+      "slug": "nunggu-bedug-ep-1-260224165234",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/50a27780-93e7-4e40-8474-60f6e0cca6da-260224165234.jpg",
+      "title": "NUNGGU  BEDUG  EP.1!",
+      "username": "jkt48-official"
+    },
+    "points": 0,
+    "total_gifts": 987,
+    "c_gift": 987,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121771931821",
+    "data_id": "125100121771931821",
+    "slug": "Lily24Feb2026Part2",
+    "live_id": "iftaly-260224181639",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-24T11:48:22.73",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T11:48:22.730Z",
+        "start": "2026-02-24T11:17:01.501Z"
+      },
+      "viewers": {
+        "peak": 3184,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3184
+      },
+      "duration": 1881229
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "iftaly-260224181639",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260224181639.jpg",
+      "title": "Iftaly",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 736,
+    "c_gift": 736,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470621771932817",
+    "data_id": "125470621771932817",
+    "slug": "Member24Feb2026Part2",
+    "live_id": "bukauw-2-260224183144",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-24T12:18:02.762",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T12:18:02.762Z",
+        "start": "2026-02-24T11:33:37.065Z"
+      },
+      "viewers": {
+        "peak": 5882,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5882
+      },
+      "duration": 2665697
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "bukauw-2-260224183144",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224183144.jpg",
+      "title": "BukAuw 2",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 302,
+    "c_gift": 302,
+    "gift_rate": 2500,
+    "member": {
+      "name": "BukAuw 2",
+      "nickname": "BukAuw",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224183144.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260224/f9500eb4-9d6d-491d-a857-40ca6f862d61-260224183144.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781771937236",
+    "data_id": "124614781771937236",
+    "slug": "Gracie24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224194707",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-02-24T13:09:35.879",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T13:09:35.879Z",
+        "start": "2026-02-24T12:47:16.922Z"
+      },
+      "viewers": {
+        "peak": 2633,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2633
+      },
+      "duration": 1338957
+    },
+    "idn": {
+      "id": "cae4d972-5f14-4512-9706-37c1802a0541",
+      "slug": "ayo-ngobrol-bareng-260224194707",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/cae4d972-5f14-4512-9706-37c1802a0541-260224194707.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_gracie"
+    },
+    "points": 0,
+    "total_gifts": 994,
+    "c_gift": 994,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721771941270",
+    "data_id": "125470721771941270",
+    "slug": "Jemima24Feb2026Part1",
+    "live_id": "hei-260224205413",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-02-24T13:54:34.864",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T13:54:34.864Z",
+        "start": "2026-02-24T13:54:30.932Z"
+      },
+      "viewers": {
+        "peak": 0,
+        "active": 0,
+        "is_excitement": false,
+        "num": 0
+      },
+      "duration": 3932
+    },
+    "idn": {
+      "id": "fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453",
+      "slug": "hei-260224205413",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453-260224205413.jpg",
+      "title": "hei",
+      "username": "jkt48_jemima"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781771938817",
+    "data_id": "124614781771938817",
+    "slug": "Gracie24Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260224201233",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-02-24T14:00:15.151",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T14:00:15.151Z",
+        "start": "2026-02-24T13:13:37.369Z"
+      },
+      "viewers": {
+        "peak": 6956,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6956
+      },
+      "duration": 2797782
+    },
+    "idn": {
+      "id": "cae4d972-5f14-4512-9706-37c1802a0541",
+      "slug": "ayo-ngobrol-bareng-260224201233",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/cae4d972-5f14-4512-9706-37c1802a0541-260224201233.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_gracie"
+    },
+    "points": 0,
+    "total_gifts": 852,
+    "c_gift": 852,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470641771938167",
+    "data_id": "125470641771938167",
+    "slug": "Maira24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224200231",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2026-02-24T14:30:16.008",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T14:30:16.008Z",
+        "start": "2026-02-24T13:02:47.359Z"
+      },
+      "viewers": {
+        "peak": 10349,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10349
+      },
+      "duration": 5248649
+    },
+    "idn": {
+      "id": "7599c984-c466-4962-8c5b-73c1d33d59d9",
+      "slug": "ayo-ngobrol-bareng-260224200231",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/7599c984-c466-4962-8c5b-73c1d33d59d9-260224200231.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_maira"
+    },
+    "points": 0,
+    "total_gifts": 260,
+    "c_gift": 260,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671771938707",
+    "data_id": "125470671771938707",
+    "slug": "Giaa24Feb2026Part2",
+    "live_id": "gabuts-260224201139",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-24T14:35:55.515",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T14:35:55.515Z",
+        "start": "2026-02-24T13:11:47.683Z"
+      },
+      "viewers": {
+        "peak": 6655,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6655
+      },
+      "duration": 5047832
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "gabuts-260224201139",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260224201139.jpg",
+      "title": "gabuts",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 909,
+    "c_gift": 909,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631771942070",
+    "data_id": "125470631771942070",
+    "slug": "Rilly24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224210737",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-24T14:41:00.546",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T14:41:00.546Z",
+        "start": "2026-02-24T14:07:50.147Z"
+      },
+      "viewers": {
+        "peak": 2113,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2113
+      },
+      "duration": 1990399
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260224210737",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e9170998-f026-4186-bbc5-a17a3b5b2af1-260224210737.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 103,
+    "c_gift": 103,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721771941521",
+    "data_id": "125470721771941521",
+    "slug": "Jemima24Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260224205639",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-02-24T15:06:42.379",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T15:06:42.379Z",
+        "start": "2026-02-24T13:58:41.287Z"
+      },
+      "viewers": {
+        "peak": 8035,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8035
+      },
+      "duration": 4081092
+    },
+    "idn": {
+      "id": "fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453",
+      "slug": "ayo-ngobrol-bareng-260224205639",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453-260224205639.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_jemima"
+    },
+    "points": 0,
+    "total_gifts": 797,
+    "c_gift": 797,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611771941959",
+    "data_id": "125470611771941959",
+    "slug": "Virgi24Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260224210542",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-02-24T15:06:42.572",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T15:06:42.572Z",
+        "start": "2026-02-24T14:05:59.885Z"
+      },
+      "viewers": {
+        "peak": 8182,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8182
+      },
+      "duration": 3642687
+    },
+    "idn": {
+      "id": "147e83c8-f3ac-4680-9141-2f518b4b7810",
+      "slug": "ayo-ngobrol-bareng-260224210542",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/147e83c8-f3ac-4680-9141-2f518b4b7810-260224210542.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_virgi"
+    },
+    "points": 0,
+    "total_gifts": 292,
+    "c_gift": 292,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470651771940805",
+    "data_id": "125470651771940805",
+    "slug": "Ekin24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224204624",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-02-24T15:27:28.524",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T15:27:28.524Z",
+        "start": "2026-02-24T13:46:45.623Z"
+      },
+      "viewers": {
+        "peak": 11235,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11235
+      },
+      "duration": 6042901
+    },
+    "idn": {
+      "id": "85f369d7-6525-41c0-94b8-9a56686713eb",
+      "slug": "ayo-ngobrol-bareng-260224204624",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/85f369d7-6525-41c0-94b8-9a56686713eb-260224204624.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ekin"
+    },
+    "points": 2,
+    "total_gifts": 5077,
+    "c_gift": 5077,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470661771941959",
+    "data_id": "125470661771941959",
+    "slug": "Mikaela24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224210536",
+    "room_id": 547066,
+    "type": "idn",
+    "created_at": "2026-02-24T15:42:44.834",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T15:42:44.834Z",
+        "start": "2026-02-24T14:05:59.752Z"
+      },
+      "viewers": {
+        "peak": 9482,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9482
+      },
+      "duration": 5805082
+    },
+    "idn": {
+      "id": "a557ba58-12d8-4260-bd50-9e5252ac71ef",
+      "slug": "ayo-ngobrol-bareng-260224210536",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/a557ba58-12d8-4260-bd50-9e5252ac71ef-260224210536.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_mikaela"
+    },
+    "points": 0,
+    "total_gifts": 521,
+    "c_gift": 521,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mikaela Kusjanto",
+      "nickname": "Mikaela",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "url": "mikaela",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631771944302",
+    "data_id": "125470631771944302",
+    "slug": "Rilly24Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260224214229",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-24T15:54:17.945",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T15:54:17.945Z",
+        "start": "2026-02-24T14:45:02.746Z"
+      },
+      "viewers": {
+        "peak": 2803,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2803
+      },
+      "duration": 4155199
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260224214229",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/e9170998-f026-4186-bbc5-a17a3b5b2af1-260224214229.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 185,
+    "c_gift": 185,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661771947846",
+    "data_id": "124614661771947846",
+    "slug": "Danella24Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260224224338",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-02-24T16:44:58.653",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T16:44:58.653Z",
+        "start": "2026-02-24T15:44:06.745Z"
+      },
+      "viewers": {
+        "peak": 2087,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2087
+      },
+      "duration": 3651908
+    },
+    "idn": {
+      "id": "33139b05-1c43-4b48-bba3-ec960b18b36e",
+      "slug": "ayo-ngobrol-bareng-260224224338",
+      "image": "https://cdn.idntimes.com/content-images/post/20260224/33139b05-1c43-4b48-bba3-ec960b18b36e-260224224338.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_danella"
+    },
+    "points": 0,
+    "total_gifts": 366,
+    "c_gift": 366,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007101771965670",
+    "data_id": "124007101771965670",
+    "slug": "Amanda25Feb2026Part1",
+    "live_id": "tts-6-7-260225034059",
+    "room_id": 400710,
+    "type": "idn",
+    "created_at": "2026-02-24T20:45:22.424",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T20:45:22.424Z",
+        "start": "2026-02-24T20:41:10.291Z"
+      },
+      "viewers": {
+        "peak": 492,
+        "active": 0,
+        "is_excitement": false,
+        "num": 492
+      },
+      "duration": 252133
+    },
+    "idn": {
+      "id": "e8aa0877-684a-4430-8a3b-d96302e53aab",
+      "slug": "tts-6-7-260225034059",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e8aa0877-684a-4430-8a3b-d96302e53aab-260225034059.jpg",
+      "title": "#TTS 6/7?",
+      "username": "jkt48_amanda"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182321771962769",
+    "data_id": "123182321771962769",
+    "slug": "Lulu25Feb2026Part1",
+    "live_id": "lutungsahur-260225025239",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-02-24T20:56:25.504",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T20:56:25.504Z",
+        "start": "2026-02-24T19:52:49.889Z"
+      },
+      "viewers": {
+        "peak": 9803,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9803
+      },
+      "duration": 3815615
+    },
+    "idn": {
+      "id": "531d1bc0-ee91-475f-9e9d-098127b8d383",
+      "slug": "lutungsahur-260225025239",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/531d1bc0-ee91-475f-9e9d-098127b8d383-260225025239.jpg",
+      "title": "#LuTungSahur",
+      "username": "jkt48_lulu"
+    },
+    "points": 0,
+    "total_gifts": 385,
+    "c_gift": 385,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521771964812",
+    "data_id": "124614521771964812",
+    "slug": "Anindya25Feb2026Part1",
+    "live_id": "sabarin-day-sevennnn-260225032630",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-24T21:02:13.478",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:02:13.478Z",
+        "start": "2026-02-24T20:26:52.167Z"
+      },
+      "viewers": {
+        "peak": 5298,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5298
+      },
+      "duration": 2121311
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-day-sevennnn-260225032630",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/a5c72141-65a3-47be-86ef-1dc1feaab10d-260225032630.jpg",
+      "title": "#SABARIN DAY SEVENNNN",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 120,
+    "c_gift": 120,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100641771963780",
+    "data_id": "125100641771963780",
+    "slug": "Nayla25Feb2026Part1",
+    "live_id": "sahuru-yuk-260225030927",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-02-24T21:08:43.759",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:08:43.759Z",
+        "start": "2026-02-24T20:09:40.591Z"
+      },
+      "viewers": {
+        "peak": 10807,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10807
+      },
+      "duration": 3543168
+    },
+    "idn": {
+      "id": "e243be19-74b7-435b-8e19-13fc669e0224",
+      "slug": "sahuru-yuk-260225030927",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e243be19-74b7-435b-8e19-13fc669e0224-260225030927.jpg",
+      "title": "Sahuru yuk",
+      "username": "jkt48_nayla"
+    },
+    "points": 0,
+    "total_gifts": 310,
+    "c_gift": 310,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651771963823",
+    "data_id": "124614651771963823",
+    "slug": "Daisy25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225031011",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-24T21:26:06.986",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:26:06.986Z",
+        "start": "2026-02-24T20:10:23.336Z"
+      },
+      "viewers": {
+        "peak": 11420,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11420
+      },
+      "duration": 4543650
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "ayo-ngobrol-bareng-260225031011",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/b11b0692-d0b8-464c-849a-9e81439a048c-260225031011.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 312,
+    "c_gift": 312,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001771965670",
+    "data_id": "125100001771965670",
+    "slug": "Erine25Feb2026Part1",
+    "live_id": "barybangun-makan-es-pisang-ijo-260225034056",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-02-24T21:27:49.221",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:27:49.221Z",
+        "start": "2026-02-24T20:41:10.360Z"
+      },
+      "viewers": {
+        "peak": 22010,
+        "active": 0,
+        "is_excitement": false,
+        "num": 22010
+      },
+      "duration": 2798861
+    },
+    "idn": {
+      "id": "b0e628c8-0b0a-40c7-aa6a-a1c7660c25ce",
+      "slug": "barybangun-makan-es-pisang-ijo-260225034056",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/b0e628c8-0b0a-40c7-aa6a-a1c7660c25ce-260225034056.jpg",
+      "title": "Barybangun makan es pisang ijo",
+      "username": "jkt48_erine"
+    },
+    "points": 0,
+    "total_gifts": 937,
+    "c_gift": 937,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731771966000",
+    "data_id": "125470731771966000",
+    "slug": "Intan25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225034623",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-24T21:29:46.862",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:29:46.862Z",
+        "start": "2026-02-24T20:46:40.313Z"
+      },
+      "viewers": {
+        "peak": 10861,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10861
+      },
+      "duration": 2586549
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "ayo-ngobrol-bareng-260225034623",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260225034623.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_intan"
+    },
+    "points": 0,
+    "total_gifts": 525,
+    "c_gift": 525,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007101771966169",
+    "data_id": "124007101771966169",
+    "slug": "Amanda25Feb2026Part2",
+    "live_id": "tts-restream-260225034547",
+    "room_id": 400710,
+    "type": "idn",
+    "created_at": "2026-02-24T21:42:36.922",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:42:36.922Z",
+        "start": "2026-02-24T20:49:29.558Z"
+      },
+      "viewers": {
+        "peak": 8094,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8094
+      },
+      "duration": 3187364
+    },
+    "idn": {
+      "id": "e8aa0877-684a-4430-8a3b-d96302e53aab",
+      "slug": "tts-restream-260225034547",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e8aa0877-684a-4430-8a3b-d96302e53aab-260225034547.jpg",
+      "title": "#TTS RESTREAM",
+      "username": "jkt48_amanda"
+    },
+    "points": 0,
+    "total_gifts": 100,
+    "c_gift": 100,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470651771965238",
+    "data_id": "125470651771965238",
+    "slug": "Ekin25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225033340",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-02-24T21:44:36.486",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T21:44:36.486Z",
+        "start": "2026-02-24T20:33:58.051Z"
+      },
+      "viewers": {
+        "peak": 15453,
+        "active": 0,
+        "is_excitement": false,
+        "num": 15453
+      },
+      "duration": 4238435
+    },
+    "idn": {
+      "id": "85f369d7-6525-41c0-94b8-9a56686713eb",
+      "slug": "ayo-ngobrol-bareng-260225033340",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/85f369d7-6525-41c0-94b8-9a56686713eb-260225033340.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ekin"
+    },
+    "points": 0,
+    "total_gifts": 425,
+    "c_gift": 425,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631771968080",
+    "data_id": "124614631771968080",
+    "slug": "Cynthia25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225042104",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-24T22:33:12.875",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T22:33:12.875Z",
+        "start": "2026-02-24T21:21:20.290Z"
+      },
+      "viewers": {
+        "peak": 8526,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8526
+      },
+      "duration": 4312585
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260225042104",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/4f795073-38c9-4df7-9388-74b83de69801-260225042104.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 1,
+    "total_gifts": 1789,
+    "c_gift": 1789,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181771966696",
+    "data_id": "123181181771966696",
+    "slug": "Eli25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225035755",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-24T22:34:45.824",
+    "live_info": {
+      "date": {
+        "end": "2026-02-24T22:34:45.824Z",
+        "start": "2026-02-24T20:58:16.327Z"
+      },
+      "viewers": {
+        "peak": 11526,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11526
+      },
+      "duration": 5789497
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260225035755",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260225035755.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 167,
+    "c_gift": 167,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100701772020943",
+    "data_id": "125100701772020943",
+    "slug": "Ribka25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225190207",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-02-25T12:03:36.934",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T12:03:36.934Z",
+        "start": "2026-02-25T12:02:23.120Z"
+      },
+      "viewers": {
+        "peak": 100,
+        "active": 0,
+        "is_excitement": false,
+        "num": 100
+      },
+      "duration": 73814
+    },
+    "idn": {
+      "id": "3cbe26d9-ff3f-4985-bbe1-c4403908124a",
+      "slug": "ayo-ngobrol-bareng-260225190207",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/3cbe26d9-ff3f-4985-bbe1-c4403908124a-260225190207.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ribka"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100701772021261",
+    "data_id": "125100701772021261",
+    "slug": "Ribka25Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260225190352",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-02-25T12:40:22.436",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T12:40:22.436Z",
+        "start": "2026-02-25T12:07:41.255Z"
+      },
+      "viewers": {
+        "peak": 6570,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6570
+      },
+      "duration": 1961181
+    },
+    "idn": {
+      "id": "3cbe26d9-ff3f-4985-bbe1-c4403908124a",
+      "slug": "ayo-ngobrol-bareng-260225190352",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/3cbe26d9-ff3f-4985-bbe1-c4403908124a-260225190352.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ribka"
+    },
+    "points": 0,
+    "total_gifts": 480,
+    "c_gift": 480,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614791772021218",
+    "data_id": "124614791772021218",
+    "slug": "Greesel25Feb2026Part1",
+    "live_id": "yuhuuu-260225190647",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-02-25T12:40:34.053",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T12:40:34.053Z",
+        "start": "2026-02-25T12:06:58.326Z"
+      },
+      "viewers": {
+        "peak": 6773,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6773
+      },
+      "duration": 2015727
+    },
+    "idn": {
+      "id": "0b6b1a63-a0d6-4f4b-be5a-563a63fe279e",
+      "slug": "yuhuuu-260225190647",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/0b6b1a63-a0d6-4f4b-be5a-563a63fe279e-260225190647.jpg",
+      "title": "yuhuuu",
+      "username": "jkt48_greesel"
+    },
+    "points": 0,
+    "total_gifts": 175,
+    "c_gift": 175,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007171772021211",
+    "data_id": "124007171772021211",
+    "slug": "Lyn25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225190636",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-02-25T12:40:34.917",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T12:40:34.917Z",
+        "start": "2026-02-25T12:06:51.933Z"
+      },
+      "viewers": {
+        "peak": 3985,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3985
+      },
+      "duration": 2022984
+    },
+    "idn": {
+      "id": "73aa1a4d-7482-41be-b28e-25e0b6c7b967",
+      "slug": "ayo-ngobrol-bareng-260225190636",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/73aa1a4d-7482-41be-b28e-25e0b6c7b967-260225190636.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_lyn"
+    },
+    "points": 0,
+    "total_gifts": 377,
+    "c_gift": 377,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470621772024452",
+    "data_id": "125470621772024452",
+    "slug": "Member25Feb2026Part1",
+    "live_id": "haaaaiii-260225200034",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-25T14:01:48.079",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T14:01:48.079Z",
+        "start": "2026-02-25T13:00:52.186Z"
+      },
+      "viewers": {
+        "peak": 4420,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4420
+      },
+      "duration": 3655893
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "haaaaiii-260225200034",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/f9500eb4-9d6d-491d-a857-40ca6f862d61-260225200034.jpg",
+      "title": "HAAAAIII",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 429,
+    "c_gift": 429,
+    "gift_rate": 2500,
+    "member": {
+      "name": "HAAAAIII",
+      "nickname": "HAAAAIII",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260225/f9500eb4-9d6d-491d-a857-40ca6f862d61-260225200034.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260225/f9500eb4-9d6d-491d-a857-40ca6f862d61-260225200034.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631772025339",
+    "data_id": "125470631772025339",
+    "slug": "Rilly25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225201528",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-25T14:20:51.933",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T14:20:51.933Z",
+        "start": "2026-02-25T13:15:39.865Z"
+      },
+      "viewers": {
+        "peak": 3241,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3241
+      },
+      "duration": 3912068
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260225201528",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e9170998-f026-4186-bbc5-a17a3b5b2af1-260225201528.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 341,
+    "c_gift": 341,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671772026374",
+    "data_id": "125470671772026374",
+    "slug": "Giaa25Feb2026Part1",
+    "live_id": "makan-260225203241",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-25T14:50:03.554",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T14:50:03.554Z",
+        "start": "2026-02-25T13:32:54.396Z"
+      },
+      "viewers": {
+        "peak": 3076,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3076
+      },
+      "duration": 4629158
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "makan-260225203241",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260225203241.jpg",
+      "title": "makan",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 338,
+    "c_gift": 338,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614751772032615",
+    "data_id": "124614751772032615",
+    "slug": "Elin25Feb2026Part1",
+    "live_id": "hai-260225221648",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-02-25T15:49:39.597",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T15:49:39.597Z",
+        "start": "2026-02-25T15:16:55.700Z"
+      },
+      "viewers": {
+        "peak": 1814,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1814
+      },
+      "duration": 1963897
+    },
+    "idn": {
+      "id": "e0ececb4-71d8-4f32-a221-ef21634a746a",
+      "slug": "hai-260225221648",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e0ececb4-71d8-4f32-a221-ef21634a746a-260225221648.jpg",
+      "title": "Hai",
+      "username": "jkt48_elin"
+    },
+    "points": 0,
+    "total_gifts": 148,
+    "c_gift": 148,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781772032646",
+    "data_id": "124614781772032646",
+    "slug": "Gracie25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225221714",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-02-25T15:53:05.642",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T15:53:05.642Z",
+        "start": "2026-02-25T15:17:26.695Z"
+      },
+      "viewers": {
+        "peak": 3895,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3895
+      },
+      "duration": 2138947
+    },
+    "idn": {
+      "id": "cae4d972-5f14-4512-9706-37c1802a0541",
+      "slug": "ayo-ngobrol-bareng-260225221714",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/cae4d972-5f14-4512-9706-37c1802a0541-260225221714.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_gracie"
+    },
+    "points": 0,
+    "total_gifts": 775,
+    "c_gift": 775,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470661772029794",
+    "data_id": "125470661772029794",
+    "slug": "Mikaela25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225212927",
+    "room_id": 547066,
+    "type": "idn",
+    "created_at": "2026-02-25T16:14:42.433",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T16:14:42.433Z",
+        "start": "2026-02-25T14:29:54.714Z"
+      },
+      "viewers": {
+        "peak": 8022,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8022
+      },
+      "duration": 6287719
+    },
+    "idn": {
+      "id": "a557ba58-12d8-4260-bd50-9e5252ac71ef",
+      "slug": "ayo-ngobrol-bareng-260225212927",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/a557ba58-12d8-4260-bd50-9e5252ac71ef-260225212927.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_mikaela"
+    },
+    "points": 1,
+    "total_gifts": 2368,
+    "c_gift": 2368,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mikaela Kusjanto",
+      "nickname": "Mikaela",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "url": "mikaela",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121772034698",
+    "data_id": "125100121772034698",
+    "slug": "Lily25Feb2026Part1",
+    "live_id": "hii-260225225121",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-25T16:35:14.255",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T16:35:14.255Z",
+        "start": "2026-02-25T15:51:38.117Z"
+      },
+      "viewers": {
+        "peak": 6649,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6649
+      },
+      "duration": 2616138
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "hii-260225225121",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260225225121.jpg",
+      "title": "Hii",
+      "username": "jkt48_lily"
+    },
+    "points": 1,
+    "total_gifts": 2038,
+    "c_gift": 2038,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661772037719",
+    "data_id": "124614661772037719",
+    "slug": "Danella25Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260225234151",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-02-25T17:50:02.794",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T17:50:02.794Z",
+        "start": "2026-02-25T16:41:59.247Z"
+      },
+      "viewers": {
+        "peak": 2060,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2060
+      },
+      "duration": 4083547
+    },
+    "idn": {
+      "id": "33139b05-1c43-4b48-bba3-ec960b18b36e",
+      "slug": "ayo-ngobrol-bareng-260225234151",
+      "image": "https://cdn.idntimes.com/content-images/post/20260225/33139b05-1c43-4b48-bba3-ec960b18b36e-260225234151.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_danella"
+    },
+    "points": 0,
+    "total_gifts": 50,
+    "c_gift": 50,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614511772048029",
+    "data_id": "124614511772048029",
+    "slug": "Alya26Feb2026Part1",
+    "live_id": "alsahurya-260226023341",
+    "room_id": 461451,
+    "type": "idn",
+    "created_at": "2026-02-25T20:12:19.221",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T20:12:19.221Z",
+        "start": "2026-02-25T19:33:49.660Z"
+      },
+      "viewers": {
+        "peak": 2990,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2990
+      },
+      "duration": 2309561
+    },
+    "idn": {
+      "id": "74e76417-0353-487f-b9b7-7520c0398e87",
+      "slug": "alsahurya-260226023341",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/74e76417-0353-487f-b9b7-7520c0398e87-260226023341.jpg",
+      "title": "#AlsahurYa",
+      "username": "jkt48_alya"
+    },
+    "points": 0,
+    "total_gifts": 514,
+    "c_gift": 514,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Alya Amanda",
+      "nickname": "Alya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "url": "alya",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651772048581",
+    "data_id": "124614651772048581",
+    "slug": "Daisy26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226024251",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-25T20:44:08.873",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T20:44:08.873Z",
+        "start": "2026-02-25T19:43:01.675Z"
+      },
+      "viewers": {
+        "peak": 3056,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3056
+      },
+      "duration": 3667198
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "ayo-ngobrol-bareng-260226024251",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/b11b0692-d0b8-464c-849a-9e81439a048c-260226024251.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 279,
+    "c_gift": 279,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671772050996",
+    "data_id": "125470671772050996",
+    "slug": "Giaa26Feb2026Part1",
+    "live_id": "giayosahur-260226032303",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-25T21:01:45.609",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T21:01:45.609Z",
+        "start": "2026-02-25T20:23:16.244Z"
+      },
+      "viewers": {
+        "peak": 2116,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2116
+      },
+      "duration": 2309365
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "giayosahur-260226032303",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260226032303.jpg",
+      "title": "#GiAyoSahur",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 222,
+    "c_gift": 222,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614751772049484",
+    "data_id": "124614751772049484",
+    "slug": "Elin26Feb2026Part1",
+    "live_id": "yuk-sahur-lin-260226025753",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-02-25T21:17:48.105",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T21:17:48.105Z",
+        "start": "2026-02-25T19:58:04.383Z"
+      },
+      "viewers": {
+        "peak": 8710,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8710
+      },
+      "duration": 4783722
+    },
+    "idn": {
+      "id": "e0ececb4-71d8-4f32-a221-ef21634a746a",
+      "slug": "yuk-sahur-lin-260226025753",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/e0ececb4-71d8-4f32-a221-ef21634a746a-260226025753.jpg",
+      "title": "yuk sahur lin",
+      "username": "jkt48_elin"
+    },
+    "points": 0,
+    "total_gifts": 206,
+    "c_gift": 206,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731772050589",
+    "data_id": "125470731772050589",
+    "slug": "Intan26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226031619",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-25T21:24:30.692",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T21:24:30.692Z",
+        "start": "2026-02-25T20:16:29.360Z"
+      },
+      "viewers": {
+        "peak": 13261,
+        "active": 0,
+        "is_excitement": false,
+        "num": 13261
+      },
+      "duration": 4081332
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "ayo-ngobrol-bareng-260226031619",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260226031619.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_intan"
+    },
+    "points": 0,
+    "total_gifts": 913,
+    "c_gift": 913,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182271772052054",
+    "data_id": "123182271772052054",
+    "slug": "Indah26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226034039",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-02-25T21:42:52.981",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T21:42:52.981Z",
+        "start": "2026-02-25T20:40:54.204Z"
+      },
+      "viewers": {
+        "peak": 19379,
+        "active": 0,
+        "is_excitement": false,
+        "num": 19379
+      },
+      "duration": 3718777
+    },
+    "idn": {
+      "id": "539f5185-1414-416c-b84d-2ad366b6d60a",
+      "slug": "ayo-ngobrol-bareng-260226034039",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/539f5185-1414-416c-b84d-2ad366b6d60a-260226034039.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_indah"
+    },
+    "points": 0,
+    "total_gifts": 1060,
+    "c_gift": 1060,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521772054617",
+    "data_id": "124614521772054617",
+    "slug": "Anindya26Feb2026Part1",
+    "live_id": "sabarin-day-eighttt-260226042317",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-25T22:30:59.889",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T22:30:59.889Z",
+        "start": "2026-02-25T21:23:37.645Z"
+      },
+      "viewers": {
+        "peak": 6728,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6728
+      },
+      "duration": 4042244
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-day-eighttt-260226042317",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/a5c72141-65a3-47be-86ef-1dc1feaab10d-260226042317.jpg",
+      "title": "#SABARIN DAY EIGHTTT",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 650,
+    "c_gift": 650,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631772058584",
+    "data_id": "124614631772058584",
+    "slug": "Cynthia26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226052930",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-25T23:11:13.429",
+    "live_info": {
+      "date": {
+        "end": "2026-02-25T23:11:13.429Z",
+        "start": "2026-02-25T22:29:44.224Z"
+      },
+      "viewers": {
+        "peak": 2378,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2378
+      },
+      "duration": 2489205
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260226052930",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/4f795073-38c9-4df7-9388-74b83de69801-260226052930.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 414,
+    "c_gift": 414,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121772089862",
+    "data_id": "125100121772089862",
+    "slug": "Lily26Feb2026Part1",
+    "live_id": "hello-260226141044",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-26T07:14:02.351",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T07:14:02.351Z",
+        "start": "2026-02-26T07:11:02.781Z"
+      },
+      "viewers": {
+        "peak": 489,
+        "active": 0,
+        "is_excitement": false,
+        "num": 489
+      },
+      "duration": 179570
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "hello-260226141044",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260226141044.jpg",
+      "title": "Hello ",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 25,
+    "c_gift": 25,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182221772088253",
+    "data_id": "123182221772088253",
+    "slug": "Olla26Feb2026Part1",
+    "live_id": "ollangtahun-260226134359",
+    "room_id": 318222,
+    "type": "idn",
+    "created_at": "2026-02-26T07:49:08.297",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T07:49:08.297Z",
+        "start": "2026-02-26T06:44:13.667Z"
+      },
+      "viewers": {
+        "peak": 8789,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8789
+      },
+      "duration": 3894630
+    },
+    "idn": {
+      "id": "9c32c2bc-f74e-4420-8be8-f4ac863b8064",
+      "slug": "ollangtahun-260226134359",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/9c32c2bc-f74e-4420-8be8-f4ac863b8064-260226134359.jpg",
+      "title": "OllangTahun",
+      "username": "jkt48_olla"
+    },
+    "points": 0,
+    "total_gifts": 679,
+    "c_gift": 679,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100121772090288",
+    "data_id": "125100121772090288",
+    "slug": "Lily26Feb2026Part2",
+    "live_id": "tess-260226141433",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-02-26T08:15:43.397",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T08:15:43.397Z",
+        "start": "2026-02-26T07:18:08.859Z"
+      },
+      "viewers": {
+        "peak": 10947,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10947
+      },
+      "duration": 3454538
+    },
+    "idn": {
+      "id": "e25cfed0-757c-424a-9b6e-85d4ef5b5192",
+      "slug": "tess-260226141433",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/e25cfed0-757c-424a-9b6e-85d4ef5b5192-260226141433.jpg",
+      "title": "Tess",
+      "username": "jkt48_lily"
+    },
+    "points": 0,
+    "total_gifts": 707,
+    "c_gift": 707,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182181772099520",
+    "data_id": "123182181772099520",
+    "slug": "Oniel26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226165141",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-02-26T10:52:59.926",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T10:52:59.926Z",
+        "start": "2026-02-26T09:52:00.358Z"
+      },
+      "viewers": {
+        "peak": 9402,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9402
+      },
+      "duration": 3659568
+    },
+    "idn": {
+      "id": "0078fe3c-8f4d-495b-bb7c-bdb2b98d0598",
+      "slug": "ayo-ngobrol-bareng-260226165141",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/0078fe3c-8f4d-495b-bb7c-bdb2b98d0598-260226165141.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_oniel"
+    },
+    "points": 0,
+    "total_gifts": 647,
+    "c_gift": 647,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007131772102077",
+    "data_id": "124007131772102077",
+    "slug": "Lia26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226173416",
+    "room_id": 400713,
+    "type": "idn",
+    "created_at": "2026-02-26T11:05:05.279",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T11:05:05.279Z",
+        "start": "2026-02-26T10:34:37.120Z"
+      },
+      "viewers": {
+        "peak": 3978,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3978
+      },
+      "duration": 1828159
+    },
+    "idn": {
+      "id": "15dfee86-a928-4a15-8c90-6aa21097d0ff",
+      "slug": "ayo-ngobrol-bareng-260226173416",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/15dfee86-a928-4a15-8c90-6aa21097d0ff-260226173416.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_lia"
+    },
+    "points": 0,
+    "total_gifts": 180,
+    "c_gift": 180,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631772100807",
+    "data_id": "124614631772100807",
+    "slug": "Cynthia26Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260226171315",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-26T11:10:37.93",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T11:10:37.930Z",
+        "start": "2026-02-26T10:13:27.724Z"
+      },
+      "viewers": {
+        "peak": 861,
+        "active": 0,
+        "is_excitement": false,
+        "num": 861
+      },
+      "duration": 3430206
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260226171315",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/4f795073-38c9-4df7-9388-74b83de69801-260226171315.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 235,
+    "c_gift": 235,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631772100261",
+    "data_id": "125470631772100261",
+    "slug": "Rilly26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226170404",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-26T11:36:58.475",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T11:36:58.475Z",
+        "start": "2026-02-26T10:04:21.114Z"
+      },
+      "viewers": {
+        "peak": 9845,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9845
+      },
+      "duration": 5557361
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260226170404",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/e9170998-f026-4186-bbc5-a17a3b5b2af1-260226170404.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 373,
+    "c_gift": 373,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614791772100722",
+    "data_id": "124614791772100722",
+    "slug": "Greesel26Feb2026Part1",
+    "live_id": "ngabubugrees-260226171149",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-02-26T11:38:54.095",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T11:38:54.095Z",
+        "start": "2026-02-26T10:12:02.562Z"
+      },
+      "viewers": {
+        "peak": 9542,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9542
+      },
+      "duration": 5211533
+    },
+    "idn": {
+      "id": "0b6b1a63-a0d6-4f4b-be5a-563a63fe279e",
+      "slug": "ngabubugrees-260226171149",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/0b6b1a63-a0d6-4f4b-be5a-563a63fe279e-260226171149.jpg",
+      "title": "NgabubuGrees~",
+      "username": "jkt48_greesel"
+    },
+    "points": 0,
+    "total_gifts": 912,
+    "c_gift": 912,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181772104932",
+    "data_id": "123181181772104932",
+    "slug": "Eli26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226182147",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-26T12:29:41.229",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T12:29:41.229Z",
+        "start": "2026-02-26T11:22:12.308Z"
+      },
+      "viewers": {
+        "peak": 6879,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6879
+      },
+      "duration": 4048921
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260226182147",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260226182147.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 44,
+    "c_gift": 44,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470641772107508",
+    "data_id": "125470641772107508",
+    "slug": "Maira26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226190453",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2026-02-26T13:36:18.829",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T13:36:18.829Z",
+        "start": "2026-02-26T12:05:08.112Z"
+      },
+      "viewers": {
+        "peak": 6974,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6974
+      },
+      "duration": 5470717
+    },
+    "idn": {
+      "id": "7599c984-c466-4962-8c5b-73c1d33d59d9",
+      "slug": "ayo-ngobrol-bareng-260226190453",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/7599c984-c466-4962-8c5b-73c1d33d59d9-260226190453.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_maira"
+    },
+    "points": 0,
+    "total_gifts": 701,
+    "c_gift": 701,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031772108194",
+    "data_id": "123325031772108194",
+    "slug": "Official26Feb2026Part1",
+    "live_id": "seleksi-pdmk-2026-02-26-260218185435",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-02-26T13:58:33.498",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T13:58:33.498Z",
+        "start": "2026-02-26T12:16:34.187Z"
+      },
+      "viewers": {
+        "peak": 373,
+        "active": 0,
+        "is_excitement": false,
+        "num": 373
+      },
+      "duration": 6119311
+    },
+    "idn": {
+      "id": "50a27780-93e7-4e40-8474-60f6e0cca6da",
+      "slug": "seleksi-pdmk-2026-02-26-260218185435",
+      "image": "https://cdn.idntimes.com/content-images/post/20260218/50a27780-93e7-4e40-8474-60f6e0cca6da-260218185435.jpg",
+      "title": "SELEKSI PDMK  - 2026/02/26",
+      "username": "jkt48-official"
+    },
+    "points": 0,
+    "total_gifts": 20,
+    "c_gift": 20,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470661772113681",
+    "data_id": "125470661772113681",
+    "slug": "Mikaela26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226204742",
+    "room_id": 547066,
+    "type": "idn",
+    "created_at": "2026-02-26T15:02:36.078",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T15:02:36.078Z",
+        "start": "2026-02-26T13:48:01.738Z"
+      },
+      "viewers": {
+        "peak": 5360,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5360
+      },
+      "duration": 4474340
+    },
+    "idn": {
+      "id": "a557ba58-12d8-4260-bd50-9e5252ac71ef",
+      "slug": "ayo-ngobrol-bareng-260226204742",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/a557ba58-12d8-4260-bd50-9e5252ac71ef-260226204742.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_mikaela"
+    },
+    "points": 0,
+    "total_gifts": 1051,
+    "c_gift": 1051,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mikaela Kusjanto",
+      "nickname": "Mikaela",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "url": "mikaela",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611772112692",
+    "data_id": "125470611772112692",
+    "slug": "Virgi26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226203114",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-02-26T15:09:26.749",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T15:09:26.749Z",
+        "start": "2026-02-26T13:31:32.395Z"
+      },
+      "viewers": {
+        "peak": 8728,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8728
+      },
+      "duration": 5874354
+    },
+    "idn": {
+      "id": "147e83c8-f3ac-4680-9141-2f518b4b7810",
+      "slug": "ayo-ngobrol-bareng-260226203114",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/147e83c8-f3ac-4680-9141-2f518b4b7810-260226203114.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_virgi"
+    },
+    "points": 0,
+    "total_gifts": 1027,
+    "c_gift": 1027,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721772114164",
+    "data_id": "125470721772114164",
+    "slug": "Jemima26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226205544",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-02-26T15:46:23.641",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T15:46:23.641Z",
+        "start": "2026-02-26T13:56:04.640Z"
+      },
+      "viewers": {
+        "peak": 8346,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8346
+      },
+      "duration": 6619001
+    },
+    "idn": {
+      "id": "fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453",
+      "slug": "ayo-ngobrol-bareng-260226205544",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453-260226205544.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_jemima"
+    },
+    "points": 1,
+    "total_gifts": 1532,
+    "c_gift": 1532,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470651772120176",
+    "data_id": "125470651772120176",
+    "slug": "Ekin26Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260226223600",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-02-26T16:11:31.775",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T16:11:31.775Z",
+        "start": "2026-02-26T15:36:16.711Z"
+      },
+      "viewers": {
+        "peak": 3149,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3149
+      },
+      "duration": 2115064
+    },
+    "idn": {
+      "id": "85f369d7-6525-41c0-94b8-9a56686713eb",
+      "slug": "ayo-ngobrol-bareng-260226223600",
+      "image": "https://cdn.idntimes.com/content-images/post/20260226/85f369d7-6525-41c0-94b8-9a56686713eb-260226223600.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ekin"
+    },
+    "points": 0,
+    "total_gifts": 536,
+    "c_gift": 536,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521772134451",
+    "data_id": "124614521772134451",
+    "slug": "Anindya27Feb2026Part1",
+    "live_id": "sabarin-daaayyy-nineee-260227023351",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-26T20:41:36.968",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T20:41:36.968Z",
+        "start": "2026-02-26T19:34:11.693Z"
+      },
+      "viewers": {
+        "peak": 5572,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5572
+      },
+      "duration": 4045275
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-daaayyy-nineee-260227023351",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/a5c72141-65a3-47be-86ef-1dc1feaab10d-260227023351.jpg",
+      "title": "#SABARIN DAAAYYY NINEEE",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 340,
+    "c_gift": 340,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182181772134699",
+    "data_id": "123182181772134699",
+    "slug": "Oniel27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227023802",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-02-26T20:41:37.477",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T20:41:37.477Z",
+        "start": "2026-02-26T19:38:19.825Z"
+      },
+      "viewers": {
+        "peak": 6764,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6764
+      },
+      "duration": 3797652
+    },
+    "idn": {
+      "id": "0078fe3c-8f4d-495b-bb7c-bdb2b98d0598",
+      "slug": "ayo-ngobrol-bareng-260227023802",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/0078fe3c-8f4d-495b-bb7c-bdb2b98d0598-260227023802.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_oniel"
+    },
+    "points": 0,
+    "total_gifts": 616,
+    "c_gift": 616,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181772139006",
+    "data_id": "123181181772139006",
+    "slug": "Eli27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227034948",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-26T21:09:34.51",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T21:09:34.510Z",
+        "start": "2026-02-26T20:50:06.312Z"
+      },
+      "viewers": {
+        "peak": 3717,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3717
+      },
+      "duration": 1168198
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260227034948",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260227034948.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 76,
+    "c_gift": 76,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651772140093",
+    "data_id": "124614651772140093",
+    "slug": "Daisy27Feb2026Part1",
+    "live_id": "daisahur-260227040800",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-26T21:43:50.555",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T21:43:50.555Z",
+        "start": "2026-02-26T21:08:13.549Z"
+      },
+      "viewers": {
+        "peak": 2338,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2338
+      },
+      "duration": 2137006
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "daisahur-260227040800",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/b11b0692-d0b8-464c-849a-9e81439a048c-260227040800.jpg",
+      "title": "Daisahur",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 225,
+    "c_gift": 225,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007101772138351",
+    "data_id": "124007101772138351",
+    "slug": "Amanda27Feb2026Part1",
+    "live_id": "tts-ke-brp-ni-260227033859",
+    "room_id": 400710,
+    "type": "idn",
+    "created_at": "2026-02-26T21:44:06.11",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T21:44:06.110Z",
+        "start": "2026-02-26T20:39:11.254Z"
+      },
+      "viewers": {
+        "peak": 7698,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7698
+      },
+      "duration": 3894856
+    },
+    "idn": {
+      "id": "e8aa0877-684a-4430-8a3b-d96302e53aab",
+      "slug": "tts-ke-brp-ni-260227033859",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/e8aa0877-684a-4430-8a3b-d96302e53aab-260227033859.jpg",
+      "title": "#TTS ke brp ni?",
+      "username": "jkt48_amanda"
+    },
+    "points": 0,
+    "total_gifts": 101,
+    "c_gift": 101,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181772140415",
+    "data_id": "123181181772140415",
+    "slug": "Eli27Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260227040944",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-26T22:13:50.85",
+    "live_info": {
+      "date": {
+        "end": "2026-02-26T22:13:50.850Z",
+        "start": "2026-02-26T21:13:35.995Z"
+      },
+      "viewers": {
+        "peak": 5426,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5426
+      },
+      "duration": 3614855
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260227040944",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260227040944.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 899,
+    "c_gift": 899,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614541772176133",
+    "data_id": "124614541772176133",
+    "slug": "Cathy27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227140837",
+    "room_id": 461454,
+    "type": "idn",
+    "created_at": "2026-02-27T08:42:12.317",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T08:42:12.317Z",
+        "start": "2026-02-27T07:08:53.187Z"
+      },
+      "viewers": {
+        "peak": 5601,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5601
+      },
+      "duration": 5599130
+    },
+    "idn": {
+      "id": "f740e9da-772f-4ae2-8ddd-49f717aacf63",
+      "slug": "ayo-ngobrol-bareng-260227140837",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/f740e9da-772f-4ae2-8ddd-49f717aacf63-260227140837.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cathy"
+    },
+    "points": 0,
+    "total_gifts": 282,
+    "c_gift": 282,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cathleen Nixie",
+      "nickname": "Cathy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cathleen_nixie.webp",
+      "url": "cathy",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125099851772182896",
+    "data_id": "125099851772182896",
+    "slug": "Aralie27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227160120",
+    "room_id": 509985,
+    "type": "idn",
+    "created_at": "2026-02-27T10:02:41.967",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T10:02:41.967Z",
+        "start": "2026-02-27T09:01:36.687Z"
+      },
+      "viewers": {
+        "peak": 10178,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10178
+      },
+      "duration": 3665280
+    },
+    "idn": {
+      "id": "f001ba66-3c51-4849-9afa-13cf74eb1571",
+      "slug": "ayo-ngobrol-bareng-260227160120",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/f001ba66-3c51-4849-9afa-13cf74eb1571-260227160120.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_aralie"
+    },
+    "points": 1,
+    "total_gifts": 1988,
+    "c_gift": 1988,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Abigail Rachel",
+      "nickname": "Aralie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "url": "aralie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671772184351",
+    "data_id": "125470671772184351",
+    "slug": "Giaa27Feb2026Part1",
+    "live_id": "p-260227162539",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-27T10:03:13.651",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T10:03:13.651Z",
+        "start": "2026-02-27T09:25:51.220Z"
+      },
+      "viewers": {
+        "peak": 1159,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1159
+      },
+      "duration": 2242431
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "p-260227162539",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260227162539.jpg",
+      "title": "p",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 517,
+    "c_gift": 517,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631772187943",
+    "data_id": "124614631772187943",
+    "slug": "Cynthia27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227172534",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-27T11:31:01.24",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T11:31:01.240Z",
+        "start": "2026-02-27T10:25:43.884Z"
+      },
+      "viewers": {
+        "peak": 6347,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6347
+      },
+      "duration": 3917356
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260227172534",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/4f795073-38c9-4df7-9388-74b83de69801-260227172534.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 699,
+    "c_gift": 699,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614751772190731",
+    "data_id": "124614751772190731",
+    "slug": "Elin27Feb2026Part1",
+    "live_id": "hai-berbukalin-260227181202",
+    "room_id": 461475,
+    "type": "idn",
+    "created_at": "2026-02-27T12:13:08.852",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T12:13:08.852Z",
+        "start": "2026-02-27T11:12:11.138Z"
+      },
+      "viewers": {
+        "peak": 3268,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3268
+      },
+      "duration": 3657714
+    },
+    "idn": {
+      "id": "e0ececb4-71d8-4f32-a221-ef21634a746a",
+      "slug": "hai-berbukalin-260227181202",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/e0ececb4-71d8-4f32-a221-ef21634a746a-260227181202.jpg",
+      "title": "Hai #BerbukaLin",
+      "username": "jkt48_elin"
+    },
+    "points": 0,
+    "total_gifts": 292,
+    "c_gift": 292,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Celline Thefani",
+      "nickname": "Elin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/celline_thefani.webp",
+      "url": "elin",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614661772196619",
+    "data_id": "124614661772196619",
+    "slug": "Danella27Feb2026Part1",
+    "live_id": "hi-260227195001",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-02-27T13:19:58.433",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T13:19:58.433Z",
+        "start": "2026-02-27T12:50:19.055Z"
+      },
+      "viewers": {
+        "peak": 1029,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1029
+      },
+      "duration": 1779378
+    },
+    "idn": {
+      "id": "33139b05-1c43-4b48-bba3-ec960b18b36e",
+      "slug": "hi-260227195001",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/33139b05-1c43-4b48-bba3-ec960b18b36e-260227195001.jpg",
+      "title": "Hi",
+      "username": "jkt48_danella"
+    },
+    "points": 0,
+    "total_gifts": 131,
+    "c_gift": 131,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031772194575",
+    "data_id": "123325031772194575",
+    "slug": "Official27Feb2026Part1",
+    "live_id": "andai-ku-bukan-idola-2026-02-27-260218193118",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-02-27T14:21:32.277",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T14:21:32.277Z",
+        "start": "2026-02-27T12:16:15.709Z"
+      },
+      "viewers": {
+        "peak": 665,
+        "active": 0,
+        "is_excitement": false,
+        "num": 665
+      },
+      "duration": 7516568
+    },
+    "idn": {
+      "id": "50a27780-93e7-4e40-8474-60f6e0cca6da",
+      "slug": "andai-ku-bukan-idola-2026-02-27-260218193118",
+      "image": "https://cdn.idntimes.com/content-images/post/20260218/50a27780-93e7-4e40-8474-60f6e0cca6da-260218193118.jpg",
+      "title": "ANDAI ‘KU BUKAN IDOLA - 2026/02/27",
+      "username": "jkt48-official"
+    },
+    "points": 0,
+    "total_gifts": 395,
+    "c_gift": 395,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731772200950",
+    "data_id": "125470731772200950",
+    "slug": "Intan27Feb2026Part1",
+    "live_id": "hi-260227210219",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-27T14:38:25.122",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T14:38:25.122Z",
+        "start": "2026-02-27T14:02:30.673Z"
+      },
+      "viewers": {
+        "peak": 5941,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5941
+      },
+      "duration": 2154449
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "hi-260227210219",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260227210219.jpg",
+      "title": "hi",
+      "username": "jkt48_intan"
+    },
+    "points": 0,
+    "total_gifts": 676,
+    "c_gift": 676,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721772200688",
+    "data_id": "125470721772200688",
+    "slug": "Jemima27Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260227205748",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-02-27T15:16:19.149",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T15:16:19.149Z",
+        "start": "2026-02-27T13:58:08.247Z"
+      },
+      "viewers": {
+        "peak": 6597,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6597
+      },
+      "duration": 4690902
+    },
+    "idn": {
+      "id": "fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453",
+      "slug": "ayo-ngobrol-bareng-260227205748",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/fe70498c-cb4c-4f98-9ad8-e0bd3fe2c453-260227205748.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_jemima"
+    },
+    "points": 1,
+    "total_gifts": 1332,
+    "c_gift": 1332,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731772203347",
+    "data_id": "125470731772203347",
+    "slug": "Intan27Feb2026Part2",
+    "live_id": "ulang-bang-260227213945",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-02-27T15:24:37.631",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T15:24:37.631Z",
+        "start": "2026-02-27T14:42:27.452Z"
+      },
+      "viewers": {
+        "peak": 5746,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5746
+      },
+      "duration": 2530179
+    },
+    "idn": {
+      "id": "cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21",
+      "slug": "ulang-bang-260227213945",
+      "image": "https://cdn.idntimes.com/content-images/post/20260227/cbc0bbe1-d6ea-4646-bfcf-24b3a642fa21-260227213945.jpg",
+      "title": "ulang bang",
+      "username": "jkt48_intan"
+    },
+    "points": 0,
+    "total_gifts": 495,
+    "c_gift": 495,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651772217139",
+    "data_id": "124614651772217139",
+    "slug": "Daisy28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228013210",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-02-27T19:03:58.864",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T19:03:58.864Z",
+        "start": "2026-02-27T18:32:19.351Z"
+      },
+      "viewers": {
+        "peak": 452,
+        "active": 0,
+        "is_excitement": false,
+        "num": 452
+      },
+      "duration": 1899513
+    },
+    "idn": {
+      "id": "b11b0692-d0b8-464c-849a-9e81439a048c",
+      "slug": "ayo-ngobrol-bareng-260228013210",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/b11b0692-d0b8-464c-849a-9e81439a048c-260228013210.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_daisy"
+    },
+    "points": 0,
+    "total_gifts": 72,
+    "c_gift": 72,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631772223018",
+    "data_id": "124614631772223018",
+    "slug": "Cynthia28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228031002",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-02-27T20:52:32.544",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T20:52:32.544Z",
+        "start": "2026-02-27T20:10:18.484Z"
+      },
+      "viewers": {
+        "peak": 2225,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2225
+      },
+      "duration": 2534060
+    },
+    "idn": {
+      "id": "4f795073-38c9-4df7-9388-74b83de69801",
+      "slug": "ayo-ngobrol-bareng-260228031002",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/4f795073-38c9-4df7-9388-74b83de69801-260228031002.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_cynthia"
+    },
+    "points": 0,
+    "total_gifts": 270,
+    "c_gift": 270,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182181772221878",
+    "data_id": "123182181772221878",
+    "slug": "Oniel28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228025056",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-02-27T21:09:41.978",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T21:09:41.978Z",
+        "start": "2026-02-27T19:51:18.243Z"
+      },
+      "viewers": {
+        "peak": 1876,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1876
+      },
+      "duration": 4703735
+    },
+    "idn": {
+      "id": "0078fe3c-8f4d-495b-bb7c-bdb2b98d0598",
+      "slug": "ayo-ngobrol-bareng-260228025056",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/0078fe3c-8f4d-495b-bb7c-bdb2b98d0598-260228025056.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_oniel"
+    },
+    "points": 0,
+    "total_gifts": 704,
+    "c_gift": 704,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100111772224445",
+    "data_id": "125100111772224445",
+    "slug": "Fritzy28Feb2026Part1",
+    "live_id": "zyahurrr-260228033343",
+    "room_id": 510011,
+    "type": "idn",
+    "created_at": "2026-02-27T21:15:17.732",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T21:15:17.732Z",
+        "start": "2026-02-27T20:34:05.644Z"
+      },
+      "viewers": {
+        "peak": 10826,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10826
+      },
+      "duration": 2472088
+    },
+    "idn": {
+      "id": "717109e0-a064-4f15-8187-5c4d46e56a58",
+      "slug": "zyahurrr-260228033343",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/717109e0-a064-4f15-8187-5c4d46e56a58-260228033343.jpg",
+      "title": "#ZYAHURRR",
+      "username": "jkt48_fritzy"
+    },
+    "points": 1,
+    "total_gifts": 3621,
+    "c_gift": 3621,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fritzy Rosmerian",
+      "nickname": "Fritzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "url": "fritzy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614511772223292",
+    "data_id": "124614511772223292",
+    "slug": "Alya28Feb2026Part1",
+    "live_id": "alsahurya-260228031440",
+    "room_id": 461451,
+    "type": "idn",
+    "created_at": "2026-02-27T21:20:18.463",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T21:20:18.463Z",
+        "start": "2026-02-27T20:14:52.303Z"
+      },
+      "viewers": {
+        "peak": 11313,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11313
+      },
+      "duration": 3926160
+    },
+    "idn": {
+      "id": "74e76417-0353-487f-b9b7-7520c0398e87",
+      "slug": "alsahurya-260228031440",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/74e76417-0353-487f-b9b7-7520c0398e87-260228031440.jpg",
+      "title": "#AlsahurYa",
+      "username": "jkt48_alya"
+    },
+    "points": 1,
+    "total_gifts": 2190,
+    "c_gift": 2190,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Alya Amanda",
+      "nickname": "Alya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/alya_amanda.webp",
+      "url": "alya",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614521772224251",
+    "data_id": "124614521772224251",
+    "slug": "Anindya28Feb2026Part1",
+    "live_id": "sabarin-daaay-teeennn-260228033032",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-02-27T21:25:34.018",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T21:25:34.018Z",
+        "start": "2026-02-27T20:30:51.290Z"
+      },
+      "viewers": {
+        "peak": 9130,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9130
+      },
+      "duration": 3282728
+    },
+    "idn": {
+      "id": "a5c72141-65a3-47be-86ef-1dc1feaab10d",
+      "slug": "sabarin-daaay-teeennn-260228033032",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/a5c72141-65a3-47be-86ef-1dc1feaab10d-260228033032.jpg",
+      "title": "#SABARIN DAAAY TEEENNN",
+      "username": "jkt48_anindya"
+    },
+    "points": 0,
+    "total_gifts": 495,
+    "c_gift": 495,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181181772221744",
+    "data_id": "123181181772221744",
+    "slug": "Eli28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228024846",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-02-27T21:38:00.699",
+    "live_info": {
+      "date": {
+        "end": "2026-02-27T21:38:00.699Z",
+        "start": "2026-02-27T19:49:04.846Z"
+      },
+      "viewers": {
+        "peak": 13816,
+        "active": 0,
+        "is_excitement": false,
+        "num": 13816
+      },
+      "duration": 6535853
+    },
+    "idn": {
+      "id": "1f119aa1-3482-44b6-9f68-2ad41c8d6743",
+      "slug": "ayo-ngobrol-bareng-260228024846",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/1f119aa1-3482-44b6-9f68-2ad41c8d6743-260228024846.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_eli"
+    },
+    "points": 0,
+    "total_gifts": 888,
+    "c_gift": 888,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470621772247000",
+    "data_id": "125470621772247000",
+    "slug": "Member28Feb2026Part1",
+    "live_id": "live-gabut-hehe-260228094940",
+    "room_id": 547062,
+    "type": "idn",
+    "created_at": "2026-02-28T03:22:59.092",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T03:22:59.092Z",
+        "start": "2026-02-28T02:50:00.637Z"
+      },
+      "viewers": {
+        "peak": 1324,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1324
+      },
+      "duration": 1978455
+    },
+    "idn": {
+      "id": "f9500eb4-9d6d-491d-a857-40ca6f862d61",
+      "slug": "live-gabut-hehe-260228094940",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/f9500eb4-9d6d-491d-a857-40ca6f862d61-260228094940.jpg",
+      "title": "Live gabut hehe",
+      "username": "jkt48_auwia"
+    },
+    "points": 0,
+    "total_gifts": 1016,
+    "c_gift": 1016,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Live gabut hehe",
+      "nickname": "Live",
+      "img_alt": "https://cdn.idntimes.com/content-images/post/20260228/f9500eb4-9d6d-491d-a857-40ca6f862d61-260228094940.jpg",
+      "img": "https://cdn.idntimes.com/content-images/post/20260228/f9500eb4-9d6d-491d-a857-40ca6f862d61-260228094940.jpg",
+      "url": "jkt48_auwia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181171772271929",
+    "data_id": "123181171772271929",
+    "slug": "Gita28Feb2026Part1",
+    "live_id": "gits-260228164514",
+    "room_id": 318117,
+    "type": "idn",
+    "created_at": "2026-02-28T10:47:54.839",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T10:47:54.839Z",
+        "start": "2026-02-28T09:45:29.258Z"
+      },
+      "viewers": {
+        "peak": 9532,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9532
+      },
+      "duration": 3745581
+    },
+    "idn": {
+      "id": "82ffac10-ee56-43d0-ad38-ce432384cfe5",
+      "slug": "gits-260228164514",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/82ffac10-ee56-43d0-ad38-ce432384cfe5-260228164514.jpg",
+      "title": "Gits",
+      "username": "jkt48_gita"
+    },
+    "points": 1,
+    "total_gifts": 2005,
+    "c_gift": 2005,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124007171772277752",
+    "data_id": "124007171772277752",
+    "slug": "Lyn28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228182219",
+    "room_id": 400717,
+    "type": "idn",
+    "created_at": "2026-02-28T11:56:44.386",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T11:56:44.386Z",
+        "start": "2026-02-28T11:22:32.029Z"
+      },
+      "viewers": {
+        "peak": 2214,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2214
+      },
+      "duration": 2052357
+    },
+    "idn": {
+      "id": "73aa1a4d-7482-41be-b28e-25e0b6c7b967",
+      "slug": "ayo-ngobrol-bareng-260228182219",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/73aa1a4d-7482-41be-b28e-25e0b6c7b967-260228182219.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_lyn"
+    },
+    "points": 0,
+    "total_gifts": 159,
+    "c_gift": 159,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100701772281743",
+    "data_id": "125100701772281743",
+    "slug": "Ribka28Feb2026Part1",
+    "live_id": "p-260228192847",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-02-28T13:06:56.194",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T13:06:56.194Z",
+        "start": "2026-02-28T12:29:03.315Z"
+      },
+      "viewers": {
+        "peak": 3529,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3529
+      },
+      "duration": 2272879
+    },
+    "idn": {
+      "id": "3cbe26d9-ff3f-4985-bbe1-c4403908124a",
+      "slug": "p-260228192847",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/3cbe26d9-ff3f-4985-bbe1-c4403908124a-260228192847.jpg",
+      "title": "p",
+      "username": "jkt48_ribka"
+    },
+    "points": 0,
+    "total_gifts": 555,
+    "c_gift": 555,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631772283598",
+    "data_id": "125470631772283598",
+    "slug": "Rilly28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228195948",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-28T14:14:40.039",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T14:14:40.039Z",
+        "start": "2026-02-28T12:59:58.736Z"
+      },
+      "viewers": {
+        "peak": 3530,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3530
+      },
+      "duration": 4481303
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260228195948",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/e9170998-f026-4186-bbc5-a17a3b5b2af1-260228195948.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 392,
+    "c_gift": 392,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123325031772281076",
+    "data_id": "123325031772281076",
+    "slug": "Official28Feb2026Part1",
+    "live_id": "jkt48-fight-love-dream-passion-2026-02-28-260218190540",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-02-28T14:18:51.688",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T14:18:51.688Z",
+        "start": "2026-02-28T12:17:56.918Z"
+      },
+      "viewers": {
+        "peak": 656,
+        "active": 0,
+        "is_excitement": false,
+        "num": 656
+      },
+      "duration": 7254770
+    },
+    "idn": {
+      "id": "50a27780-93e7-4e40-8474-60f6e0cca6da",
+      "slug": "jkt48-fight-love-dream-passion-2026-02-28-260218190540",
+      "image": "https://cdn.idntimes.com/content-images/post/20260218/50a27780-93e7-4e40-8474-60f6e0cca6da-260218190540.jpg",
+      "title": "JKT48 FIGHT: LOVE DREAM PASSION - 2026/02/28",
+      "username": "jkt48-official"
+    },
+    "points": 0,
+    "total_gifts": 107,
+    "c_gift": 107,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631772288324",
+    "data_id": "125470631772288324",
+    "slug": "Rilly28Feb2026Part2",
+    "live_id": "ayo-ngobrol-bareng-260228211552",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-02-28T14:19:48.915",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T14:19:48.915Z",
+        "start": "2026-02-28T14:18:44.920Z"
+      },
+      "viewers": {
+        "peak": 300,
+        "active": 0,
+        "is_excitement": false,
+        "num": 300
+      },
+      "duration": 63995
+    },
+    "idn": {
+      "id": "e9170998-f026-4186-bbc5-a17a3b5b2af1",
+      "slug": "ayo-ngobrol-bareng-260228211552",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/e9170998-f026-4186-bbc5-a17a3b5b2af1-260228211552.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_rilly"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470671772288227",
+    "data_id": "125470671772288227",
+    "slug": "Giaa28Feb2026Part1",
+    "live_id": "p-260228211654",
+    "room_id": 547067,
+    "type": "idn",
+    "created_at": "2026-02-28T15:29:30.401",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T15:29:30.401Z",
+        "start": "2026-02-28T14:17:07.365Z"
+      },
+      "viewers": {
+        "peak": 2866,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2866
+      },
+      "duration": 4343036
+    },
+    "idn": {
+      "id": "3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93",
+      "slug": "p-260228211654",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/3c97d6a6-6fc2-4e2b-b7f6-e94ebe9c3e93-260228211654.jpg",
+      "title": "p",
+      "username": "jkt48_giaa"
+    },
+    "points": 0,
+    "total_gifts": 1139,
+    "c_gift": 1139,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hagia Sopia",
+      "nickname": "Giaa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/hagia_sopia.webp",
+      "url": "giaa",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470651772292056",
+    "data_id": "125470651772292056",
+    "slug": "Ekin28Feb2026Part1",
+    "live_id": "ayo-ngobrol-bareng-260228222037",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2026-02-28T16:23:18.569",
+    "live_info": {
+      "date": {
+        "end": "2026-02-28T16:23:18.569Z",
+        "start": "2026-02-28T15:20:56.214Z"
+      },
+      "viewers": {
+        "peak": 4285,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4285
+      },
+      "duration": 3742355
+    },
+    "idn": {
+      "id": "85f369d7-6525-41c0-94b8-9a56686713eb",
+      "slug": "ayo-ngobrol-bareng-260228222037",
+      "image": "https://cdn.idntimes.com/content-images/post/20260228/85f369d7-6525-41c0-94b8-9a56686713eb-260228222037.jpg",
+      "title": "Ayo ngobrol bareng!",
+      "username": "jkt48_ekin"
+    },
+    "points": 0,
+    "total_gifts": 1222,
+    "c_gift": 1222,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jacqueline_immanuela.webp",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
