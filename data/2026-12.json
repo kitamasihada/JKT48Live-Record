@@ -26630,5 +26630,189 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614521797786015",
+    "data_id": "124614521797786015",
+    "slug": "Anindya21Dec2026Part1",
+    "live_id": "hlo-261221000004",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-12-20T18:04:57.294Z",
+    "live_info": {
+      "duration": 3888294,
+      "date": {
+        "start": "2026-12-20T17:00:09.000Z",
+        "end": "2026-12-20T18:04:57.294Z"
+      },
+      "viewers": {
+        "peak": 5982,
+        "num": 5982,
+        "active": 2254,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 663,
+        "users": 164
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
+      "username": "jkt48_anindya",
+      "slug": "hlo-261221000004",
+      "title": "hlo",
+      "image": "https://cdn.idn.app/livestream/2443ebf19c41e843cc46d22e529e5fd5.webp"
+    },
+    "points": 1441,
+    "total_gifts": 1441,
+    "c_gift": 3602500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631797786123",
+    "data_id": "124614631797786123",
+    "slug": "Cynthia21Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261221000154",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-12-20T18:05:03.294Z",
+    "live_info": {
+      "duration": 3784294,
+      "date": {
+        "start": "2026-12-20T17:01:59.000Z",
+        "end": "2026-12-20T18:05:03.294Z"
+      },
+      "viewers": {
+        "peak": 5415,
+        "num": 5415,
+        "active": 2095,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1337,
+        "users": 174
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+      "username": "jkt48_cynthia",
+      "slug": "ayo-ngobrol-bareng-261221000154",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/6a3eb99d850a80e258ae4e4dd526b5ac.webp"
+    },
+    "points": 1085,
+    "total_gifts": 1085,
+    "c_gift": 2712500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182281797785277",
+    "data_id": "123182281797785277",
+    "slug": "Jessi20Dec2026Part1",
+    "live_id": "sby-261220234742",
+    "room_id": 318228,
+    "type": "idn",
+    "created_at": "2026-12-20T18:07:39.300Z",
+    "live_info": {
+      "duration": 4790300,
+      "date": {
+        "start": "2026-12-20T16:47:49.000Z",
+        "end": "2026-12-20T18:07:39.300Z"
+      },
+      "viewers": {
+        "peak": 10336,
+        "num": 10336,
+        "active": 2894,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1701,
+        "users": 286
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+      "username": "jkt48_jessi",
+      "slug": "sby-261220234742",
+      "title": "sby",
+      "image": "https://cdn.idn.app/livestream/79b546be2e25c45c90701329e2ea6c3a.webp"
+    },
+    "points": 1321,
+    "total_gifts": 1321,
+    "c_gift": 3302500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100641797786255",
+    "data_id": "125100641797786255",
+    "slug": "Nayla21Dec2026Part1",
+    "live_id": "hai-261221000406",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-20T18:07:45.301Z",
+    "live_info": {
+      "duration": 3813301,
+      "date": {
+        "start": "2026-12-20T17:04:12.000Z",
+        "end": "2026-12-20T18:07:45.301Z"
+      },
+      "viewers": {
+        "peak": 4648,
+        "num": 4648,
+        "active": 1786,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 712,
+        "users": 138
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "hai-261221000406",
+      "title": "Hai",
+      "image": "https://cdn.idn.app/livestream/065370da2ff5898af3973c91d1052ccb.webp"
+    },
+    "points": 350,
+    "total_gifts": 350,
+    "c_gift": 875000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
