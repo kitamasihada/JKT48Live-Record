@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24272 live** · Terbaru di atas, pertama di bawah · Diperbarui: 21/12/2026 00.49 WIB
+Total: **24274 live** · Terbaru di atas, pertama di bawah · Diperbarui: 21/12/2026 00.53 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24274</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b6a7fea60db027be3ee6cb9148d88a48.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">hii</td><td width="70">20/12 23.49</td><td width="72" align="right">7851</td></tr>
+<tr><td width="28" align="right">24273</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/74c0c9c06596ee15740d1c86a3d000da.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">20/12 23.48</td><td width="72" align="right">9546</td></tr>
 <tr><td width="28" align="right">24272</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/49f02f73327f32f56ac71fcf9d20aae1.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">20/12 23.48</td><td width="72" align="right">9483</td></tr>
 <tr><td width="28" align="right">24271</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cdc9669a192f3610dc9cc81e4c319b53.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">20/12 23.47</td><td width="72" align="right">464</td></tr>
 <tr><td width="28" align="right">24270</td><td width="44">IDN</td><td width="60" align="center"><img src="https://img.wots48.my.id/7a1ebce0f5a95e062e0a5ee3074b7a2a.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">AYO SENYUMLAH | 15th …</td><td width="70">19/12 18.00</td><td width="72" align="right">30344</td></tr>
