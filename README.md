@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24271 live** · Terbaru di atas, pertama di bawah · Diperbarui: 21/12/2026 00.41 WIB
+Total: **24272 live** · Terbaru di atas, pertama di bawah · Diperbarui: 21/12/2026 00.49 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24272</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/49f02f73327f32f56ac71fcf9d20aae1.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">20/12 23.48</td><td width="72" align="right">9483</td></tr>
 <tr><td width="28" align="right">24271</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cdc9669a192f3610dc9cc81e4c319b53.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">20/12 23.47</td><td width="72" align="right">464</td></tr>
 <tr><td width="28" align="right">24270</td><td width="44">IDN</td><td width="60" align="center"><img src="https://img.wots48.my.id/7a1ebce0f5a95e062e0a5ee3074b7a2a.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">AYO SENYUMLAH | 15th …</td><td width="70">19/12 18.00</td><td width="72" align="right">30344</td></tr>
 <tr><td width="28" align="right">24269</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/81aea7942e8121ca88625abb8faa30b2.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">Ayo ngobrol bareng!</td><td width="70">18/12 09.01</td><td width="72" align="right">4539</td></tr>
