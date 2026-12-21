@@ -27458,5 +27458,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182281797853619",
+    "data_id": "123182281797853619",
+    "slug": "Jessi21Dec2026Part1",
+    "live_id": "hi-261221184635",
+    "room_id": 318228,
+    "type": "idn",
+    "created_at": "2026-12-21T13:16:30.299Z",
+    "live_info": {
+      "duration": 5390299,
+      "date": {
+        "start": "2026-12-21T11:46:40.000Z",
+        "end": "2026-12-21T13:16:30.299Z"
+      },
+      "viewers": {
+        "peak": 9804,
+        "num": 9804,
+        "active": 4265,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4335,
+        "users": 558
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+      "username": "jkt48_jessi",
+      "slug": "hi-261221184635",
+      "title": "hi",
+      "image": "https://cdn.idn.app/livestream/0998c897918b9ca4b97625ccc9f73c7c.webp"
+    },
+    "points": 891,
+    "total_gifts": 891,
+    "c_gift": 2227500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
