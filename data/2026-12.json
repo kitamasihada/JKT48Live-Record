@@ -27228,5 +27228,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124007181797843460",
+    "data_id": "124007181797843460",
+    "slug": "Raisha21Dec2026Part2",
+    "live_id": "ayo-ngobrol-bareng-261221155721",
+    "room_id": 400718,
+    "type": "idn",
+    "created_at": "2026-12-21T09:31:23.153Z",
+    "live_info": {
+      "duration": 2037153,
+      "date": {
+        "start": "2026-12-21T08:57:26.000Z",
+        "end": "2026-12-21T09:31:23.153Z"
+      },
+      "viewers": {
+        "peak": 3600,
+        "num": 3600,
+        "active": 2146,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1083,
+        "users": 201
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+      "username": "jkt48_raisha",
+      "slug": "ayo-ngobrol-bareng-261221155721",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/1850d2f3fb350a0071fe2d68e67741cc.webp"
+    },
+    "points": 244,
+    "total_gifts": 244,
+    "c_gift": 610000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
