@@ -27044,5 +27044,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182331797836560",
+    "data_id": "123182331797836560",
+    "slug": "Marsha21Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261221140224",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-21T08:38:10.733Z",
+    "live_info": {
+      "duration": 5735733,
+      "date": {
+        "start": "2026-12-21T07:02:35.000Z",
+        "end": "2026-12-21T08:38:10.733Z"
+      },
+      "viewers": {
+        "peak": 16970,
+        "num": 16970,
+        "active": 5810,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2010,
+        "users": 593
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-261221140224",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/e14a2fe17333af31f6529a8c58861b72.webp"
+    },
+    "points": 1146,
+    "total_gifts": 1146,
+    "c_gift": 2865000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
