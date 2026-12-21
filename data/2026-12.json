@@ -26952,5 +26952,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182221797836530",
+    "data_id": "123182221797836530",
+    "slug": "Olla21Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261221140148",
+    "room_id": 318222,
+    "type": "idn",
+    "created_at": "2026-12-21T07:39:22.529Z",
+    "live_info": {
+      "duration": 2248529,
+      "date": {
+        "start": "2026-12-21T07:01:54.000Z",
+        "end": "2026-12-21T07:39:22.529Z"
+      },
+      "viewers": {
+        "peak": 9839,
+        "num": 9839,
+        "active": 2390,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 742,
+        "users": 231
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
+      "username": "jkt48_olla",
+      "slug": "ayo-ngobrol-bareng-261221140148",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/a7a4e1e495e51785e976396417850770.webp"
+    },
+    "points": 454,
+    "total_gifts": 454,
+    "c_gift": 1135000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
