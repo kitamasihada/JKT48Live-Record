@@ -27821,52 +27821,6 @@
     }
   },
   {
-    "_id": "125470611797870667",
-    "data_id": "125470611797870667",
-    "slug": "Virgi21Dec2026Part1",
-    "live_id": "iya-261221233059",
-    "room_id": 547061,
-    "type": "idn",
-    "created_at": "2026-12-21T16:39:07.097Z",
-    "live_info": {
-      "duration": 483097,
-      "date": {
-        "start": "2026-12-21T16:31:04.000Z",
-        "end": "2026-12-21T16:39:07.097Z"
-      },
-      "viewers": {
-        "peak": 810,
-        "num": 810,
-        "active": 510,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 318,
-        "users": 111
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
-      "username": "jkt48_virgi",
-      "slug": "iya-261221233059",
-      "title": "iya",
-      "image": "https://cdn.idn.app/livestream/3ed508b43b4d449a5d1a5670e551e254.webp"
-    },
-    "points": 137,
-    "total_gifts": 137,
-    "c_gift": 342500,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Astrella Virgiananda",
-      "nickname": "Virgi",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
-      "url": "virgi",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "125100701797866634",
     "data_id": "125100701797866634",
     "slug": "Ribka21Dec2026Part1",
@@ -27954,6 +27908,98 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
       "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470661797866892",
+    "data_id": "125470661797866892",
+    "slug": "Mikaela21Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261221222803",
+    "room_id": 547066,
+    "type": "idn",
+    "created_at": "2026-12-21T16:59:37.158Z",
+    "live_info": {
+      "duration": 5489158,
+      "date": {
+        "start": "2026-12-21T15:28:08.000Z",
+        "end": "2026-12-21T16:59:37.158Z"
+      },
+      "viewers": {
+        "peak": 7054,
+        "num": 7054,
+        "active": 2657,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4387,
+        "users": 356
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/9CSt22Hi6AIV",
+      "username": "jkt48_mikaela",
+      "slug": "ayo-ngobrol-bareng-261221222803",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/ebcf0f097ac22feb9827af7f9512e10d.webp"
+    },
+    "points": 1649,
+    "total_gifts": 1649,
+    "c_gift": 4122500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mikaela Kusjanto",
+      "nickname": "Mikaela",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "url": "mikaela",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611797870667",
+    "data_id": "125470611797870667",
+    "slug": "Virgi21Dec2026Part1",
+    "live_id": "iya-261221233059",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-12-21T17:03:43.174Z",
+    "live_info": {
+      "duration": 1959174,
+      "date": {
+        "start": "2026-12-21T16:31:04.000Z",
+        "end": "2026-12-21T17:03:43.174Z"
+      },
+      "viewers": {
+        "peak": 2574,
+        "num": 2574,
+        "active": 805,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 703,
+        "users": 115
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+      "username": "jkt48_virgi",
+      "slug": "iya-261221233059",
+      "title": "iya",
+      "image": "https://cdn.idn.app/livestream/3ed508b43b4d449a5d1a5670e551e254.webp"
+    },
+    "points": 1246,
+    "total_gifts": 1246,
+    "c_gift": 3115000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
       "is_graduate": false,
       "is_official": false
     }
