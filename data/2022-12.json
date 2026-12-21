@@ -1,0 +1,2802 @@
+[
+  {
+    "_id": "1669884382318227",
+    "data_id": "1669884382318227",
+    "slug": "Indah01Dec2022Part1",
+    "live_id": "16783429",
+    "room_id": 318227,
+    "type": "showroom",
+    "created_at": "2022-12-01T10:00:18.983",
+    "live_info": {
+      "date": {
+        "end": "2022-12-01T10:00:18.983Z",
+        "start": "2022-12-01T08:46:22.000Z"
+      },
+      "viewers": {
+        "peak": 4548,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4548
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4436983,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 23753,
+    "total_gifts": 23682,
+    "c_gift": 2707800,
+    "gift_rate": 114,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1669965335318232",
+    "data_id": "1669965335318232",
+    "slug": "Lulu02Dec2022Part1",
+    "live_id": "16789294",
+    "room_id": 318232,
+    "type": "showroom",
+    "created_at": "2022-12-02T07:58:57.561",
+    "live_info": {
+      "date": {
+        "end": "2022-12-02T07:58:57.561Z",
+        "start": "2022-12-02T07:15:35.000Z"
+      },
+      "viewers": {
+        "peak": 2761,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2761
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2602561,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 6873,
+    "total_gifts": 6860,
+    "c_gift": 783549,
+    "gift_rate": 114,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1669972999318117",
+    "data_id": "1669972999318117",
+    "slug": "Gita02Dec2022Part1",
+    "live_id": "16789825",
+    "room_id": 318117,
+    "type": "showroom",
+    "created_at": "2022-12-02T10:32:52.489",
+    "live_info": {
+      "date": {
+        "end": "2022-12-02T10:32:52.489Z",
+        "start": "2022-12-02T09:23:19.000Z"
+      },
+      "viewers": {
+        "peak": 4944,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4944
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4173489,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 7272,
+    "total_gifts": 7258,
+    "c_gift": 829009,
+    "gift_rate": 114,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1669989592318207",
+    "data_id": "1669989592318207",
+    "slug": "Shani02Dec2022Part1",
+    "live_id": "16792251",
+    "room_id": 318207,
+    "type": "showroom",
+    "created_at": "2022-12-02T15:27:52.905",
+    "live_info": {
+      "date": {
+        "end": "2022-12-02T15:27:52.905Z",
+        "start": "2022-12-02T13:59:52.000Z"
+      },
+      "viewers": {
+        "peak": 12074,
+        "active": 0,
+        "is_excitement": false,
+        "num": 12074
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 5280905,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 77608,
+    "total_gifts": 77459,
+    "c_gift": 8847367,
+    "gift_rate": 114,
+    "member": {
+      "name": "Shani Indira Natio",
+      "nickname": "Shani",
+      "img_alt": "https://img.wots48.my.id/uploads/kupmp6evar92fym37v8kqngo.webp",
+      "img": "https://img.wots48.my.id/uploads/kupmp6evar92fym37v8kqngo.webp",
+      "url": "shani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670149219400713",
+    "data_id": "1670149219400713",
+    "slug": "Lia04Dec2022Part1",
+    "live_id": "16802525",
+    "room_id": 400713,
+    "type": "showroom",
+    "created_at": "2022-12-04T11:00:18.067",
+    "live_info": {
+      "date": {
+        "end": "2022-12-04T11:00:18.067Z",
+        "start": "2022-12-04T10:20:19.000Z"
+      },
+      "viewers": {
+        "peak": 1978,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1978
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2399067,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 9715,
+    "total_gifts": 9642,
+    "c_gift": 1107480,
+    "gift_rate": 114,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670154365318118",
+    "data_id": "1670154365318118",
+    "slug": "Eli04Dec2022Part1",
+    "live_id": "16803124",
+    "room_id": 318118,
+    "type": "showroom",
+    "created_at": "2022-12-04T14:12:45.756",
+    "live_info": {
+      "date": {
+        "end": "2022-12-04T14:12:45.756Z",
+        "start": "2022-12-04T11:46:05.000Z"
+      },
+      "viewers": {
+        "peak": 4505,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4505
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 8800756,
+      "background_image": "https://image.showroom-cdn.com/showroom-prod/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 16237,
+    "total_gifts": 16115,
+    "c_gift": 1850969,
+    "gift_rate": 114,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670344696317742",
+    "data_id": "1670344696317742",
+    "slug": "Gaby06Dec2022Part1",
+    "live_id": "16816968",
+    "room_id": 317742,
+    "type": "showroom",
+    "created_at": "2022-12-06T17:18:21.018",
+    "live_info": {
+      "date": {
+        "end": "2022-12-06T17:18:21.018Z",
+        "start": "2022-12-06T16:38:16.000Z"
+      },
+      "viewers": {
+        "peak": 1839,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1839
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2405018,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 5681,
+    "total_gifts": 5661,
+    "c_gift": 647618,
+    "gift_rate": 114,
+    "member": {
+      "name": "Gabriela Margareth Warouw",
+      "nickname": "Gaby",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/17.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/17.jpg",
+      "url": "gabriela_margareth_warouw",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670344758318112",
+    "data_id": "1670344758318112",
+    "slug": "Christy06Dec2022Part1",
+    "live_id": "16816970",
+    "room_id": 318112,
+    "type": "showroom",
+    "created_at": "2022-12-06T17:50:38.191",
+    "live_info": {
+      "date": {
+        "end": "2022-12-06T17:50:38.191Z",
+        "start": "2022-12-06T16:39:18.000Z"
+      },
+      "viewers": {
+        "peak": 6849,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6849
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4280191,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/birthday.png?v=3"
+    },
+    "points": 46407,
+    "total_gifts": 46245,
+    "c_gift": 5290428,
+    "gift_rate": 114,
+    "member": {
+      "name": "Angelina Christy",
+      "nickname": "Christy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "url": "christy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670385444318222",
+    "data_id": "1670385444318222",
+    "slug": "Olla07Dec2022Part1",
+    "live_id": "16818326",
+    "room_id": 318222,
+    "type": "showroom",
+    "created_at": "2022-12-07T04:52:50.844",
+    "live_info": {
+      "date": {
+        "end": "2022-12-07T04:52:50.844Z",
+        "start": "2022-12-07T03:57:24.000Z"
+      },
+      "viewers": {
+        "peak": 4320,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4320
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3326844,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 1836,
+    "total_gifts": 1830,
+    "c_gift": 209352,
+    "gift_rate": 114,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670402743400710",
+    "data_id": "1670402743400710",
+    "slug": "Amanda07Dec2022Part1",
+    "live_id": "16819130",
+    "room_id": 400710,
+    "type": "showroom",
+    "created_at": "2022-12-07T10:03:33.32",
+    "live_info": {
+      "date": {
+        "end": "2022-12-07T10:03:33.320Z",
+        "start": "2022-12-07T08:45:43.000Z"
+      },
+      "viewers": {
+        "peak": 2517,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2517
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4670320,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 7772,
+    "total_gifts": 7731,
+    "c_gift": 878242,
+    "gift_rate": 113,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670431050318223",
+    "data_id": "1670431050318223",
+    "slug": "Fiony07Dec2022Part1",
+    "live_id": "16822984",
+    "room_id": 318223,
+    "type": "showroom",
+    "created_at": "2022-12-07T16:43:03.478",
+    "live_info": {
+      "date": {
+        "end": "2022-12-07T16:43:03.478Z",
+        "start": "2022-12-07T16:37:30.000Z"
+      },
+      "viewers": {
+        "peak": 2029,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2029
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 333478,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 113,
+    "member": {
+      "name": "Fiony Alveria",
+      "nickname": "Fiony",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "url": "fiony",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670512982318114",
+    "data_id": "1670512982318114",
+    "slug": "Beby08Dec2022Part1",
+    "live_id": "16828661",
+    "room_id": 318114,
+    "type": "showroom",
+    "created_at": "2022-12-08T16:23:31.393",
+    "live_info": {
+      "date": {
+        "end": "2022-12-08T16:23:31.393Z",
+        "start": "2022-12-08T15:23:02.000Z"
+      },
+      "viewers": {
+        "peak": 764,
+        "active": 0,
+        "is_excitement": false,
+        "num": 764
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3629393,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 114,
+    "member": {
+      "name": "Beby Chaesara Anadila",
+      "nickname": "Beby",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "url": "beby_chaesara_anadila",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670563594400718",
+    "data_id": "1670563594400718",
+    "slug": "Raisha09Dec2022Part1",
+    "live_id": "16830525",
+    "room_id": 400718,
+    "type": "showroom",
+    "created_at": "2022-12-09T05:35:11.115",
+    "live_info": {
+      "date": {
+        "end": "2022-12-09T05:35:11.115Z",
+        "start": "2022-12-09T05:26:34.000Z"
+      },
+      "viewers": {
+        "peak": 1351,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1351
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 517115,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 1789,
+    "total_gifts": 1780,
+    "c_gift": 203935,
+    "gift_rate": 114,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670650674400712",
+    "data_id": "1670650674400712",
+    "slug": "Gisel10Dec2022Part1",
+    "live_id": "16836679",
+    "room_id": 400712,
+    "type": "showroom",
+    "created_at": "2022-12-10T06:28:30.782",
+    "live_info": {
+      "date": {
+        "end": "2022-12-10T06:28:30.782Z",
+        "start": "2022-12-10T05:37:54.000Z"
+      },
+      "viewers": {
+        "peak": 2892,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2892
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3036782,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 39830,
+    "total_gifts": 39792,
+    "c_gift": 4540665,
+    "gift_rate": 114,
+    "member": {
+      "name": "Alia Giselle Maharani",
+      "nickname": "Gisel",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "url": "alia_giselle_maharani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1670763405318114",
+    "data_id": "1670763405318114",
+    "slug": "Beby11Dec2022Part1",
+    "live_id": "16845428",
+    "room_id": 318114,
+    "type": "showroom",
+    "created_at": "2022-12-11T14:47:25.6",
+    "live_info": {
+      "date": {
+        "end": "2022-12-11T14:47:25.600Z",
+        "start": "2022-12-11T12:56:45.000Z"
+      },
+      "viewers": {
+        "peak": 843,
+        "active": 0,
+        "is_excitement": false,
+        "num": 843
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 6640600,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 307,
+    "total_gifts": 306,
+    "c_gift": 34957,
+    "gift_rate": 114,
+    "member": {
+      "name": "Beby Chaesara Anadila",
+      "nickname": "Beby",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "url": "beby_chaesara_anadila",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671094759318223",
+    "data_id": "1671094759318223",
+    "slug": "Fiony15Dec2022Part1",
+    "live_id": "16866850",
+    "room_id": 318223,
+    "type": "showroom",
+    "created_at": "2022-12-15T09:56:32.469",
+    "live_info": {
+      "date": {
+        "end": "2022-12-15T09:56:32.469Z",
+        "start": "2022-12-15T08:59:19.000Z"
+      },
+      "viewers": {
+        "peak": 9744,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9744
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3433469,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 32762,
+    "total_gifts": 32751,
+    "c_gift": 3767675,
+    "gift_rate": 115,
+    "member": {
+      "name": "Fiony Alveria",
+      "nickname": "Fiony",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "url": "fiony",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671099176400712",
+    "data_id": "1671099176400712",
+    "slug": "Gisel15Dec2022Part1",
+    "live_id": "16867428",
+    "room_id": 400712,
+    "type": "showroom",
+    "created_at": "2022-12-15T10:39:45.945",
+    "live_info": {
+      "date": {
+        "end": "2022-12-15T10:39:45.945Z",
+        "start": "2022-12-15T10:12:56.000Z"
+      },
+      "viewers": {
+        "peak": 3611,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3611
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1609945,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 5542,
+    "total_gifts": 5540,
+    "c_gift": 637322,
+    "gift_rate": 115,
+    "member": {
+      "name": "Alia Giselle Maharani",
+      "nickname": "Gisel",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "url": "alia_giselle_maharani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671098456400710",
+    "data_id": "1671098456400710",
+    "slug": "Amanda15Dec2022Part1",
+    "live_id": "16867350",
+    "room_id": 400710,
+    "type": "showroom",
+    "created_at": "2022-12-15T10:40:10.029",
+    "live_info": {
+      "date": {
+        "end": "2022-12-15T10:40:10.029Z",
+        "start": "2022-12-15T10:00:56.000Z"
+      },
+      "viewers": {
+        "peak": 4278,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4278
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2354029,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/birthday.png?v=3"
+    },
+    "points": 17699,
+    "total_gifts": 17693,
+    "c_gift": 2035403,
+    "gift_rate": 115,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671334777400713",
+    "data_id": "1671334777400713",
+    "slug": "Lia18Dec2022Part1",
+    "live_id": "16884889",
+    "room_id": 400713,
+    "type": "showroom",
+    "created_at": "2022-12-18T03:58:22.261",
+    "live_info": {
+      "date": {
+        "end": "2022-12-18T03:58:22.261Z",
+        "start": "2022-12-18T03:39:37.000Z"
+      },
+      "viewers": {
+        "peak": 2933,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2933
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1125261,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 3883,
+    "total_gifts": 3875,
+    "c_gift": 442641,
+    "gift_rate": 114,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671376505318114",
+    "data_id": "1671376505318114",
+    "slug": "Beby18Dec2022Part1",
+    "live_id": "16889206",
+    "room_id": 318114,
+    "type": "showroom",
+    "created_at": "2022-12-18T17:59:16.947",
+    "live_info": {
+      "date": {
+        "end": "2022-12-18T17:59:16.947Z",
+        "start": "2022-12-18T15:15:05.000Z"
+      },
+      "viewers": {
+        "peak": 1236,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1236
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 9851947,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022.png"
+    },
+    "points": 849,
+    "total_gifts": 847,
+    "c_gift": 96753,
+    "gift_rate": 114,
+    "member": {
+      "name": "Beby Chaesara Anadila",
+      "nickname": "Beby",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/stage48/Beby%20Chaesara%20Anadila.jpg",
+      "url": "beby_chaesara_anadila",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671450669318228",
+    "data_id": "1671450669318228",
+    "slug": "Jessi19Dec2022Part1",
+    "live_id": "16892504",
+    "room_id": 318228,
+    "type": "showroom",
+    "created_at": "2022-12-19T13:21:43.296",
+    "live_info": {
+      "date": {
+        "end": "2022-12-19T13:21:43.296Z",
+        "start": "2022-12-19T11:51:09.000Z"
+      },
+      "viewers": {
+        "peak": 6772,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6772
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 5434296,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 9849,
+    "total_gifts": 9791,
+    "c_gift": 1122734,
+    "gift_rate": 114,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671465610400712",
+    "data_id": "1671465610400712",
+    "slug": "Gisel19Dec2022Part1",
+    "live_id": "16894890",
+    "room_id": 400712,
+    "type": "showroom",
+    "created_at": "2022-12-19T17:14:20.71",
+    "live_info": {
+      "date": {
+        "end": "2022-12-19T17:14:20.710Z",
+        "start": "2022-12-19T16:00:10.000Z"
+      },
+      "viewers": {
+        "peak": 3264,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3264
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4450710,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/birthday.png?v=3"
+    },
+    "points": 117568,
+    "total_gifts": 116844,
+    "c_gift": 13285163,
+    "gift_rate": 113,
+    "member": {
+      "name": "Alia Giselle Maharani",
+      "nickname": "Gisel",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "url": "alia_giselle_maharani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671545226318230",
+    "data_id": "1671545226318230",
+    "slug": "Kathrina20Dec2022Part1",
+    "live_id": "16899826",
+    "room_id": 318230,
+    "type": "showroom",
+    "created_at": "2022-12-20T14:37:22.974",
+    "live_info": {
+      "date": {
+        "end": "2022-12-20T14:37:22.974Z",
+        "start": "2022-12-20T14:07:06.000Z"
+      },
+      "viewers": {
+        "peak": 5608,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5608
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1816974,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 6779,
+    "total_gifts": 6760,
+    "c_gift": 793151,
+    "gift_rate": 117,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671548237318227",
+    "data_id": "1671548237318227",
+    "slug": "Indah20Dec2022Part1",
+    "live_id": "16900295",
+    "room_id": 318227,
+    "type": "showroom",
+    "created_at": "2022-12-20T15:58:49.721",
+    "live_info": {
+      "date": {
+        "end": "2022-12-20T15:58:49.721Z",
+        "start": "2022-12-20T14:57:17.000Z"
+      },
+      "viewers": {
+        "peak": 5057,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5057
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3692721,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 5769,
+    "total_gifts": 5753,
+    "c_gift": 674999,
+    "gift_rate": 117,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671595326318222",
+    "data_id": "1671595326318222",
+    "slug": "Olla21Dec2022Part1",
+    "live_id": "16902154",
+    "room_id": 318222,
+    "type": "showroom",
+    "created_at": "2022-12-21T05:03:13.296",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T05:03:13.296Z",
+        "start": "2022-12-21T04:02:06.000Z"
+      },
+      "viewers": {
+        "peak": 10199,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10199
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3667296,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 54384,
+    "total_gifts": 53932,
+    "c_gift": 6362897,
+    "gift_rate": 117,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671601331400717",
+    "data_id": "1671601331400717",
+    "slug": "Lyn21Dec2022Part1",
+    "live_id": "16902338",
+    "room_id": 400717,
+    "type": "showroom",
+    "created_at": "2022-12-21T06:30:01.743",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T06:30:01.743Z",
+        "start": "2022-12-21T05:42:11.000Z"
+      },
+      "viewers": {
+        "peak": 4859,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4859
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2870743,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 17818,
+    "total_gifts": 17670,
+    "c_gift": 2084707,
+    "gift_rate": 117,
+    "member": {
+      "name": "Jesslyn Elly",
+      "nickname": "Lyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/jesslyn_elly.webp",
+      "url": "lyn",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671601616318219",
+    "data_id": "1671601616318219",
+    "slug": "Dey21Dec2022Part1",
+    "live_id": "16902345",
+    "room_id": 318219,
+    "type": "showroom",
+    "created_at": "2022-12-21T06:46:59.098",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T06:46:59.098Z",
+        "start": "2022-12-21T05:46:56.000Z"
+      },
+      "viewers": {
+        "peak": 7285,
+        "active": 0,
+        "is_excitement": false,
+        "num": 7285
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3603098,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 30801,
+    "total_gifts": 30545,
+    "c_gift": 3603699,
+    "gift_rate": 117,
+    "member": {
+      "name": "Dhea Angelia",
+      "nickname": "Dey",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/09.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/09.jpg",
+      "url": "dhea_angelia",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671605555318232",
+    "data_id": "1671605555318232",
+    "slug": "Lulu21Dec2022Part1",
+    "live_id": "16902541",
+    "room_id": 318232,
+    "type": "showroom",
+    "created_at": "2022-12-21T07:56:21.358",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T07:56:21.358Z",
+        "start": "2022-12-21T06:52:35.000Z"
+      },
+      "viewers": {
+        "peak": 5504,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5504
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3826358,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 26924,
+    "total_gifts": 26700,
+    "c_gift": 3150066,
+    "gift_rate": 117,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671605889318112",
+    "data_id": "1671605889318112",
+    "slug": "Christy21Dec2022Part1",
+    "live_id": "16902546",
+    "room_id": 318112,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:00:00.202",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:00:00.202Z",
+        "start": "2022-12-21T06:58:09.000Z"
+      },
+      "viewers": {
+        "peak": 12116,
+        "active": 0,
+        "is_excitement": false,
+        "num": 12116
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3711202,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 66739,
+    "total_gifts": 66185,
+    "c_gift": 7808506,
+    "gift_rate": 117,
+    "member": {
+      "name": "Angelina Christy",
+      "nickname": "Christy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "url": "christy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671607573400713",
+    "data_id": "1671607573400713",
+    "slug": "Lia21Dec2022Part1",
+    "live_id": "16902663",
+    "room_id": 400713,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:07:01.223",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:07:01.223Z",
+        "start": "2022-12-21T07:26:13.000Z"
+      },
+      "viewers": {
+        "peak": 3166,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3166
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2448223,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 8573,
+    "total_gifts": 8502,
+    "c_gift": 1003066,
+    "gift_rate": 117,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671609717400715",
+    "data_id": "1671609717400715",
+    "slug": "Ella21Dec2022Part1",
+    "live_id": "16902817",
+    "room_id": 400715,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:11:59.933",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:11:59.933Z",
+        "start": "2022-12-21T08:01:57.000Z"
+      },
+      "viewers": {
+        "peak": 3142,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3142
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 602933,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 13855,
+    "total_gifts": 13740,
+    "c_gift": 1621045,
+    "gift_rate": 117,
+    "member": {
+      "name": "Gabriela Abigail Mewengkang",
+      "nickname": "Ella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "url": "ella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671609319400718",
+    "data_id": "1671609319400718",
+    "slug": "Raisha21Dec2022Part1",
+    "live_id": "16902737",
+    "room_id": 400718,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:19:52.67",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:19:52.670Z",
+        "start": "2022-12-21T07:55:19.000Z"
+      },
+      "viewers": {
+        "peak": 3143,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3143
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1473670,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 2914,
+    "total_gifts": 2890,
+    "c_gift": 340962,
+    "gift_rate": 117,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671608527400716",
+    "data_id": "1671608527400716",
+    "slug": "Indira21Dec2022Part1",
+    "live_id": "16902712",
+    "room_id": 400716,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:30:19.347",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:30:19.347Z",
+        "start": "2022-12-21T07:42:07.000Z"
+      },
+      "viewers": {
+        "peak": 6263,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6263
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2892347,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 40978,
+    "total_gifts": 40638,
+    "c_gift": 4794471,
+    "gift_rate": 117,
+    "member": {
+      "name": "Indira Putri Seruni",
+      "nickname": "Indira",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/indira_seruni.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/indira_seruni.jpg",
+      "url": "indira",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671612303317739",
+    "data_id": "1671612303317739",
+    "slug": "Sisca21Dec2022Part1",
+    "live_id": "16902953",
+    "room_id": 317739,
+    "type": "showroom",
+    "created_at": "2022-12-21T08:54:20.546",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T08:54:20.546Z",
+        "start": "2022-12-21T08:45:03.000Z"
+      },
+      "viewers": {
+        "peak": 2033,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2033
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 557546,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 1153,
+    "total_gifts": 1143,
+    "c_gift": 134851,
+    "gift_rate": 117,
+    "member": {
+      "name": "Fransisca Saraswati Puspa Dewi",
+      "nickname": "Sisca",
+      "img_alt": "https://img.wots48.my.id/uploads/j6zvscw0qlas4syyws9f.jpg",
+      "img": "https://img.wots48.my.id/uploads/j6zvscw0qlas4syyws9f.jpg",
+      "url": "fransisca_saraswati_puspa_dewi",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671609612318224",
+    "data_id": "1671609612318224",
+    "slug": "Flora21Dec2022Part1",
+    "live_id": "16902781",
+    "room_id": 318224,
+    "type": "showroom",
+    "created_at": "2022-12-21T09:11:19.273",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T09:11:19.273Z",
+        "start": "2022-12-21T08:00:12.000Z"
+      },
+      "viewers": {
+        "peak": 8790,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8790
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4267273,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 41640,
+    "total_gifts": 41294,
+    "c_gift": 4871866,
+    "gift_rate": 117,
+    "member": {
+      "name": "Flora Shafiq",
+      "nickname": "Flora",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/flora_shafiq.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/flora_shafiq.jpg",
+      "url": "flora",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671610338318223",
+    "data_id": "1671610338318223",
+    "slug": "Fiony21Dec2022Part1",
+    "live_id": "16902855",
+    "room_id": 318223,
+    "type": "showroom",
+    "created_at": "2022-12-21T09:32:16.891",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T09:32:16.891Z",
+        "start": "2022-12-21T08:12:18.000Z"
+      },
+      "viewers": {
+        "peak": 11128,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11128
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4798891,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 60530,
+    "total_gifts": 60027,
+    "c_gift": 7081985,
+    "gift_rate": 117,
+    "member": {
+      "name": "Fiony Alveria",
+      "nickname": "Fiony",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_alveria.webp",
+      "url": "fiony",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671613981318225",
+    "data_id": "1671613981318225",
+    "slug": "Freya21Dec2022Part1",
+    "live_id": "16903183",
+    "room_id": 318225,
+    "type": "showroom",
+    "created_at": "2022-12-21T09:50:32.086",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T09:50:32.086Z",
+        "start": "2022-12-21T09:13:01.000Z"
+      },
+      "viewers": {
+        "peak": 11392,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11392
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2251086,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 33987,
+    "total_gifts": 33705,
+    "c_gift": 3976516,
+    "gift_rate": 117,
+    "member": {
+      "name": "Freya Jayawardana",
+      "nickname": "Freya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/freya_jayawardana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/freya_jayawardana.webp",
+      "url": "freya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671612776318227",
+    "data_id": "1671612776318227",
+    "slug": "Indah21Dec2022Part1",
+    "live_id": "16902979",
+    "room_id": 318227,
+    "type": "showroom",
+    "created_at": "2022-12-21T09:53:06.345",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T09:53:06.345Z",
+        "start": "2022-12-21T08:52:56.000Z"
+      },
+      "viewers": {
+        "peak": 5827,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5827
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3610345,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 4795,
+    "total_gifts": 4755,
+    "c_gift": 560995,
+    "gift_rate": 117,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671614766317738",
+    "data_id": "1671614766317738",
+    "slug": "Feni21Dec2022Part1",
+    "live_id": "16903240",
+    "room_id": 317738,
+    "type": "showroom",
+    "created_at": "2022-12-21T10:01:26.43",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T10:01:26.430Z",
+        "start": "2022-12-21T09:26:06.000Z"
+      },
+      "viewers": {
+        "peak": 5253,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5253
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2120430,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 17097,
+    "total_gifts": 16955,
+    "c_gift": 2000351,
+    "gift_rate": 117,
+    "member": {
+      "name": "Feni Fitriyanti",
+      "nickname": "Feni",
+      "img_alt": "https://img.wots48.my.id/cdn-cgi/image/cover/uploads/kabesha/jkt48/passion/fenifitriyanti.webp",
+      "img": "https://img.wots48.my.id/cdn-cgi/image/cover/uploads/kabesha/jkt48/passion/fenifitriyanti.webp",
+      "url": "feni",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671615848318120",
+    "data_id": "1671615848318120",
+    "slug": "Jinan21Dec2022Part1",
+    "live_id": "16903343",
+    "room_id": 318120,
+    "type": "showroom",
+    "created_at": "2022-12-21T10:03:21.936",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T10:03:21.936Z",
+        "start": "2022-12-21T09:44:08.000Z"
+      },
+      "viewers": {
+        "peak": 4050,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4050
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1153936,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 6879,
+    "total_gifts": 6822,
+    "c_gift": 804860,
+    "gift_rate": 117,
+    "member": {
+      "name": "Jinan Safa Safira",
+      "nickname": "Jinan",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/23.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/23.jpg",
+      "url": "jinan_safa_safira",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671620065318239",
+    "data_id": "1671620065318239",
+    "slug": "Adel21Dec2022Part1",
+    "live_id": "16903811",
+    "room_id": 318239,
+    "type": "showroom",
+    "created_at": "2022-12-21T11:32:13.255",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T11:32:13.255Z",
+        "start": "2022-12-21T10:54:25.000Z"
+      },
+      "viewers": {
+        "peak": 10480,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10480
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2268255,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 33445,
+    "total_gifts": 33167,
+    "c_gift": 3913043,
+    "gift_rate": 117,
+    "member": {
+      "name": "Reva Fidela",
+      "nickname": "Adel",
+      "img_alt": "https://img.wots48.my.id/wv0oymgzbgjek1di7nqh.jpg",
+      "img": "https://img.wots48.my.id/wv0oymgzbgjek1di7nqh.jpg",
+      "url": "adel",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671621896400712",
+    "data_id": "1671621896400712",
+    "slug": "Gisel21Dec2022Part1",
+    "live_id": "16904137",
+    "room_id": 400712,
+    "type": "showroom",
+    "created_at": "2022-12-21T12:08:37.757",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T12:08:37.757Z",
+        "start": "2022-12-21T11:24:56.000Z"
+      },
+      "viewers": {
+        "peak": 3456,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3456
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2621757,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/birthday.png?v=3"
+    },
+    "points": 17304,
+    "total_gifts": 17160,
+    "c_gift": 2024537,
+    "gift_rate": 117,
+    "member": {
+      "name": "Alia Giselle Maharani",
+      "nickname": "Gisel",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "url": "alia_giselle_maharani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671622102318208",
+    "data_id": "1671622102318208",
+    "slug": "Gracia21Dec2022Part1",
+    "live_id": "16904150",
+    "room_id": 318208,
+    "type": "showroom",
+    "created_at": "2022-12-21T12:35:34.102",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T12:35:34.102Z",
+        "start": "2022-12-21T11:28:22.000Z"
+      },
+      "viewers": {
+        "peak": 13655,
+        "active": 0,
+        "is_excitement": false,
+        "num": 13655
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4032102,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 63626,
+    "total_gifts": 63097,
+    "c_gift": 7444184,
+    "gift_rate": 117,
+    "member": {
+      "name": "Shania Gracia",
+      "nickname": "Gracia",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/shania_gracia.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/shania_gracia.jpg",
+      "url": "gracia",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671615789318118",
+    "data_id": "1671615789318118",
+    "slug": "Eli21Dec2022Part1",
+    "live_id": "16903341",
+    "room_id": 318118,
+    "type": "showroom",
+    "created_at": "2022-12-21T13:20:30.516",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T13:20:30.516Z",
+        "start": "2022-12-21T09:43:09.000Z"
+      },
+      "viewers": {
+        "peak": 10431,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10431
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 13041516,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 9971,
+    "total_gifts": 9888,
+    "c_gift": 1166586,
+    "gift_rate": 117,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671625057318210",
+    "data_id": "1671625057318210",
+    "slug": "Ashel21Dec2022Part1",
+    "live_id": "16904712",
+    "room_id": 318210,
+    "type": "showroom",
+    "created_at": "2022-12-21T13:25:18.761",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T13:25:18.761Z",
+        "start": "2022-12-21T12:17:37.000Z"
+      },
+      "viewers": {
+        "peak": 11655,
+        "active": 0,
+        "is_excitement": false,
+        "num": 11655
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4061761,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 69460,
+    "total_gifts": 68883,
+    "c_gift": 8126816,
+    "gift_rate": 117,
+    "member": {
+      "name": "Adzana Shaliha",
+      "nickname": "Ashel",
+      "img_alt": "https://img.wots48.my.id/uploads/k7qhwneatmid8jljoaqf.jpg",
+      "img": "https://img.wots48.my.id/uploads/k7qhwneatmid8jljoaqf.jpg",
+      "url": "adzana_shaliha",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671627144318228",
+    "data_id": "1671627144318228",
+    "slug": "Jessi21Dec2022Part1",
+    "live_id": "16904964",
+    "room_id": 318228,
+    "type": "showroom",
+    "created_at": "2022-12-21T13:37:41.728",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T13:37:41.728Z",
+        "start": "2022-12-21T12:52:24.000Z"
+      },
+      "viewers": {
+        "peak": 4749,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4749
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2717728,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 4580,
+    "total_gifts": 4542,
+    "c_gift": 535865,
+    "gift_rate": 117,
+    "member": {
+      "name": "Jessica Chandra",
+      "nickname": "Jessi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/jessica_chandra.webp",
+      "url": "jessi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671629869318207",
+    "data_id": "1671629869318207",
+    "slug": "Shani21Dec2022Part1",
+    "live_id": "16905516",
+    "room_id": 318207,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:07:18.473",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:07:18.473Z",
+        "start": "2022-12-21T13:37:49.000Z"
+      },
+      "viewers": {
+        "peak": 10995,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10995
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1769473,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 22943,
+    "total_gifts": 22752,
+    "c_gift": 2684281,
+    "gift_rate": 117,
+    "member": {
+      "name": "Shani Indira Natio",
+      "nickname": "Shani",
+      "img_alt": "https://img.wots48.my.id/uploads/kupmp6evar92fym37v8kqngo.webp",
+      "img": "https://img.wots48.my.id/uploads/kupmp6evar92fym37v8kqngo.webp",
+      "url": "shani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671629719318233",
+    "data_id": "1671629719318233",
+    "slug": "Marsha21Dec2022Part1",
+    "live_id": "16905499",
+    "room_id": 318233,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:17:01.545",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:17:01.545Z",
+        "start": "2022-12-21T13:35:19.000Z"
+      },
+      "viewers": {
+        "peak": 9142,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9142
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2502545,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 28066,
+    "total_gifts": 27833,
+    "c_gift": 3283737,
+    "gift_rate": 117,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671629777318209",
+    "data_id": "1671629777318209",
+    "slug": "Chika21Dec2022Part1",
+    "live_id": "16905507",
+    "room_id": 318209,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:19:07.573",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:19:07.573Z",
+        "start": "2022-12-21T13:36:17.000Z"
+      },
+      "viewers": {
+        "peak": 12144,
+        "active": 0,
+        "is_excitement": false,
+        "num": 12144
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2570573,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 24266,
+    "total_gifts": 24064,
+    "c_gift": 2839071,
+    "gift_rate": 117,
+    "member": {
+      "name": "Yessica Tamara",
+      "nickname": "Chika",
+      "img_alt": "https://img.wots48.my.id/uploads/e7t0huyfdklvjkfifo6f.jpg",
+      "img": "https://img.wots48.my.id/uploads/e7t0huyfdklvjkfifo6f.jpg",
+      "url": "yessica_tamara",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671633159318229",
+    "data_id": "1671633159318229",
+    "slug": "Lyn21Dec2022Part2",
+    "live_id": "16906065",
+    "room_id": 318229,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:34:24.522",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:34:24.522Z",
+        "start": "2022-12-21T14:32:39.000Z"
+      },
+      "viewers": {
+        "peak": 217,
+        "active": 0,
+        "is_excitement": false,
+        "num": 217
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 105522,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 117,
+    "member": {
+      "name": "Jesslyn Callista",
+      "nickname": "Jesslyn",
+      "img_alt": "https://img.wots48.my.id/uploads/kywothulucjmgo4pe000.jpg",
+      "img": "https://img.wots48.my.id/uploads/kywothulucjmgo4pe000.jpg",
+      "url": "jesslyn_callista",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671629131317727",
+    "data_id": "1671629131317727",
+    "slug": "Zee21Dec2022Part1",
+    "live_id": "16905363",
+    "room_id": 317727,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:36:00.813",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:36:00.813Z",
+        "start": "2022-12-21T13:25:31.000Z"
+      },
+      "viewers": {
+        "peak": 18440,
+        "active": 0,
+        "is_excitement": false,
+        "num": 18440
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4229813,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 122527,
+    "total_gifts": 121509,
+    "c_gift": 14335632,
+    "gift_rate": 117,
+    "member": {
+      "name": "Azizi Asadel",
+      "nickname": "Zee",
+      "img_alt": "https://img.wots48.my.id/uploads/d5nq4z0jtrgaay1b4yq3p7d7.webp",
+      "img": "https://img.wots48.my.id/uploads/d5nq4z0jtrgaay1b4yq3p7d7.webp",
+      "url": "zee",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671630348400710",
+    "data_id": "1671630348400710",
+    "slug": "Amanda21Dec2022Part1",
+    "live_id": "16905559",
+    "room_id": 400710,
+    "type": "showroom",
+    "created_at": "2022-12-21T14:50:21.299",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T14:50:21.299Z",
+        "start": "2022-12-21T13:45:48.000Z"
+      },
+      "viewers": {
+        "peak": 4219,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4219
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3873299,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 65500,
+    "total_gifts": 64956,
+    "c_gift": 7663509,
+    "gift_rate": 117,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671633038318218",
+    "data_id": "1671633038318218",
+    "slug": "Oniel21Dec2022Part1",
+    "live_id": "16906031",
+    "room_id": 318218,
+    "type": "showroom",
+    "created_at": "2022-12-21T15:11:33.253",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T15:11:33.253Z",
+        "start": "2022-12-21T14:30:38.000Z"
+      },
+      "viewers": {
+        "peak": 6445,
+        "active": 0,
+        "is_excitement": false,
+        "num": 6445
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2455253,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 117,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671635065400714",
+    "data_id": "1671635065400714",
+    "slug": "Callie21Dec2022Part1",
+    "live_id": "16906387",
+    "room_id": 400714,
+    "type": "showroom",
+    "created_at": "2022-12-21T15:31:36.416",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T15:31:36.416Z",
+        "start": "2022-12-21T15:04:25.000Z"
+      },
+      "viewers": {
+        "peak": 3571,
+        "active": 0,
+        "is_excitement": false,
+        "num": 3571
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1631416,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 21735,
+    "total_gifts": 21554,
+    "c_gift": 2542941,
+    "gift_rate": 117,
+    "member": {
+      "name": "Callista Alifia Wardhana",
+      "nickname": "Callie",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/callista_alifia.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/callista_alifia.jpg",
+      "url": "callie",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671637764400715",
+    "data_id": "1671637764400715",
+    "slug": "Ella21Dec2022Part2",
+    "live_id": "16906643",
+    "room_id": 400715,
+    "type": "showroom",
+    "created_at": "2022-12-21T17:19:33.07",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T17:19:33.070Z",
+        "start": "2022-12-21T15:49:24.000Z"
+      },
+      "viewers": {
+        "peak": 5049,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5049
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 5409070,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 58518,
+    "total_gifts": 58229,
+    "c_gift": 6846566,
+    "gift_rate": 117,
+    "member": {
+      "name": "Gabriela Abigail Mewengkang",
+      "nickname": "Ella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gabriela_abigail_mewengkang.webp",
+      "url": "ella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671641357318218",
+    "data_id": "1671641357318218",
+    "slug": "Oniel21Dec2022Part2",
+    "live_id": "16906833",
+    "room_id": 318218,
+    "type": "showroom",
+    "created_at": "2022-12-21T17:59:25.1",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T17:59:25.100Z",
+        "start": "2022-12-21T16:49:17.000Z"
+      },
+      "viewers": {
+        "peak": 4001,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4001
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4208100,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 84079,
+    "total_gifts": 83664,
+    "c_gift": 9837213,
+    "gift_rate": 117,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671645230400718",
+    "data_id": "1671645230400718",
+    "slug": "Raisha22Dec2022Part1",
+    "live_id": "16906918",
+    "room_id": 400718,
+    "type": "showroom",
+    "created_at": "2022-12-21T18:03:59.343",
+    "live_info": {
+      "date": {
+        "end": "2022-12-21T18:03:59.343Z",
+        "start": "2022-12-21T17:53:50.000Z"
+      },
+      "viewers": {
+        "peak": 1178,
+        "active": 0,
+        "is_excitement": false,
+        "num": 1178
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 609343,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 1459,
+    "total_gifts": 1452,
+    "c_gift": 170726,
+    "gift_rate": 117,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671688844318204",
+    "data_id": "1671688844318204",
+    "slug": "Muthe22Dec2022Part1",
+    "live_id": "16908406",
+    "room_id": 318204,
+    "type": "showroom",
+    "created_at": "2022-12-22T06:56:14.24",
+    "live_info": {
+      "date": {
+        "end": "2022-12-22T06:56:14.240Z",
+        "start": "2022-12-22T06:00:44.000Z"
+      },
+      "viewers": {
+        "peak": 5383,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5383
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3330240,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 20742,
+    "total_gifts": 20688,
+    "c_gift": 2447597,
+    "gift_rate": 118,
+    "member": {
+      "name": "Mutiara Azzahra",
+      "nickname": "Muthe",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "url": "muthe",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671698001317742",
+    "data_id": "1671698001317742",
+    "slug": "Gaby22Dec2022Part1",
+    "live_id": "16908918",
+    "room_id": 317742,
+    "type": "showroom",
+    "created_at": "2022-12-22T09:35:41.076",
+    "live_info": {
+      "date": {
+        "end": "2022-12-22T09:35:41.076Z",
+        "start": "2022-12-22T08:33:21.000Z"
+      },
+      "viewers": {
+        "peak": 2781,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2781
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3740076,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 15842,
+    "total_gifts": 15800,
+    "c_gift": 1869298,
+    "gift_rate": 118,
+    "member": {
+      "name": "Gabriela Margareth Warouw",
+      "nickname": "Gaby",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/17.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/17.jpg",
+      "url": "gabriela_margareth_warouw",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671711198318208",
+    "data_id": "1671711198318208",
+    "slug": "Gracia22Dec2022Part1",
+    "live_id": "16910657",
+    "room_id": 318208,
+    "type": "showroom",
+    "created_at": "2022-12-22T12:18:48.907",
+    "live_info": {
+      "date": {
+        "end": "2022-12-22T12:18:48.907Z",
+        "start": "2022-12-22T12:13:18.000Z"
+      },
+      "viewers": {
+        "peak": 4146,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4146
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 330907,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 2005,
+    "total_gifts": 2000,
+    "c_gift": 236620,
+    "gift_rate": 118,
+    "member": {
+      "name": "Shania Gracia",
+      "nickname": "Gracia",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/shania_gracia.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/shania_gracia.jpg",
+      "url": "gracia",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671782208400710",
+    "data_id": "1671782208400710",
+    "slug": "Amanda23Dec2022Part1",
+    "live_id": "16914896",
+    "room_id": 400710,
+    "type": "showroom",
+    "created_at": "2022-12-23T09:04:32.766",
+    "live_info": {
+      "date": {
+        "end": "2022-12-23T09:04:32.766Z",
+        "start": "2022-12-23T07:56:48.000Z"
+      },
+      "viewers": {
+        "peak": 2968,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2968
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 4064766,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 9241,
+    "total_gifts": 9199,
+    "c_gift": 1081250,
+    "gift_rate": 117,
+    "member": {
+      "name": "Amanda Puspita Sukma Mulyadewi",
+      "nickname": "Amanda",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha_2026/awwbergt9fovl5gdojw6.jpg",
+      "url": "amanda",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671883714318204",
+    "data_id": "1671883714318204",
+    "slug": "Muthe24Dec2022Part1",
+    "live_id": "16922999",
+    "room_id": 318204,
+    "type": "showroom",
+    "created_at": "2022-12-24T12:47:47.848",
+    "live_info": {
+      "date": {
+        "end": "2022-12-24T12:47:47.848Z",
+        "start": "2022-12-24T12:08:34.000Z"
+      },
+      "viewers": {
+        "peak": 5081,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5081
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2353848,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 12254,
+    "total_gifts": 12207,
+    "c_gift": 1433712,
+    "gift_rate": 117,
+    "member": {
+      "name": "Mutiara Azzahra",
+      "nickname": "Muthe",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/mutiara_azzahra.webp",
+      "url": "muthe",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1671967486400712",
+    "data_id": "1671967486400712",
+    "slug": "Gisel25Dec2022Part1",
+    "live_id": "16928990",
+    "room_id": 400712,
+    "type": "showroom",
+    "created_at": "2022-12-25T11:54:46.159",
+    "live_info": {
+      "date": {
+        "end": "2022-12-25T11:54:46.159Z",
+        "start": "2022-12-25T11:24:46.000Z"
+      },
+      "viewers": {
+        "peak": 2818,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2818
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 1800159,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/christmas_2022_2.png"
+    },
+    "points": 13663,
+    "total_gifts": 13620,
+    "c_gift": 1598579,
+    "gift_rate": 117,
+    "member": {
+      "name": "Alia Giselle Maharani",
+      "nickname": "Gisel",
+      "img_alt": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "img": "https://img.wots48.my.id/assets/jkt48/kabesha/34_cupxxk.jpg",
+      "url": "alia_giselle_maharani",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672145293318117",
+    "data_id": "1672145293318117",
+    "slug": "Gita27Dec2022Part1",
+    "live_id": "16940726",
+    "room_id": 318117,
+    "type": "showroom",
+    "created_at": "2022-12-27T15:16:26.529",
+    "live_info": {
+      "date": {
+        "end": "2022-12-27T15:16:26.529Z",
+        "start": "2022-12-27T12:48:13.000Z"
+      },
+      "viewers": {
+        "peak": 10697,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10697
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 8893529,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 49834,
+    "total_gifts": 49517,
+    "c_gift": 5830627,
+    "gift_rate": 117,
+    "member": {
+      "name": "Gita Sekar Andarini",
+      "nickname": "Gita",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/gita_sekar_andarini.webp",
+      "url": "gita",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672151585400714",
+    "data_id": "1672151585400714",
+    "slug": "Callie27Dec2022Part1",
+    "live_id": "16941790",
+    "room_id": 400714,
+    "type": "showroom",
+    "created_at": "2022-12-27T15:37:51.191",
+    "live_info": {
+      "date": {
+        "end": "2022-12-27T15:37:51.191Z",
+        "start": "2022-12-27T14:33:05.000Z"
+      },
+      "viewers": {
+        "peak": 4455,
+        "active": 0,
+        "is_excitement": false,
+        "num": 4455
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3886191,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 11040,
+    "total_gifts": 10970,
+    "c_gift": 1291718,
+    "gift_rate": 117,
+    "member": {
+      "name": "Callista Alifia Wardhana",
+      "nickname": "Callie",
+      "img_alt": "https://img.wots48.my.id/assets/kabesha/oktober_2024/callista_alifia.jpg",
+      "img": "https://img.wots48.my.id/assets/kabesha/oktober_2024/callista_alifia.jpg",
+      "url": "callie",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672151042318218",
+    "data_id": "1672151042318218",
+    "slug": "Oniel27Dec2022Part1",
+    "live_id": "16941672",
+    "room_id": 318218,
+    "type": "showroom",
+    "created_at": "2022-12-27T16:39:17.312",
+    "live_info": {
+      "date": {
+        "end": "2022-12-27T16:39:17.312Z",
+        "start": "2022-12-27T14:24:02.000Z"
+      },
+      "viewers": {
+        "peak": 8394,
+        "active": 0,
+        "is_excitement": false,
+        "num": 8394
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 8115312,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 29655,
+    "total_gifts": 29466,
+    "c_gift": 3469622,
+    "gift_rate": 117,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672327738318239",
+    "data_id": "1672327738318239",
+    "slug": "Adel29Dec2022Part1",
+    "live_id": "16953803",
+    "room_id": 318239,
+    "type": "showroom",
+    "created_at": "2022-12-29T16:30:09.731",
+    "live_info": {
+      "date": {
+        "end": "2022-12-29T16:30:09.731Z",
+        "start": "2022-12-29T15:28:58.000Z"
+      },
+      "viewers": {
+        "peak": 10310,
+        "active": 0,
+        "is_excitement": false,
+        "num": 10310
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3671731,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 34680,
+    "total_gifts": 34485,
+    "c_gift": 4057505,
+    "gift_rate": 117,
+    "member": {
+      "name": "Reva Fidela",
+      "nickname": "Adel",
+      "img_alt": "https://img.wots48.my.id/wv0oymgzbgjek1di7nqh.jpg",
+      "img": "https://img.wots48.my.id/wv0oymgzbgjek1di7nqh.jpg",
+      "url": "adel",
+      "is_graduate": true,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672390093318218",
+    "data_id": "1672390093318218",
+    "slug": "Oniel30Dec2022Part1",
+    "live_id": "16956757",
+    "room_id": 318218,
+    "type": "showroom",
+    "created_at": "2022-12-30T09:54:42.873",
+    "live_info": {
+      "date": {
+        "end": "2022-12-30T09:54:42.873Z",
+        "start": "2022-12-30T08:48:13.000Z"
+      },
+      "viewers": {
+        "peak": 5513,
+        "active": 0,
+        "is_excitement": false,
+        "num": 5513
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3989873,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 27144,
+    "total_gifts": 27091,
+    "c_gift": 3175878,
+    "gift_rate": 117,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672478690400713",
+    "data_id": "1672478690400713",
+    "slug": "Lia31Dec2022Part1",
+    "live_id": "16963180",
+    "room_id": 400713,
+    "type": "showroom",
+    "created_at": "2022-12-31T10:09:49.191",
+    "live_info": {
+      "date": {
+        "end": "2022-12-31T10:09:49.191Z",
+        "start": "2022-12-31T09:24:50.000Z"
+      },
+      "viewers": {
+        "peak": 2392,
+        "active": 0,
+        "is_excitement": false,
+        "num": 2392
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 2699191,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 11624,
+    "total_gifts": 11552,
+    "c_gift": 1371684,
+    "gift_rate": 118,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "1672492986318210",
+    "data_id": "1672492986318210",
+    "slug": "Ashel31Dec2022Part1",
+    "live_id": "16964796",
+    "room_id": 318210,
+    "type": "showroom",
+    "created_at": "2022-12-31T14:27:51.366",
+    "live_info": {
+      "date": {
+        "end": "2022-12-31T14:27:51.366Z",
+        "start": "2022-12-31T13:23:06.000Z"
+      },
+      "viewers": {
+        "peak": 9644,
+        "active": 0,
+        "is_excitement": false,
+        "num": 9644
+      },
+      "comments": {
+        "num": 0,
+        "users": 0
+      },
+      "duration": 3885366,
+      "background_image": "https://static.showroom-live.com/assets/img/room/background/end_of_year_2022.png"
+    },
+    "points": 32874,
+    "total_gifts": 32669,
+    "c_gift": 3879117,
+    "gift_rate": 118,
+    "member": {
+      "name": "Adzana Shaliha",
+      "nickname": "Ashel",
+      "img_alt": "https://img.wots48.my.id/uploads/k7qhwneatmid8jljoaqf.jpg",
+      "img": "https://img.wots48.my.id/uploads/k7qhwneatmid8jljoaqf.jpg",
+      "url": "adzana_shaliha",
+      "is_graduate": true,
+      "is_official": false
+    }
+  }
+]
