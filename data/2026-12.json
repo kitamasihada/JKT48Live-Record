@@ -27642,5 +27642,44 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "115100641797859914",
+    "data_id": "115100641797859914",
+    "slug": "Nayla21Dec2026Part2",
+    "live_id": "sr_510064_1797859868",
+    "room_id": 510064,
+    "type": "showroom",
+    "created_at": "2026-12-21T14:16:18.505Z",
+    "live_info": {
+      "duration": 2710505,
+      "date": {
+        "start": "2026-12-21T13:31:08.000Z",
+        "end": "2026-12-21T14:16:18.505Z"
+      },
+      "viewers": {
+        "peak": 2886,
+        "num": 2886,
+        "active": 2886,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 554,
+        "users": 183
+      }
+    },
+    "points": 6114,
+    "total_gifts": 6114,
+    "c_gift": 698586,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
