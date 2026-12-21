@@ -27865,5 +27865,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100701797866634",
+    "data_id": "125100701797866634",
+    "slug": "Ribka21Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261221222343",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-12-21T16:49:25.135Z",
+    "live_info": {
+      "duration": 5137135,
+      "date": {
+        "start": "2026-12-21T15:23:48.000Z",
+        "end": "2026-12-21T16:49:25.135Z"
+      },
+      "viewers": {
+        "peak": 9085,
+        "num": 9085,
+        "active": 4033,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3282,
+        "users": 454
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
+      "username": "jkt48_ribka",
+      "slug": "ayo-ngobrol-bareng-261221222343",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/2719d41c287e4260472dd12e503b1f54.webp"
+    },
+    "points": 1602,
+    "total_gifts": 1602,
+    "c_gift": 4005000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
