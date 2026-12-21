@@ -27681,5 +27681,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099921797859242",
+    "data_id": "125099921797859242",
+    "slug": "Delynn21Dec2026Part1",
+    "live_id": "hi-261221202036",
+    "room_id": 509992,
+    "type": "idn",
+    "created_at": "2026-12-21T14:45:48.620Z",
+    "live_info": {
+      "duration": 5108620,
+      "date": {
+        "start": "2026-12-21T13:20:40.000Z",
+        "end": "2026-12-21T14:45:48.620Z"
+      },
+      "viewers": {
+        "peak": 22693,
+        "num": 22693,
+        "active": 7723,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6648,
+        "users": 1227
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
+      "username": "jkt48_delynn",
+      "slug": "hi-261221202036",
+      "title": "Hi\n",
+      "image": "https://cdn.idn.app/livestream/cf956b97a79e531ff0c92fc809e3adaa.webp"
+    },
+    "points": 5622,
+    "total_gifts": 5622,
+    "c_gift": 14055000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Adeline Wijaya",
+      "nickname": "Delynn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "url": "delynn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
