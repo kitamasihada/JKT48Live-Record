@@ -27182,5 +27182,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614781797844859",
+    "data_id": "124614781797844859",
+    "slug": "Gracie21Dec2026Part1",
+    "live_id": "hiii-261221162043",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-21T09:22:59.127Z",
+    "live_info": {
+      "duration": 126127,
+      "date": {
+        "start": "2026-12-21T09:20:53.000Z",
+        "end": "2026-12-21T09:22:59.127Z"
+      },
+      "viewers": {
+        "peak": 397,
+        "num": 397,
+        "active": 211,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 114,
+        "users": 48
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "hiii-261221162043",
+      "title": "hiii",
+      "image": "https://cdn.idn.app/livestream/afc9345f39bd19c819941f4edec915bd.webp"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
