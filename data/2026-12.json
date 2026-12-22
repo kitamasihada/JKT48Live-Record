@@ -28601,5 +28601,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725871797944139",
+    "data_id": "125725871797944139",
+    "slug": "Ralyne22Dec2026Part1",
+    "live_id": "haiii-261222195527",
+    "room_id": 572587,
+    "type": "idn",
+    "created_at": "2026-12-22T14:30:39.967Z",
+    "live_info": {
+      "duration": 5707967,
+      "date": {
+        "start": "2026-12-22T12:55:32.000Z",
+        "end": "2026-12-22T14:30:39.967Z"
+      },
+      "viewers": {
+        "peak": 7943,
+        "num": 7943,
+        "active": 3010,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2316,
+        "users": 410
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/IkkRMUVBqeCM",
+      "username": "jkt48_ralyne",
+      "slug": "haiii-261222195527",
+      "title": "HAIII",
+      "image": "https://cdn.idn.app/livestream/d4d29f55f1695a6177ad14a0a94e87f0.webp"
+    },
+    "points": 1656,
+    "total_gifts": 1656,
+    "c_gift": 4140000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ralyne Van Irwan",
+      "nickname": "Ralyne",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/ralyne_van_irwan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/ralyne_van_irwan.webp",
+      "url": "ralyne",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
