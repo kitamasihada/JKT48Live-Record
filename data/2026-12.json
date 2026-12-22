@@ -28831,5 +28831,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614661797948753",
+    "data_id": "124614661797948753",
+    "slug": "Danella22Dec2026Part2",
+    "live_id": "ayo-ngobrol-bareng-261222211220",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-12-22T15:16:10.131Z",
+    "live_info": {
+      "duration": 3823131,
+      "date": {
+        "start": "2026-12-22T14:12:27.000Z",
+        "end": "2026-12-22T15:16:10.131Z"
+      },
+      "viewers": {
+        "peak": 2717,
+        "num": 2717,
+        "active": 1187,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1263,
+        "users": 95
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+      "username": "jkt48_danella",
+      "slug": "ayo-ngobrol-bareng-261222211220",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/db32473849cd5f34c577529cc61b1384.webp"
+    },
+    "points": 719,
+    "total_gifts": 719,
+    "c_gift": 1797500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725741797946221",
+    "data_id": "125725741797946221",
+    "slug": "Fahira22Dec2026Part1",
+    "live_id": "princess-imup-261222203012",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-22T15:16:46.134Z",
+    "live_info": {
+      "duration": 6389134,
+      "date": {
+        "start": "2026-12-22T13:30:17.000Z",
+        "end": "2026-12-22T15:16:46.134Z"
+      },
+      "viewers": {
+        "peak": 9402,
+        "num": 9402,
+        "active": 3126,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3618,
+        "users": 403
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "princess-imup-261222203012",
+      "title": "Princess imup",
+      "image": "https://cdn.idn.app/livestream/a9af9215ba800770b7b0c186847ea0e4.webp"
+    },
+    "points": 1502,
+    "total_gifts": 1502,
+    "c_gift": 3755000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

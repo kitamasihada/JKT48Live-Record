@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24324 live** · Terbaru di atas, pertama di bawah · Diperbarui: 22/12/2026 22.14 WIB
+Total: **24326 live** · Terbaru di atas, pertama di bawah · Diperbarui: 22/12/2026 22.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24326</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a9af9215ba800770b7b0c186847ea0e4.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Princess imup</td><td width="70">22/12 20.30</td><td width="72" align="right">9402</td></tr>
+<tr><td width="28" align="right">24325</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/db32473849cd5f34c577529cc61b1384.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">22/12 21.12</td><td width="72" align="right">2717</td></tr>
 <tr><td width="28" align="right">24324</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7a723e2a210fe6c25604b6a51c76b549.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Hai hai hai</td><td width="70">22/12 21.01</td><td width="72" align="right">3742</td></tr>
 <tr><td width="28" align="right">24323</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0e4d06d825d90f30d5a3a37711818329.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">22/12 20.37</td><td width="72" align="right">10618</td></tr>
 <tr><td width="28" align="right">24322</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ca4499d287757d41c296a017b94af736.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAAAAASSSS</td><td width="70">22/12 22.02</td><td width="72" align="right">126</td></tr>
