@@ -28095,5 +28095,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182271797903069",
+    "data_id": "123182271797903069",
+    "slug": "Indah22Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261222083046",
+    "room_id": 318227,
+    "type": "idn",
+    "created_at": "2026-12-22T03:00:40.298Z",
+    "live_info": {
+      "duration": 5385298,
+      "date": {
+        "start": "2026-12-22T01:30:55.000Z",
+        "end": "2026-12-22T03:00:40.298Z"
+      },
+      "viewers": {
+        "peak": 4933,
+        "num": 4933,
+        "active": 2697,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3835,
+        "users": 489
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+      "username": "jkt48_indah",
+      "slug": "ayo-ngobrol-bareng-261222083046",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/9f9df85911c0efd744de32ddd3cd1eee.webp"
+    },
+    "points": 2824,
+    "total_gifts": 2824,
+    "c_gift": 7060000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Indah Cahya Nabilla",
+      "nickname": "Indah",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/indah_cahya_nabilla.webp",
+      "url": "indah",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
