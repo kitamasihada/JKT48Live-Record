@@ -29153,5 +29153,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470611797954364",
+    "data_id": "125470611797954364",
+    "slug": "Virgi22Dec2026Part1",
+    "live_id": "iya-261222224553",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-12-22T16:34:10.396Z",
+    "live_info": {
+      "duration": 2890396,
+      "date": {
+        "start": "2026-12-22T15:46:00.000Z",
+        "end": "2026-12-22T16:34:10.396Z"
+      },
+      "viewers": {
+        "peak": 6491,
+        "num": 6491,
+        "active": 2182,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1360,
+        "users": 242
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+      "username": "jkt48_virgi",
+      "slug": "iya-261222224553",
+      "title": "iya",
+      "image": "https://cdn.idn.app/livestream/0fa4318903abdbc73f8a74de2b15b9a0.webp"
+    },
+    "points": 656,
+    "total_gifts": 656,
+    "c_gift": 1640000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
