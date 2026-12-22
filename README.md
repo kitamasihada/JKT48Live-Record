@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24342 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 02.14 WIB
+Total: **24344 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 02.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24344</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f1dba01258f3d5d96ccf9a73b6844033.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">23/12 01.07</td><td width="72" align="right">7466</td></tr>
+<tr><td width="28" align="right">24343</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/189d09960260e353ab914b0a9c520397.webp" width="56" alt="Nayla"></td><td width="56">Nayla</td><td width="90">Hai</td><td width="70">23/12 01.06</td><td width="72" align="right">4467</td></tr>
 <tr><td width="28" align="right">24342</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/57592411b61de80246d86279a2d6b81d.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">Malms</td><td width="70">22/12 23.27</td><td width="72" align="right">17107</td></tr>
 <tr><td width="28" align="right">24341</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/56bc7a460315dbfc04112713dedc7157.webp" width="56" alt="Nachia"></td><td width="56">Nachia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">22/12 23.18</td><td width="72" align="right">13669</td></tr>
 <tr><td width="28" align="right">24340</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5d6b7a43b98a6536b2f2f0c0caae2e74.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">22/12 22.59</td><td width="72" align="right">19086</td></tr>

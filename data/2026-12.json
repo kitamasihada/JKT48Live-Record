@@ -29659,5 +29659,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100641797962824",
+    "data_id": "125100641797962824",
+    "slug": "Nayla23Dec2026Part1",
+    "live_id": "hai-261223010648",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-22T19:17:17.218Z",
+    "live_info": {
+      "duration": 4225218,
+      "date": {
+        "start": "2026-12-22T18:06:52.000Z",
+        "end": "2026-12-22T19:17:17.218Z"
+      },
+      "viewers": {
+        "peak": 4467,
+        "num": 4467,
+        "active": 1517,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 819,
+        "users": 154
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "hai-261223010648",
+      "title": "Hai",
+      "image": "https://cdn.idn.app/livestream/189d09960260e353ab914b0a9c520397.webp"
+    },
+    "points": 887,
+    "total_gifts": 887,
+    "c_gift": 2217500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001797962860",
+    "data_id": "125100001797962860",
+    "slug": "Erine23Dec2026Part1",
+    "live_id": "hai-261223010729",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-12-22T19:18:11.222Z",
+    "live_info": {
+      "duration": 4237222,
+      "date": {
+        "start": "2026-12-22T18:07:34.000Z",
+        "end": "2026-12-22T19:18:11.222Z"
+      },
+      "viewers": {
+        "peak": 7466,
+        "num": 7466,
+        "active": 2855,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3567,
+        "users": 570
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+      "username": "jkt48_erine",
+      "slug": "hai-261223010729",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/f1dba01258f3d5d96ccf9a73b6844033.webp"
+    },
+    "points": 5725,
+    "total_gifts": 5725,
+    "c_gift": 14312500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
