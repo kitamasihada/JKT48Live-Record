@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24338 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 00.35 WIB
+Total: **24340 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 00.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24340</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5d6b7a43b98a6536b2f2f0c0caae2e74.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">22/12 22.59</td><td width="72" align="right">19086</td></tr>
+<tr><td width="28" align="right">24339</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cf4324290ce6a685e390570eb3cc2e65.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">22/12 23.03</td><td width="72" align="right">7297</td></tr>
 <tr><td width="28" align="right">24338</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/866293721c4c70ba42e4b59eb00f40bb.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">22/12 22.52</td><td width="72" align="right">7384</td></tr>
 <tr><td width="28" align="right">24337</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/53b4fc22adc9e2acf2873eb719ff3f3b.webp" width="56" alt="Lana"></td><td width="56">Lana</td><td width="90">Haii</td><td width="70">22/12 22.25</td><td width="72" align="right">13175</td></tr>
 <tr><td width="28" align="right">24336</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/dcbb161c01977cf969f64ff7a06c8c67.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Kangen maira?, join a…</td><td width="70">22/12 22.47</td><td width="72" align="right">7345</td></tr>
