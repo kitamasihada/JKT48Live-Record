@@ -29015,5 +29015,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100161797948345",
+    "data_id": "125100161797948345",
+    "slug": "Levi22Dec2026Part1",
+    "live_id": "hai-261222210536",
+    "room_id": 510016,
+    "type": "idn",
+    "created_at": "2026-12-22T15:46:10.241Z",
+    "live_info": {
+      "duration": 6030241,
+      "date": {
+        "start": "2026-12-22T14:05:40.000Z",
+        "end": "2026-12-22T15:46:10.241Z"
+      },
+      "viewers": {
+        "peak": 11709,
+        "num": 11709,
+        "active": 4224,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5811,
+        "users": 534
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
+      "username": "jkt48_levi",
+      "slug": "hai-261222210536",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/970db69967cbbcfb87ba480e7399816d.webp"
+    },
+    "points": 4800,
+    "total_gifts": 4800,
+    "c_gift": 12000000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Levia",
+      "nickname": "Levi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "url": "levi",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
