@@ -29567,5 +29567,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100651797956338",
+    "data_id": "125100651797956338",
+    "slug": "Nachia22Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261222231849",
+    "room_id": 510065,
+    "type": "idn",
+    "created_at": "2026-12-22T17:46:52.627Z",
+    "live_info": {
+      "duration": 5278627,
+      "date": {
+        "start": "2026-12-22T16:18:54.000Z",
+        "end": "2026-12-22T17:46:52.627Z"
+      },
+      "viewers": {
+        "peak": 13669,
+        "num": 13669,
+        "active": 3726,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 7792,
+        "users": 686
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/7GRCSbmwgd4L",
+      "username": "jkt48_nachia",
+      "slug": "ayo-ngobrol-bareng-261222231849",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/56bc7a460315dbfc04112713dedc7157.webp"
+    },
+    "points": 3220,
+    "total_gifts": 3220,
+    "c_gift": 8050000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nina Tutachia",
+      "nickname": "Nachia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "url": "nachia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
