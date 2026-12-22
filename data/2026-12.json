@@ -28325,5 +28325,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123181181797933152",
+    "data_id": "123181181797933152",
+    "slug": "Eli22Dec2026Part1",
+    "live_id": "annyeong-261222165214",
+    "room_id": 318118,
+    "type": "idn",
+    "created_at": "2026-12-22T12:13:09.399Z",
+    "live_info": {
+      "duration": 8449399,
+      "date": {
+        "start": "2026-12-22T09:52:20.000Z",
+        "end": "2026-12-22T12:13:09.399Z"
+      },
+      "viewers": {
+        "peak": 8173,
+        "num": 8173,
+        "active": 3655,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1959,
+        "users": 466
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
+      "username": "jkt48_eli",
+      "slug": "annyeong-261222165214",
+      "title": "Annyeong",
+      "image": "https://cdn.idn.app/livestream/a6056b74a3ce748e2c3702e8d3a50425.webp"
+    },
+    "points": 630,
+    "total_gifts": 630,
+    "c_gift": 1575000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Helisma Putri",
+      "nickname": "Eli",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/helisma_putri.webp",
+      "url": "eli",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
