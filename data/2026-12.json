@@ -28695,52 +28695,6 @@
     }
   },
   {
-    "_id": "125470631797951754",
-    "data_id": "125470631797951754",
-    "slug": "Rilly22Dec2026Part2",
-    "live_id": "yaaaaassss-261222220220",
-    "room_id": 547063,
-    "type": "idn",
-    "created_at": "2026-12-22T15:04:10.093Z",
-    "live_info": {
-      "duration": 104093,
-      "date": {
-        "start": "2026-12-22T15:02:26.000Z",
-        "end": "2026-12-22T15:04:10.093Z"
-      },
-      "viewers": {
-        "peak": 126,
-        "num": 126,
-        "active": 83,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 24,
-        "users": 15
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
-      "username": "jkt48_rilly",
-      "slug": "yaaaaassss-261222220220",
-      "title": "YAAAAASSSS\n",
-      "image": "https://cdn.idn.app/livestream/ca4499d287757d41c296a017b94af736.webp"
-    },
-    "points": 0,
-    "total_gifts": 0,
-    "c_gift": 0,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Bong Aprilli",
-      "nickname": "Rilly",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
-      "url": "rilly",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "124614521797946647",
     "data_id": "124614521797946647",
     "slug": "Anindya22Dec2026Part2",
@@ -29155,52 +29109,6 @@
     }
   },
   {
-    "_id": "125470611797954364",
-    "data_id": "125470611797954364",
-    "slug": "Virgi22Dec2026Part1",
-    "live_id": "iya-261222224553",
-    "room_id": 547061,
-    "type": "idn",
-    "created_at": "2026-12-22T16:34:10.396Z",
-    "live_info": {
-      "duration": 2890396,
-      "date": {
-        "start": "2026-12-22T15:46:00.000Z",
-        "end": "2026-12-22T16:34:10.396Z"
-      },
-      "viewers": {
-        "peak": 6491,
-        "num": 6491,
-        "active": 2182,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 1360,
-        "users": 242
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
-      "username": "jkt48_virgi",
-      "slug": "iya-261222224553",
-      "title": "iya",
-      "image": "https://cdn.idn.app/livestream/0fa4318903abdbc73f8a74de2b15b9a0.webp"
-    },
-    "points": 656,
-    "total_gifts": 656,
-    "c_gift": 1640000,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Astrella Virgiananda",
-      "nickname": "Virgi",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
-      "url": "virgi",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "125725771797951508",
     "data_id": "125725771797951508",
     "slug": "Jazzy22Dec2026Part1",
@@ -29242,6 +29150,144 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
       "url": "jazzy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470611797954364",
+    "data_id": "125470611797954364",
+    "slug": "Virgi22Dec2026Part1",
+    "live_id": "iya-261222224553",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-12-22T16:44:34.426Z",
+    "live_info": {
+      "duration": 3514426,
+      "date": {
+        "start": "2026-12-22T15:46:00.000Z",
+        "end": "2026-12-22T16:44:34.426Z"
+      },
+      "viewers": {
+        "peak": 6755,
+        "num": 6755,
+        "active": 2182,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1392,
+        "users": 242
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+      "username": "jkt48_virgi",
+      "slug": "iya-261222224553",
+      "title": "iya",
+      "image": "https://cdn.idn.app/livestream/0fa4318903abdbc73f8a74de2b15b9a0.webp"
+    },
+    "points": 656,
+    "total_gifts": 656,
+    "c_gift": 1640000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721797951916",
+    "data_id": "125470721797951916",
+    "slug": "Jemima22Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261222220504",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-12-22T16:45:04.426Z",
+    "live_info": {
+      "duration": 5995426,
+      "date": {
+        "start": "2026-12-22T15:05:09.000Z",
+        "end": "2026-12-22T16:45:04.426Z"
+      },
+      "viewers": {
+        "peak": 11191,
+        "num": 11191,
+        "active": 3996,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2679,
+        "users": 270
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "username": "jkt48_jemima",
+      "slug": "ayo-ngobrol-bareng-261222220504",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/c57c540f927dd4d363da684df44eddd2.webp"
+    },
+    "points": 4128,
+    "total_gifts": 4128,
+    "c_gift": 10320000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470631797951754",
+    "data_id": "125470631797951754",
+    "slug": "Rilly22Dec2026Part2",
+    "live_id": "yaaaaassss-261222220220",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-12-22T16:46:22.431Z",
+    "live_info": {
+      "duration": 6236431,
+      "date": {
+        "start": "2026-12-22T15:02:26.000Z",
+        "end": "2026-12-22T16:46:22.431Z"
+      },
+      "viewers": {
+        "peak": 8071,
+        "num": 8071,
+        "active": 2222,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1544,
+        "users": 107
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+      "username": "jkt48_rilly",
+      "slug": "yaaaaassss-261222220220",
+      "title": "YAAAAASSSS\n",
+      "image": "https://cdn.idn.app/livestream/ca4499d287757d41c296a017b94af736.webp"
+    },
+    "points": 1409,
+    "total_gifts": 1409,
+    "c_gift": 3522500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
       "is_graduate": false,
       "is_official": false
     }
