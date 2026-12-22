@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24321 live** · Terbaru di atas, pertama di bawah · Diperbarui: 22/12/2026 22.04 WIB
+Total: **24322 live** · Terbaru di atas, pertama di bawah · Diperbarui: 22/12/2026 22.09 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24322</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ca4499d287757d41c296a017b94af736.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAAAAASSSS</td><td width="70">22/12 22.02</td><td width="72" align="right">126</td></tr>
 <tr><td width="28" align="right">24321</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8d5098d948da0f5ce0330345493d21f0.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAAAAASSSS</td><td width="70">22/12 22.00</td><td width="72" align="right">3</td></tr>
 <tr><td width="28" align="right">24320</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d4d29f55f1695a6177ad14a0a94e87f0.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">22/12 19.55</td><td width="72" align="right">7943</td></tr>
 <tr><td width="28" align="right">24319</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/953ad45e808386c9c1905c656a6043a4.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">22/12 20.38</td><td width="72" align="right">2198</td></tr>
