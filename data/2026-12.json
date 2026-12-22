@@ -29613,5 +29613,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099921797956878",
+    "data_id": "125099921797956878",
+    "slug": "Delynn22Dec2026Part1",
+    "live_id": "malms-261222232748",
+    "room_id": 509992,
+    "type": "idn",
+    "created_at": "2026-12-22T17:50:04.641Z",
+    "live_info": {
+      "duration": 4931641,
+      "date": {
+        "start": "2026-12-22T16:27:53.000Z",
+        "end": "2026-12-22T17:50:04.641Z"
+      },
+      "viewers": {
+        "peak": 17107,
+        "num": 17107,
+        "active": 4550,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4574,
+        "users": 711
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
+      "username": "jkt48_delynn",
+      "slug": "malms-261222232748",
+      "title": "Malms",
+      "image": "https://cdn.idn.app/livestream/57592411b61de80246d86279a2d6b81d.webp"
+    },
+    "points": 3763,
+    "total_gifts": 3763,
+    "c_gift": 9407500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Adeline Wijaya",
+      "nickname": "Delynn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "url": "delynn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
