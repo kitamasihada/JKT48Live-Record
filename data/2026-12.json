@@ -30119,5 +30119,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123325031798015960",
+    "data_id": "123325031798015960",
+    "slug": "Official23Dec2026Part1",
+    "live_id": "temen-main-ep-4-261223154920",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-12-23T10:09:58.627Z",
+    "live_info": {
+      "duration": 4641627,
+      "date": {
+        "start": "2026-12-23T08:52:37.000Z",
+        "end": "2026-12-23T10:09:58.627Z"
+      },
+      "viewers": {
+        "peak": 13342,
+        "num": 13342,
+        "active": 4510,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2026,
+        "users": 408
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+      "username": "jkt48-official",
+      "slug": "temen-main-ep-4-261223154920",
+      "title": "TEMEN MAIN EP.4!!!",
+      "image": "https://cdn.idn.app/livestream/859fc83566b2dd2af45dcf1077b91a9a.webp"
+    },
+    "points": 1861,
+    "total_gifts": 1861,
+    "c_gift": 4652500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725891798017022",
+    "data_id": "125725891798017022",
+    "slug": "Fera23Dec2026Part2",
+    "live_id": "ayo-masuk-261223161011",
+    "room_id": 572589,
+    "type": "idn",
+    "created_at": "2026-12-23T10:12:22.635Z",
+    "live_info": {
+      "duration": 3725635,
+      "date": {
+        "start": "2026-12-23T09:10:17.000Z",
+        "end": "2026-12-23T10:12:22.635Z"
+      },
+      "viewers": {
+        "peak": 4341,
+        "num": 4341,
+        "active": 1479,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2083,
+        "users": 244
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/POC6D488qiQY",
+      "username": "jkt48_fera",
+      "slug": "ayo-masuk-261223161011",
+      "title": "Ayo masuk",
+      "image": "https://cdn.idn.app/livestream/e5e9b78454163f9b8a17467c265eeb1c.webp"
+    },
+    "points": 434,
+    "total_gifts": 434,
+    "c_gift": 1085000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Afera Thalia",
+      "nickname": "Fera",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/afera_thalia.webp",
+      "url": "fera",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
