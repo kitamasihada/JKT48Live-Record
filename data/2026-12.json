@@ -30671,5 +30671,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124007181798033367",
+    "data_id": "124007181798033367",
+    "slug": "Raisha23Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261223204237",
+    "room_id": 400718,
+    "type": "idn",
+    "created_at": "2026-12-23T15:17:30.116Z",
+    "live_info": {
+      "duration": 5688116,
+      "date": {
+        "start": "2026-12-23T13:42:42.000Z",
+        "end": "2026-12-23T15:17:30.116Z"
+      },
+      "viewers": {
+        "peak": 9237,
+        "num": 9237,
+        "active": 3082,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1991,
+        "users": 192
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+      "username": "jkt48_raisha",
+      "slug": "ayo-ngobrol-bareng-261223204237",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/dedf0c4846756bf6abfe79f80371d014.webp"
+    },
+    "points": 2902,
+    "total_gifts": 2902,
+    "c_gift": 7255000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Raisha Syifa Wardhana",
+      "nickname": "Raisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/raisha_syifa_wardhana.webp",
+      "url": "raisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100111798035041",
+    "data_id": "125100111798035041",
+    "slug": "Fritzy23Dec2026Part1",
+    "live_id": "21-10kan-261223211028",
+    "room_id": 510011,
+    "type": "idn",
+    "created_at": "2026-12-23T15:19:00.120Z",
+    "live_info": {
+      "duration": 4102120,
+      "date": {
+        "start": "2026-12-23T14:10:38.000Z",
+        "end": "2026-12-23T15:19:00.120Z"
+      },
+      "viewers": {
+        "peak": 14015,
+        "num": 14015,
+        "active": 4414,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5468,
+        "users": 516
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+      "username": "jkt48_fritzy",
+      "slug": "21-10kan-261223211028",
+      "title": "21.10kan?",
+      "image": "https://cdn.idn.app/livestream/de3b06d818cdfa398015a8557e2cad36.webp"
+    },
+    "points": 2402,
+    "total_gifts": 2402,
+    "c_gift": 6005000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fritzy Rosmerian",
+      "nickname": "Fritzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "url": "fritzy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
