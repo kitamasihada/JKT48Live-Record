@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24361 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 21.49 WIB
+Total: **24362 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 21.54 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24362</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8fd60cc60cabb4fac3cfdd302b700c08.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">23/12 21.22</td><td width="72" align="right">5233</td></tr>
 <tr><td width="28" align="right">24361</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/71e5dbfa3c79375593654c291aa2c233.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">23/12 20.03</td><td width="72" align="right">12723</td></tr>
 <tr><td width="28" align="right">24360</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fe93f7bbf3fe436bb88b57f0a69b7b01.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">KIRA KIRA GIRLS - 202…</td><td width="70">23/12 18.44</td><td width="72" align="right">449</td></tr>
 <tr><td width="28" align="right">24359</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a37962c52aa3dcecc6f986ca0452297c.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">23/12 19.37</td><td width="72" align="right">19305</td></tr>
