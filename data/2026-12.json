@@ -30579,5 +30579,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100161798032431",
+    "data_id": "125100161798032431",
+    "slug": "Levi23Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261223202701",
+    "room_id": 510016,
+    "type": "idn",
+    "created_at": "2026-12-23T15:07:24.074Z",
+    "live_info": {
+      "duration": 6018074,
+      "date": {
+        "start": "2026-12-23T13:27:06.000Z",
+        "end": "2026-12-23T15:07:24.074Z"
+      },
+      "viewers": {
+        "peak": 14390,
+        "num": 14390,
+        "active": 5024,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2008,
+        "users": 465
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
+      "username": "jkt48_levi",
+      "slug": "ayo-ngobrol-bareng-261223202701",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/c741bb63c9b6ef2f7a2c5f54dd2a6988.webp"
+    },
+    "points": 1065,
+    "total_gifts": 1065,
+    "c_gift": 2662500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Levia",
+      "nickname": "Levi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "url": "levi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182331798034873",
+    "data_id": "123182331798034873",
+    "slug": "Marsha23Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261223210745",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-23T15:08:42.075Z",
+    "live_info": {
+      "duration": 3651075,
+      "date": {
+        "start": "2026-12-23T14:07:51.000Z",
+        "end": "2026-12-23T15:08:42.075Z"
+      },
+      "viewers": {
+        "peak": 16522,
+        "num": 16522,
+        "active": 5551,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4128,
+        "users": 647
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-261223210745",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/7b7f535a17b88e7580ab164fb661a664.webp"
+    },
+    "points": 2699,
+    "total_gifts": 2699,
+    "c_gift": 6747500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
