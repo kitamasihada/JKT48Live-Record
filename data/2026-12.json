@@ -30993,5 +30993,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614521798042494",
+    "data_id": "124614521798042494",
+    "slug": "Anindya23Dec2026Part1",
+    "live_id": "hlo-261223231445",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2026-12-23T17:46:06.615Z",
+    "live_info": {
+      "duration": 5474615,
+      "date": {
+        "start": "2026-12-23T16:14:52.000Z",
+        "end": "2026-12-23T17:46:06.615Z"
+      },
+      "viewers": {
+        "peak": 8398,
+        "num": 8398,
+        "active": 2644,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3897,
+        "users": 321
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
+      "username": "jkt48_anindya",
+      "slug": "hlo-261223231445",
+      "title": "hlo",
+      "image": "https://cdn.idn.app/livestream/4814f740e34f57f2e6be443f5cafbc0a.webp"
+    },
+    "points": 2050,
+    "total_gifts": 2050,
+    "c_gift": 5125000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/anindya_ramadhani.webp",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
