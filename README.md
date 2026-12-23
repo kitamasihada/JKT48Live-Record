@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24355 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 18.58 WIB
+Total: **24357 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 19.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24357</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c9c51e07cfa406eabc75ff93f5863f8e.webp" width="56" alt="Muthe"></td><td width="56">Muthe</td><td width="90">Hi</td><td width="70">23/12 17.29</td><td width="72" align="right">12815</td></tr>
+<tr><td width="28" align="right">24356</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7ca8d172f5b5fa28561e188ca9743f65.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">Ayo ngobrol bareng!</td><td width="70">23/12 17.28</td><td width="72" align="right">10399</td></tr>
 <tr><td width="28" align="right">24355</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b7127c081b331a369e594ba76463e8f4.webp" width="56" alt="Elin"></td><td width="56">Elin</td><td width="90">Hai</td><td width="70">23/12 16.15</td><td width="72" align="right">4716</td></tr>
 <tr><td width="28" align="right">24354</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e5e9b78454163f9b8a17467c265eeb1c.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">23/12 16.10</td><td width="72" align="right">4341</td></tr>
 <tr><td width="28" align="right">24353</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/859fc83566b2dd2af45dcf1077b91a9a.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">TEMEN MAIN EP.4!!!</td><td width="70">23/12 15.52</td><td width="72" align="right">13342</td></tr>
