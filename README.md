@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24347 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 13.59 WIB
+Total: **24349 live** · Terbaru di atas, pertama di bawah · Diperbarui: 23/12/2026 14.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24349</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/797e763c7bf85b3dcbf013debe988766.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">23/12 12.59</td><td width="72" align="right">4695</td></tr>
+<tr><td width="28" align="right">24348</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/28ba09ed50f1da420f0cf016335f92a9.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">grem</td><td width="70">23/12 12.30</td><td width="72" align="right">7730</td></tr>
 <tr><td width="28" align="right">24347</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9bb3e63b3a036fbb5dd98e81a1d6a245.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">grem</td><td width="70">23/12 12.29</td><td width="72" align="right">16</td></tr>
 <tr><td width="28" align="right">24346</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e856e71980fb7508c4a2a0556c39e501.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">23/12 11.25</td><td width="72" align="right">1901</td></tr>
 <tr><td width="28" align="right">24345</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e67ba993c6f510f27f41c420175b62a8.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">23/12 10.52</td><td width="72" align="right">2007</td></tr>
