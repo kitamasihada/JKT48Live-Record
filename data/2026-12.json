@@ -31913,5 +31913,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470631798122362",
+    "data_id": "125470631798122362",
+    "slug": "Rilly24Dec2026Part1",
+    "live_id": "yaaaaassss-261224212548",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-12-24T14:27:44.361Z",
+    "live_info": {
+      "duration": 111361,
+      "date": {
+        "start": "2026-12-24T14:25:53.000Z",
+        "end": "2026-12-24T14:27:44.361Z"
+      },
+      "viewers": {
+        "peak": 132,
+        "num": 132,
+        "active": 109,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 13,
+        "users": 11
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+      "username": "jkt48_rilly",
+      "slug": "yaaaaassss-261224212548",
+      "title": "YAAAAASSSS\n",
+      "image": "https://cdn.idn.app/livestream/8bfa6c5ed544efa4e08c542f1e53077b.webp"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
