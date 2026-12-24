@@ -32465,5 +32465,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470731798125332",
+    "data_id": "125470731798125332",
+    "slug": "Intan24Dec2026Part1",
+    "live_id": "freekitiew-261224221521",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-12-24T16:50:02.815Z",
+    "live_info": {
+      "duration": 5676815,
+      "date": {
+        "start": "2026-12-24T15:15:26.000Z",
+        "end": "2026-12-24T16:50:02.815Z"
+      },
+      "viewers": {
+        "peak": 12339,
+        "num": 12339,
+        "active": 4514,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 7571,
+        "users": 675
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "username": "jkt48_intan",
+      "slug": "freekitiew-261224221521",
+      "title": "freekitiew",
+      "image": "https://cdn.idn.app/livestream/2e42f9960eced3266fd3af78eedc3932.webp"
+    },
+    "points": 7533,
+    "total_gifts": 7533,
+    "c_gift": 18832500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
