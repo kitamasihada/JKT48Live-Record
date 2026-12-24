@@ -31959,5 +31959,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470631798122518",
+    "data_id": "125470631798122518",
+    "slug": "Rilly24Dec2026Part2",
+    "live_id": "yaaaaassss-261224212830",
+    "room_id": 547063,
+    "type": "idn",
+    "created_at": "2026-12-24T14:29:32.368Z",
+    "live_info": {
+      "duration": 56368,
+      "date": {
+        "start": "2026-12-24T14:28:36.000Z",
+        "end": "2026-12-24T14:29:32.368Z"
+      },
+      "viewers": {
+        "peak": 70,
+        "num": 70,
+        "active": 58,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 14,
+        "users": 12
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+      "username": "jkt48_rilly",
+      "slug": "yaaaaassss-261224212830",
+      "title": "YAAAAASSSS\n",
+      "image": "https://cdn.idn.app/livestream/e7487b67d3b6f0ff83b63a7b49aff1c6.webp"
+    },
+    "points": 5,
+    "total_gifts": 5,
+    "c_gift": 12500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Bong Aprilli",
+      "nickname": "Rilly",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/bong_aprilli.webp",
+      "url": "rilly",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725751798118648",
+    "data_id": "125725751798118648",
+    "slug": "Rara24Dec2026Part1",
+    "live_id": "yooo-261224202355",
+    "room_id": 572575,
+    "type": "idn",
+    "created_at": "2026-12-24T14:30:08.371Z",
+    "live_info": {
+      "duration": 3968371,
+      "date": {
+        "start": "2026-12-24T13:24:00.000Z",
+        "end": "2026-12-24T14:30:08.371Z"
+      },
+      "viewers": {
+        "peak": 4261,
+        "num": 4261,
+        "active": 1487,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1572,
+        "users": 183
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+      "username": "jkt48_rara",
+      "slug": "yooo-261224202355",
+      "title": "Yooo",
+      "image": "https://cdn.idn.app/livestream/7b84f15b0f272047ea4b97df8642c625.webp"
+    },
+    "points": 1037,
+    "total_gifts": 1037,
+    "c_gift": 2592500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fatimah Azzahra",
+      "nickname": "Rara",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "url": "rara",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

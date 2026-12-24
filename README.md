@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24392 live** · Terbaru di atas, pertama di bawah · Diperbarui: 24/12/2026 21.29 WIB
+Total: **24394 live** · Terbaru di atas, pertama di bawah · Diperbarui: 24/12/2026 21.35 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24394</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7b84f15b0f272047ea4b97df8642c625.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Yooo</td><td width="70">24/12 20.24</td><td width="72" align="right">4261</td></tr>
+<tr><td width="28" align="right">24393</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e7487b67d3b6f0ff83b63a7b49aff1c6.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAAAAASSSS</td><td width="70">24/12 21.28</td><td width="72" align="right">70</td></tr>
 <tr><td width="28" align="right">24392</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8bfa6c5ed544efa4e08c542f1e53077b.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAAAAASSSS</td><td width="70">24/12 21.25</td><td width="72" align="right">132</td></tr>
 <tr><td width="28" align="right">24391</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6f348906a4ff0cebd126856827b78360.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">24/12 20.03</td><td width="72" align="right">8429</td></tr>
 <tr><td width="28" align="right">24390</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5c04e4bc1de1b8ebb170ccc5333dc7b9.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Princess imup</td><td width="70">24/12 19.01</td><td width="72" align="right">10468</td></tr>
