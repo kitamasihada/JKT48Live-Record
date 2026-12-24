@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24404 live** · Terbaru di atas, pertama di bawah · Diperbarui: 24/12/2026 23.59 WIB
+Total: **24406 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 00.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24406</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/068271261338c43eb9a7e61427a7bcbd.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">24/12 22.26</td><td width="72" align="right">5432</td></tr>
+<tr><td width="28" align="right">24405</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9ed69445a9049b7f8b56733b57eff9d1.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">24/12 22.30</td><td width="72" align="right">7807</td></tr>
 <tr><td width="28" align="right">24404</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2e42f9960eced3266fd3af78eedc3932.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">freekitiew</td><td width="70">24/12 22.15</td><td width="72" align="right">12339</td></tr>
 <tr><td width="28" align="right">24403</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/10a9a1bbc8a8ccfd8fc6692d2574e97f.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">24/12 22.31</td><td width="72" align="right">10564</td></tr>
 <tr><td width="28" align="right">24402</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/79c57ca840ebc0fd3230d752c0015be7.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">24/12 23.01</td><td width="72" align="right">3104</td></tr>
