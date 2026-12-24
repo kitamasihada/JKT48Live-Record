@@ -32603,5 +32603,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470661798130252",
+    "data_id": "125470661798130252",
+    "slug": "Mikaela24Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261224233720",
+    "room_id": 547066,
+    "type": "idn",
+    "created_at": "2026-12-24T17:44:44.979Z",
+    "live_info": {
+      "duration": 4039979,
+      "date": {
+        "start": "2026-12-24T16:37:25.000Z",
+        "end": "2026-12-24T17:44:44.979Z"
+      },
+      "viewers": {
+        "peak": 5679,
+        "num": 5679,
+        "active": 1978,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5096,
+        "users": 281
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/9CSt22Hi6AIV",
+      "username": "jkt48_mikaela",
+      "slug": "ayo-ngobrol-bareng-261224233720",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/9fb9a4ff60c06f409c305be4f8179704.webp"
+    },
+    "points": 3450,
+    "total_gifts": 3450,
+    "c_gift": 8625000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Mikaela Kusjanto",
+      "nickname": "Mikaela",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/mikaela_kusjanto.webp",
+      "url": "mikaela",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
