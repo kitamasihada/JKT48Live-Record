@@ -31223,5 +31223,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614811798098216",
+    "data_id": "124614811798098216",
+    "slug": "Michie24Dec2026Part1",
+    "live_id": "hai-guys-261224144319",
+    "room_id": 461481,
+    "type": "idn",
+    "created_at": "2026-12-24T09:15:18.894Z",
+    "live_info": {
+      "duration": 5513894,
+      "date": {
+        "start": "2026-12-24T07:43:25.000Z",
+        "end": "2026-12-24T09:15:18.894Z"
+      },
+      "viewers": {
+        "peak": 17790,
+        "num": 17790,
+        "active": 6176,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5099,
+        "users": 802
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "username": "jkt48_michie",
+      "slug": "hai-guys-261224144319",
+      "title": "hai guys",
+      "image": "https://cdn.idn.app/livestream/902a1c9c7c70678d9a72182085aa74f4.webp"
+    },
+    "points": 3925,
+    "total_gifts": 3925,
+    "c_gift": 9812500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Alexandra",
+      "nickname": "Michie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "url": "michie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614791798097874",
+    "data_id": "124614791798097874",
+    "slug": "Greesel24Dec2026Part1",
+    "live_id": "helow-261224143743",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2026-12-24T09:16:24.897Z",
+    "live_info": {
+      "duration": 5914897,
+      "date": {
+        "start": "2026-12-24T07:37:50.000Z",
+        "end": "2026-12-24T09:16:24.897Z"
+      },
+      "viewers": {
+        "peak": 15948,
+        "num": 15948,
+        "active": 4779,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3209,
+        "users": 536
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+      "username": "jkt48_greesel",
+      "slug": "helow-261224143743",
+      "title": "helow",
+      "image": "https://cdn.idn.app/livestream/5a4b8b14072f908c03a59555265e9ee6.webp"
+    },
+    "points": 2136,
+    "total_gifts": 2136,
+    "c_gift": 5340000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/greesella_adhalia.webp",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
