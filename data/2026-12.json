@@ -32833,5 +32833,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099851798133030",
+    "data_id": "125099851798133030",
+    "slug": "Aralie25Dec2026Part1",
+    "live_id": "absen-dulu-261225002338",
+    "room_id": 509985,
+    "type": "idn",
+    "created_at": "2026-12-24T19:06:45.290Z",
+    "live_info": {
+      "duration": 6183290,
+      "date": {
+        "start": "2026-12-24T17:23:42.000Z",
+        "end": "2026-12-24T19:06:45.290Z"
+      },
+      "viewers": {
+        "peak": 13390,
+        "num": 13390,
+        "active": 4055,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4406,
+        "users": 445
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
+      "username": "jkt48_aralie",
+      "slug": "absen-dulu-261225002338",
+      "title": "absen dulu ",
+      "image": "https://cdn.idn.app/livestream/3826df39f4627baa57b629737f63fd2e.webp"
+    },
+    "points": 1602,
+    "total_gifts": 1602,
+    "c_gift": 4005000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Abigail Rachel",
+      "nickname": "Aralie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "url": "aralie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100001798133012",
+    "data_id": "125100001798133012",
+    "slug": "Erine25Dec2026Part1",
+    "live_id": "hai-261225002322",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-12-24T19:06:45.290Z",
+    "live_info": {
+      "duration": 6197290,
+      "date": {
+        "start": "2026-12-24T17:23:28.000Z",
+        "end": "2026-12-24T19:06:45.290Z"
+      },
+      "viewers": {
+        "peak": 15867,
+        "num": 15867,
+        "active": 4687,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6001,
+        "users": 605
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+      "username": "jkt48_erine",
+      "slug": "hai-261225002322",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/c209ad719fb815018f789ff4404f9aaa.webp"
+    },
+    "points": 2377,
+    "total_gifts": 2377,
+    "c_gift": 5942500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
