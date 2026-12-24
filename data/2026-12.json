@@ -32787,5 +32787,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100641798131152",
+    "data_id": "125100641798131152",
+    "slug": "Nayla24Dec2026Part1",
+    "live_id": "habis-main-261224235225",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-24T18:26:03.123Z",
+    "live_info": {
+      "duration": 5613123,
+      "date": {
+        "start": "2026-12-24T16:52:30.000Z",
+        "end": "2026-12-24T18:26:03.123Z"
+      },
+      "viewers": {
+        "peak": 6927,
+        "num": 6927,
+        "active": 2519,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2923,
+        "users": 282
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "habis-main-261224235225",
+      "title": "Habis main ",
+      "image": "https://cdn.idn.app/livestream/5675589a38bcb13c20045323ab5ec635.webp"
+    },
+    "points": 1348,
+    "total_gifts": 1348,
+    "c_gift": 3370000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
