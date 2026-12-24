@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24381 live** · Terbaru di atas, pertama di bawah · Diperbarui: 24/12/2026 18.53 WIB
+Total: **24382 live** · Terbaru di atas, pertama di bawah · Diperbarui: 24/12/2026 18.59 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24382</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f04b044ecd382030f2ecfdb1a9e2a085.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">24/12 17.11</td><td width="72" align="right">6614</td></tr>
 <tr><td width="28" align="right">24381</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3d8f185472c6f091c159f493f6c7862f.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">24/12 16.59</td><td width="72" align="right">5114</td></tr>
 <tr><td width="28" align="right">24380</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/46326936b6af84816acc8bd90e5bb309.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">haii</td><td width="70">24/12 16.30</td><td width="72" align="right">6363</td></tr>
 <tr><td width="28" align="right">24379</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/05f41287466fae8f04fcd7ac985c6f53.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">🙌🏻</td><td width="70">24/12 16.08</td><td width="72" align="right">6776</td></tr>
