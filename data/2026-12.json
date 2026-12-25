@@ -32971,5 +32971,44 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "115100711798180184",
+    "data_id": "115100711798180184",
+    "slug": "Nala25Dec2026Part1",
+    "live_id": "sr_510071_1798180140",
+    "room_id": 510071,
+    "type": "showroom",
+    "created_at": "2026-12-25T07:10:36.339Z",
+    "live_info": {
+      "duration": 2496339,
+      "date": {
+        "start": "2026-12-25T06:29:00.000Z",
+        "end": "2026-12-25T07:10:36.339Z"
+      },
+      "viewers": {
+        "peak": 7197,
+        "num": 7197,
+        "active": 7197,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1315,
+        "users": 454
+      }
+    },
+    "points": 9197,
+    "total_gifts": 9197,
+    "c_gift": 1050849,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Shabilqis Naila",
+      "nickname": "Nala",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "url": "nala",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
