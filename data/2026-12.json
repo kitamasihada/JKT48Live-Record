@@ -33110,21 +33110,21 @@
     "live_id": "hi-261225154413",
     "room_id": 572576,
     "type": "idn",
-    "created_at": "2026-12-25T09:54:07.765Z",
+    "created_at": "2026-12-25T10:04:13.812Z",
     "live_info": {
-      "duration": 4189765,
+      "duration": 4795812,
       "date": {
         "start": "2026-12-25T08:44:18.000Z",
-        "end": "2026-12-25T09:54:07.765Z"
+        "end": "2026-12-25T10:04:13.812Z"
       },
       "viewers": {
-        "peak": 4057,
-        "num": 4057,
+        "peak": 4784,
+        "num": 4784,
         "active": 1737,
         "is_excitement": false
       },
       "comments": {
-        "num": 3645,
+        "num": 3735,
         "users": 307
       }
     },

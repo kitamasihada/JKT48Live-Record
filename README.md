@@ -1,13 +1,13 @@
 # JKT48 Live History
 
-Total: **24418 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 17.04 WIB
+Total: **24418 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 17.09 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
-<tr><td width="28" align="right">24418</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7dcc480d675eb40c0ee251e7fcb59138.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">25/12 15.44</td><td width="72" align="right">4057</td></tr>
+<tr><td width="28" align="right">24418</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7dcc480d675eb40c0ee251e7fcb59138.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">25/12 15.44</td><td width="72" align="right">4784</td></tr>
 <tr><td width="28" align="right">24417</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/67dbc61a617870bed37fd8c90044d5f8.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Halllooo</td><td width="70">25/12 15.00</td><td width="72" align="right">3380</td></tr>
 <tr><td width="28" align="right">24416</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8a5aa49c06766f6ae2d5d98719ee8f00.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">25/12 15.05</td><td width="72" align="right">3009</td></tr>
 <tr><td width="28" align="right">24415</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_<wbr>naila.webp" width="56" alt="Nala"></td><td width="56">Nala</td><td width="90">-</td><td width="70">25/12 13.29</td><td width="72" align="right">7197</td></tr>
