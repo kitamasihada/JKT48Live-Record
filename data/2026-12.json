@@ -33654,5 +33654,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182301798204268",
+    "data_id": "123182301798204268",
+    "slug": "Kathrina25Dec2026Part1",
+    "live_id": "temenin-pergi-261225201057",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2026-12-25T14:15:14.790Z",
+    "live_info": {
+      "duration": 3852790,
+      "date": {
+        "start": "2026-12-25T13:11:02.000Z",
+        "end": "2026-12-25T14:15:14.790Z"
+      },
+      "viewers": {
+        "peak": 10181,
+        "num": 10181,
+        "active": 4580,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3393,
+        "users": 464
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "temenin-pergi-261225201057",
+      "title": "temenin pergi",
+      "image": "https://cdn.idn.app/livestream/3c4cc88cf06ce141f5584755a1087a07.webp"
+    },
+    "points": 3067,
+    "total_gifts": 3067,
+    "c_gift": 7667500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182321798202756",
+    "data_id": "123182321798202756",
+    "slug": "Lulu25Dec2026Part1",
+    "live_id": "mlm-261225194546",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-12-25T14:16:56.796Z",
+    "live_info": {
+      "duration": 5465796,
+      "date": {
+        "start": "2026-12-25T12:45:51.000Z",
+        "end": "2026-12-25T14:16:56.796Z"
+      },
+      "viewers": {
+        "peak": 9209,
+        "num": 9209,
+        "active": 3624,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3541,
+        "users": 373
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+      "username": "jkt48_lulu",
+      "slug": "mlm-261225194546",
+      "title": "mlm",
+      "image": "https://cdn.idn.app/livestream/e8db0d7d17774789666c65b3a97fc3f9.webp"
+    },
+    "points": 1893,
+    "total_gifts": 1893,
+    "c_gift": 4732500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24429 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 21.14 WIB
+Total: **24431 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 21.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24431</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e8db0d7d17774789666c65b3a97fc3f9.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">mlm</td><td width="70">25/12 19.45</td><td width="72" align="right">9209</td></tr>
+<tr><td width="28" align="right">24430</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3c4cc88cf06ce141f5584755a1087a07.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">temenin pergi</td><td width="70">25/12 20.11</td><td width="72" align="right">10181</td></tr>
 <tr><td width="28" align="right">24429</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2e6a43e69d986ff22b19ac3162ba369c.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Kangen maira?, join a…</td><td width="70">25/12 19.42</td><td width="72" align="right">5886</td></tr>
 <tr><td width="28" align="right">24428</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4f62c513ce8823b8e848313fdf6d735b.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">25/12 19.30</td><td width="72" align="right">5703</td></tr>
 <tr><td width="28" align="right">24427</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/db75e098ea409fe48b54a69219b39fc8.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">25/12 19.58</td><td width="72" align="right">3833</td></tr>
