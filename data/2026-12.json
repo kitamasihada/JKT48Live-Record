@@ -33976,5 +33976,44 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "114007131798214445",
+    "data_id": "114007131798214445",
+    "slug": "Lia25Dec2026Part1",
+    "live_id": "sr_400713_1798214394",
+    "room_id": 400713,
+    "type": "showroom",
+    "created_at": "2026-12-25T17:27:33.524Z",
+    "live_info": {
+      "duration": 5259524,
+      "date": {
+        "start": "2026-12-25T15:59:54.000Z",
+        "end": "2026-12-25T17:27:33.524Z"
+      },
+      "viewers": {
+        "peak": 6032,
+        "num": 6032,
+        "active": 6032,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1444,
+        "users": 150
+      }
+    },
+    "points": 16794,
+    "total_gifts": 16794,
+    "c_gift": 1918882,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Aurellia",
+      "nickname": "Lia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurellia.webp",
+      "url": "lia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
