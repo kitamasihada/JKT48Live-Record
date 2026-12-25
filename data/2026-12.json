@@ -34061,5 +34061,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100131798215633",
+    "data_id": "125100131798215633",
+    "slug": "Trisha25Dec2026Part1",
+    "live_id": "haai-261225232021",
+    "room_id": 510013,
+    "type": "idn",
+    "created_at": "2026-12-25T18:05:27.659Z",
+    "live_info": {
+      "duration": 6301659,
+      "date": {
+        "start": "2026-12-25T16:20:26.000Z",
+        "end": "2026-12-25T18:05:27.659Z"
+      },
+      "viewers": {
+        "peak": 19085,
+        "num": 19085,
+        "active": 4886,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4943,
+        "users": 669
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/equ1oZqbsyJW",
+      "username": "jkt48_trisha",
+      "slug": "haai-261225232021",
+      "title": "haai",
+      "image": "https://cdn.idn.app/livestream/6786e48679ad77bbc6573860adab9ccf.webp"
+    },
+    "points": 3924,
+    "total_gifts": 3924,
+    "c_gift": 9810000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jazzlyn Trisha",
+      "nickname": "Trisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "url": "trisha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125099921798215897",
+    "data_id": "125099921798215897",
+    "slug": "Delynn25Dec2026Part1",
+    "live_id": "xmas-261225232440",
+    "room_id": 509992,
+    "type": "idn",
+    "created_at": "2026-12-25T18:06:45.663Z",
+    "live_info": {
+      "duration": 6113663,
+      "date": {
+        "start": "2026-12-25T16:24:52.000Z",
+        "end": "2026-12-25T18:06:45.663Z"
+      },
+      "viewers": {
+        "peak": 19438,
+        "num": 19438,
+        "active": 5247,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4425,
+        "users": 691
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
+      "username": "jkt48_delynn",
+      "slug": "xmas-261225232440",
+      "title": "Xmas",
+      "image": "https://cdn.idn.app/livestream/8ce976c13f287a072c8a5417d38d9940.webp"
+    },
+    "points": 2600,
+    "total_gifts": 2600,
+    "c_gift": 6500000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Adeline Wijaya",
+      "nickname": "Delynn",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/adeline_wijaya.webp",
+      "url": "delynn",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
