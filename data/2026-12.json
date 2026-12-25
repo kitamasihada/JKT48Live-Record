@@ -33746,5 +33746,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725731798206758",
+    "data_id": "125725731798206758",
+    "slug": "Bella25Dec2026Part1",
+    "live_id": "hellooo-261225205229",
+    "room_id": 572573,
+    "type": "idn",
+    "created_at": "2026-12-25T15:24:51.043Z",
+    "live_info": {
+      "duration": 5537043,
+      "date": {
+        "start": "2026-12-25T13:52:34.000Z",
+        "end": "2026-12-25T15:24:51.043Z"
+      },
+      "viewers": {
+        "peak": 7636,
+        "num": 7636,
+        "active": 2878,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2482,
+        "users": 378
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+      "username": "jkt48_bella",
+      "slug": "hellooo-261225205229",
+      "title": "Hellooo",
+      "image": "https://cdn.idn.app/livestream/e825d1c5158adcfdd73bccbcbd2823dc.webp"
+    },
+    "points": 1138,
+    "total_gifts": 1138,
+    "c_gift": 2845000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Christabella Bonita",
+      "nickname": "Bella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "url": "bella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781798205990",
+    "data_id": "124614781798205990",
+    "slug": "Gracie25Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261225203942",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-25T15:27:51.054Z",
+    "live_info": {
+      "duration": 6484054,
+      "date": {
+        "start": "2026-12-25T13:39:47.000Z",
+        "end": "2026-12-25T15:27:51.054Z"
+      },
+      "viewers": {
+        "peak": 12857,
+        "num": 12857,
+        "active": 5145,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5741,
+        "users": 753
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "ayo-ngobrol-bareng-261225203942",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/f2160b08048867b11771f67812b211e3.webp"
+    },
+    "points": 14288,
+    "total_gifts": 14288,
+    "c_gift": 35720000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
