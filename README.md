@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24427 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 20.49 WIB
+Total: **24429 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 20.54 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24429</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2e6a43e69d986ff22b19ac3162ba369c.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Kangen maira?, join a…</td><td width="70">25/12 19.42</td><td width="72" align="right">5886</td></tr>
+<tr><td width="28" align="right">24428</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4f62c513ce8823b8e848313fdf6d735b.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">25/12 19.30</td><td width="72" align="right">5703</td></tr>
 <tr><td width="28" align="right">24427</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/db75e098ea409fe48b54a69219b39fc8.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">25/12 19.58</td><td width="72" align="right">3833</td></tr>
 <tr><td width="28" align="right">24426</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3ad9817f3b366d1ed85008dfd57d30fb.webp" width="56" alt="Eli"></td><td width="56">Eli</td><td width="90">Annyeong</td><td width="70">25/12 18.03</td><td width="72" align="right">8919</td></tr>
 <tr><td width="28" align="right">24425</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0d7227c31fc1bb33bcfef30698c256f2.webp" width="56" alt="Cynthia"></td><td width="56">Cynthia</td><td width="90">Ayo ngobrol bareng!</td><td width="70">25/12 17.35</td><td width="72" align="right">11346</td></tr>
