@@ -33378,5 +33378,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725741798193083",
+    "data_id": "125725741798193083",
+    "slug": "Fahira25Dec2026Part1",
+    "live_id": "princess-imup-261225170435",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-25T11:53:32.254Z",
+    "live_info": {
+      "duration": 6532254,
+      "date": {
+        "start": "2026-12-25T10:04:40.000Z",
+        "end": "2026-12-25T11:53:32.254Z"
+      },
+      "viewers": {
+        "peak": 10538,
+        "num": 10538,
+        "active": 3393,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4025,
+        "users": 433
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "princess-imup-261225170435",
+      "title": "Princess imup",
+      "image": "https://cdn.idn.app/livestream/ed7e5cf307bcc12dfd81b4dff560222b.webp"
+    },
+    "points": 1226,
+    "total_gifts": 1226,
+    "c_gift": 3065000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
