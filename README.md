@@ -1,15 +1,15 @@
 # JKT48 Live History
 
-Total: **24422 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 18.19 WIB
+Total: **24422 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 18.24 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
-<tr><td width="28" align="right">24422</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e192f9981acc6bf549305a33650a244c.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">25/12 16.22</td><td width="72" align="right">14001</td></tr>
-<tr><td width="28" align="right">24421</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c0c5f5364d41179f814409a850f64bbf.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">25/12 16.22</td><td width="72" align="right">13939</td></tr>
-<tr><td width="28" align="right">24420</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c4e324625c4447658ec84bafbd1d3db1.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">25/12 17.40</td><td width="72" align="right">3859</td></tr>
+<tr><td width="28" align="right">24422</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c4e324625c4447658ec84bafbd1d3db1.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">25/12 17.40</td><td width="72" align="right">10429</td></tr>
+<tr><td width="28" align="right">24421</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e192f9981acc6bf549305a33650a244c.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">25/12 16.22</td><td width="72" align="right">14001</td></tr>
+<tr><td width="28" align="right">24420</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c0c5f5364d41179f814409a850f64bbf.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">25/12 16.22</td><td width="72" align="right">13939</td></tr>
 <tr><td width="28" align="right">24419</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6cfc42d54542c914e66b758ed5692f65.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">25/12 16.29</td><td width="72" align="right">6201</td></tr>
 <tr><td width="28" align="right">24418</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7dcc480d675eb40c0ee251e7fcb59138.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">25/12 15.44</td><td width="72" align="right">4784</td></tr>
 <tr><td width="28" align="right">24417</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/67dbc61a617870bed37fd8c90044d5f8.webp" width="56" alt="Rara"></td><td width="56">Rara</td><td width="90">Halllooo</td><td width="70">25/12 15.00</td><td width="72" align="right">3380</td></tr>
