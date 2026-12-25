@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24415 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 15.44 WIB
+Total: **24416 live** · Terbaru di atas, pertama di bawah · Diperbarui: 25/12/2026 15.49 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24416</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8a5aa49c06766f6ae2d5d98719ee8f00.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">hi</td><td width="70">25/12 15.05</td><td width="72" align="right">3009</td></tr>
 <tr><td width="28" align="right">24415</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_<wbr>naila.webp" width="56" alt="Nala"></td><td width="56">Nala</td><td width="90">-</td><td width="70">25/12 13.29</td><td width="72" align="right">7197</td></tr>
 <tr><td width="28" align="right">24414</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/753a9d2e6a2270700d9d77a2880483b8.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">merry christmas</td><td width="70">25/12 11.34</td><td width="72" align="right">4940</td></tr>
 <tr><td width="28" align="right">24413</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c209ad719fb815018f789ff4404f9aaa.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">25/12 00.23</td><td width="72" align="right">15867</td></tr>
