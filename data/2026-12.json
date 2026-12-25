@@ -33056,5 +33056,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725751798185643",
+    "data_id": "125725751798185643",
+    "slug": "Rara25Dec2026Part1",
+    "live_id": "halllooo-261225150030",
+    "room_id": 572575,
+    "type": "idn",
+    "created_at": "2026-12-25T09:05:43.501Z",
+    "live_info": {
+      "duration": 3907501,
+      "date": {
+        "start": "2026-12-25T08:00:36.000Z",
+        "end": "2026-12-25T09:05:43.501Z"
+      },
+      "viewers": {
+        "peak": 3380,
+        "num": 3380,
+        "active": 1264,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1204,
+        "users": 175
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+      "username": "jkt48_rara",
+      "slug": "halllooo-261225150030",
+      "title": "Halllooo",
+      "image": "https://cdn.idn.app/livestream/67dbc61a617870bed37fd8c90044d5f8.webp"
+    },
+    "points": 1013,
+    "total_gifts": 1013,
+    "c_gift": 2532500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fatimah Azzahra",
+      "nickname": "Rara",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "url": "rara",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
