@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24474 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 00.14 WIB
+Total: **24475 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 00.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24475</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/95086c0d2d08243c5fd748602689650e.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">P</td><td width="70">26/12 22.39</td><td width="72" align="right">9993</td></tr>
 <tr><td width="28" align="right">24474</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7480d4a5eccc8212ab9dd8f27a30ca94.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haiii</td><td width="70">26/12 22.07</td><td width="72" align="right">22316</td></tr>
 <tr><td width="28" align="right">24473</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_<wbr>sinambela.webp" width="56" alt="Olla"></td><td width="56">Olla</td><td width="90">-</td><td width="70">26/12 21.43</td><td width="72" align="right">5497</td></tr>
 <tr><td width="28" align="right">24472</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8aa76dfda5aa91d6d29272e20e1f49b9.webp" width="56" alt="Nayla"></td><td width="56">Nayla</td><td width="90">Habis main</td><td width="70">26/12 22.06</td><td width="72" align="right">13227</td></tr>

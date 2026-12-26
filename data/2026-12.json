@@ -35710,5 +35710,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100701798299576",
+    "data_id": "125100701798299576",
+    "slug": "Ribka26Dec2026Part1",
+    "live_id": "p-261226223931",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-12-26T17:14:37.179Z",
+    "live_info": {
+      "duration": 5703179,
+      "date": {
+        "start": "2026-12-26T15:39:34.000Z",
+        "end": "2026-12-26T17:14:37.179Z"
+      },
+      "viewers": {
+        "peak": 9993,
+        "num": 9993,
+        "active": 3554,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2656,
+        "users": 408
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
+      "username": "jkt48_ribka",
+      "slug": "p-261226223931",
+      "title": "P",
+      "image": "https://cdn.idn.app/livestream/95086c0d2d08243c5fd748602689650e.webp"
+    },
+    "points": 1479,
+    "total_gifts": 1479,
+    "c_gift": 3697500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
