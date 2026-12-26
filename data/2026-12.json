@@ -35027,5 +35027,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182301798291776",
+    "data_id": "123182301798291776",
+    "slug": "Kathrina26Dec2026Part1",
+    "live_id": "temenin-pergi-261226202928",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2026-12-26T14:32:36.649Z",
+    "live_info": {
+      "duration": 3782649,
+      "date": {
+        "start": "2026-12-26T13:29:34.000Z",
+        "end": "2026-12-26T14:32:36.649Z"
+      },
+      "viewers": {
+        "peak": 8876,
+        "num": 8876,
+        "active": 3761,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2869,
+        "users": 441
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "temenin-pergi-261226202928",
+      "title": "temenin pergi",
+      "image": "https://cdn.idn.app/livestream/fbd5bf4c794898c5e85ac8bb984bbedd.webp"
+    },
+    "points": 1780,
+    "total_gifts": 1780,
+    "c_gift": 4450000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
