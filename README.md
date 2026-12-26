@@ -1,12 +1,18 @@
 # JKT48 Live History
 
-Total: **24450 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 19.19 WIB
+Total: **24456 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 19.24 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24456</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/12eb83171349d8d259fc7a614b9c56d8.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 18.28</td><td width="72" align="right">4137</td></tr>
+<tr><td width="28" align="right">24455</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/986f0f1fd0d31dcc488b2b5d0256abec.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">26/12 18.20</td><td width="72" align="right">11034</td></tr>
+<tr><td width="28" align="right">24454</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/decf272f2421a78b1df947faa8928467.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 18.20</td><td width="72" align="right">10150</td></tr>
+<tr><td width="28" align="right">24453</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/593eaa52ff09b6c2ab3a4b46da9938ee.webp" width="56" alt="Rilly"></td><td width="56">Rilly</td><td width="90">YAUR</td><td width="70">26/12 18.20</td><td width="72" align="right">4945</td></tr>
+<tr><td width="28" align="right">24452</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/a3b68cd88442d09dbbc64a6c4c0c5039.webp" width="56" alt="Giaa"></td><td width="56">Giaa</td><td width="90">p</td><td width="70">26/12 18.19</td><td width="72" align="right">5335</td></tr>
+<tr><td width="28" align="right">24451</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2bcbaaa01e0d03783ee3bcfc7e88700d.webp" width="56" alt="Virgi"></td><td width="56">Virgi</td><td width="90">iya</td><td width="70">26/12 18.21</td><td width="72" align="right">8167</td></tr>
 <tr><td width="28" align="right">24450</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/31f36b217aa066050ac6c5e68ceaa1c7.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Kangen maira?, join a…</td><td width="70">26/12 18.20</td><td width="72" align="right">565</td></tr>
 <tr><td width="28" align="right">24449</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/96d82f0acda9c463f1c5dc3885a8db54.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">KIRA KIRA GIRLS - 202…</td><td width="70">26/12 13.42</td><td width="72" align="right">567</td></tr>
 <tr><td width="28" align="right">24448</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d1c7b9556f6115b75a66b76e341e7bdc.webp" width="56" alt="Elin"></td><td width="56">Elin</td><td width="90">Yowww</td><td width="70">26/12 15.32</td><td width="72" align="right">1704</td></tr>
