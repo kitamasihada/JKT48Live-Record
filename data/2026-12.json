@@ -35349,5 +35349,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725761798294878",
+    "data_id": "125725761798294878",
+    "slug": "Maxine26Dec2026Part1",
+    "live_id": "terimakaci-kkg-261226212108",
+    "room_id": 572576,
+    "type": "idn",
+    "created_at": "2026-12-26T15:55:36.903Z",
+    "live_info": {
+      "duration": 5664903,
+      "date": {
+        "start": "2026-12-26T14:21:12.000Z",
+        "end": "2026-12-26T15:55:36.903Z"
+      },
+      "viewers": {
+        "peak": 8617,
+        "num": 8617,
+        "active": 2219,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5283,
+        "users": 341
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+      "username": "jkt48_maxine",
+      "slug": "terimakaci-kkg-261226212108",
+      "title": "terimakaci KKG 🥺💓",
+      "image": "https://cdn.idn.app/livestream/ce087ddd89f91c665b9a3f1b4fb03b66.webp"
+    },
+    "points": 1521,
+    "total_gifts": 1521,
+    "c_gift": 3802500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Maxine Faye",
+      "nickname": "Maxine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "url": "maxine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
