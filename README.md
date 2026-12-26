@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24460 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 21.34 WIB
+Total: **24461 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 21.39 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24461</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/17b3ce5b037bd192a718f7cb24c63673.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">temenin mam taichan</td><td width="70">26/12 19.51</td><td width="72" align="right">11904</td></tr>
 <tr><td width="28" align="right">24460</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fbd5bf4c794898c5e85ac8bb984bbedd.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">temenin pergi</td><td width="70">26/12 20.29</td><td width="72" align="right">8876</td></tr>
 <tr><td width="28" align="right">24459</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9f0903b0f08d69e3eac0392dc7470da7.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Pertaruhan Cinta - 20…</td><td width="70">26/12 18.43</td><td width="72" align="right">2096</td></tr>
 <tr><td width="28" align="right">24458</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d6a25588209278583cc390f2336fedbc.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">26/12 18.25</td><td width="72" align="right">8400</td></tr>
