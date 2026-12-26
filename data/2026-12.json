@@ -34245,5 +34245,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614661798268234",
+    "data_id": "124614661798268234",
+    "slug": "Danella26Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261226135706",
+    "room_id": 461466,
+    "type": "idn",
+    "created_at": "2026-12-26T07:04:02.478Z",
+    "live_info": {
+      "duration": 410478,
+      "date": {
+        "start": "2026-12-26T06:57:12.000Z",
+        "end": "2026-12-26T07:04:02.478Z"
+      },
+      "viewers": {
+        "peak": 558,
+        "num": 558,
+        "active": 315,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 53,
+        "users": 29
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+      "username": "jkt48_danella",
+      "slug": "ayo-ngobrol-bareng-261226135706",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/dd120b67fd09a967076e1c8a55526c0e.webp"
+    },
+    "points": 25,
+    "total_gifts": 25,
+    "c_gift": 62500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Dena Natalia",
+      "nickname": "Danella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/dena_natalia.webp",
+      "url": "danella",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614651798268024",
+    "data_id": "124614651798268024",
+    "slug": "Daisy26Dec2026Part1",
+    "live_id": "hiii-261226135331",
+    "room_id": 461465,
+    "type": "idn",
+    "created_at": "2026-12-26T07:04:14.478Z",
+    "live_info": {
+      "duration": 637478,
+      "date": {
+        "start": "2026-12-26T06:53:37.000Z",
+        "end": "2026-12-26T07:04:14.478Z"
+      },
+      "viewers": {
+        "peak": 1291,
+        "num": 1291,
+        "active": 521,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 69,
+        "users": 21
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
+      "username": "jkt48_daisy",
+      "slug": "hiii-261226135331",
+      "title": "hiii",
+      "image": "https://cdn.idn.app/livestream/47339b637f31c69b68c5f71ba84dd83f.webp"
+    },
+    "points": 35,
+    "total_gifts": 35,
+    "c_gift": 87500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Desy Natalia",
+      "nickname": "Daisy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/desy_natalia.webp",
+      "url": "daisy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614811798267994",
+    "data_id": "124614811798267994",
+    "slug": "Michie26Dec2026Part1",
+    "live_id": "hai-guys-261226135257",
+    "room_id": 461481,
+    "type": "idn",
+    "created_at": "2026-12-26T07:04:44.480Z",
+    "live_info": {
+      "duration": 695480,
+      "date": {
+        "start": "2026-12-26T06:53:09.000Z",
+        "end": "2026-12-26T07:04:44.480Z"
+      },
+      "viewers": {
+        "peak": 4428,
+        "num": 4428,
+        "active": 2078,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 849,
+        "users": 255
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "username": "jkt48_michie",
+      "slug": "hai-guys-261226135257",
+      "title": "hai guys",
+      "image": "https://cdn.idn.app/livestream/84bdaecef02304228956f92b7fa859fa.webp"
+    },
+    "points": 246,
+    "total_gifts": 246,
+    "c_gift": 615000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Alexandra",
+      "nickname": "Michie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "url": "michie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24442 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 14.04 WIB
+Total: **24445 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 14.08 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24445</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/84bdaecef02304228956f92b7fa859fa.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">26/12 13.53</td><td width="72" align="right">4428</td></tr>
+<tr><td width="28" align="right">24444</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/47339b637f31c69b68c5f71ba84dd83f.webp" width="56" alt="Daisy"></td><td width="56">Daisy</td><td width="90">hiii</td><td width="70">26/12 13.53</td><td width="72" align="right">1291</td></tr>
+<tr><td width="28" align="right">24443</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/dd120b67fd09a967076e1c8a55526c0e.webp" width="56" alt="Danella"></td><td width="56">Danella</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 13.57</td><td width="72" align="right">558</td></tr>
 <tr><td width="28" align="right">24442</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2a2939b09332c38651bdafed681fa614.webp" width="56" alt="Eli"></td><td width="56">Eli</td><td width="90">Annyeong</td><td width="70">26/12 11.23</td><td width="72" align="right">7536</td></tr>
 <tr><td width="28" align="right">24441</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cfa8759aeb275e9652ed7ca6bef53a33.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 10.48</td><td width="72" align="right">8905</td></tr>
 <tr><td width="28" align="right">24440</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8ce976c13f287a072c8a5417d38d9940.webp" width="56" alt="Delynn"></td><td width="56">Delynn</td><td width="90">Xmas</td><td width="70">25/12 23.24</td><td width="72" align="right">19438</td></tr>
