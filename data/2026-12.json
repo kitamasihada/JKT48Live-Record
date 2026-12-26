@@ -34567,5 +34567,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470641798284023",
+    "data_id": "125470641798284023",
+    "slug": "Maira26Dec2026Part1",
+    "live_id": "kangen-maira-join-aja-261226182010",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2026-12-26T11:23:59.778Z",
+    "live_info": {
+      "duration": 220778,
+      "date": {
+        "start": "2026-12-26T11:20:19.000Z",
+        "end": "2026-12-26T11:23:59.778Z"
+      },
+      "viewers": {
+        "peak": 565,
+        "num": 565,
+        "active": 251,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 21,
+        "users": 16
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+      "username": "jkt48_maira",
+      "slug": "kangen-maira-join-aja-261226182010",
+      "title": "Kangen maira?, join aja",
+      "image": "https://cdn.idn.app/livestream/31f36b217aa066050ac6c5e68ceaa1c7.webp"
+    },
+    "points": 0,
+    "total_gifts": 0,
+    "c_gift": 0,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
