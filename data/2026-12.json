@@ -35533,5 +35533,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614631798297674",
+    "data_id": "124614631798297674",
+    "slug": "Cynthia26Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261226220746",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-12-26T16:38:55.033Z",
+    "live_info": {
+      "duration": 5463033,
+      "date": {
+        "start": "2026-12-26T15:07:52.000Z",
+        "end": "2026-12-26T16:38:55.033Z"
+      },
+      "viewers": {
+        "peak": 11985,
+        "num": 11985,
+        "active": 3596,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1673,
+        "users": 226
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+      "username": "jkt48_cynthia",
+      "slug": "ayo-ngobrol-bareng-261226220746",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/a147b8cb6237d486f868653ca0fe9634.webp"
+    },
+    "points": 851,
+    "total_gifts": 851,
+    "c_gift": 2127500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100641798297608",
+    "data_id": "125100641798297608",
+    "slug": "Nayla26Dec2026Part1",
+    "live_id": "habis-main-261226220639",
+    "room_id": 510064,
+    "type": "idn",
+    "created_at": "2026-12-26T16:41:31.036Z",
+    "live_info": {
+      "duration": 5686036,
+      "date": {
+        "start": "2026-12-26T15:06:45.000Z",
+        "end": "2026-12-26T16:41:31.036Z"
+      },
+      "viewers": {
+        "peak": 13227,
+        "num": 13227,
+        "active": 3278,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1124,
+        "users": 258
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+      "username": "jkt48_nayla",
+      "slug": "habis-main-261226220639",
+      "title": "Habis main ",
+      "image": "https://cdn.idn.app/livestream/8aa76dfda5aa91d6d29272e20e1f49b9.webp"
+    },
+    "points": 2293,
+    "total_gifts": 2293,
+    "c_gift": 5732500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nayla Suji Aurelia",
+      "nickname": "Nayla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_suji_aurelia.webp",
+      "url": "nayla",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
