@@ -35625,5 +35625,90 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "113182221798296252",
+    "data_id": "113182221798296252",
+    "slug": "Olla26Dec2026Part1",
+    "live_id": "sr_318222_1798296222",
+    "room_id": 318222,
+    "type": "showroom",
+    "created_at": "2026-12-26T16:45:07.046Z",
+    "live_info": {
+      "duration": 7285046,
+      "date": {
+        "start": "2026-12-26T14:43:42.000Z",
+        "end": "2026-12-26T16:45:07.046Z"
+      },
+      "viewers": {
+        "peak": 5497,
+        "num": 5497,
+        "active": 5497,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2628,
+        "users": 210
+      }
+    },
+    "points": 10342,
+    "total_gifts": 10342,
+    "c_gift": 1181677,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Febriola Sinambela",
+      "nickname": "Olla",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/febriola_sinambela.webp",
+      "url": "olla",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100131798297674",
+    "data_id": "125100131798297674",
+    "slug": "Trisha26Dec2026Part1",
+    "live_id": "haiii-261226220748",
+    "room_id": 510013,
+    "type": "idn",
+    "created_at": "2026-12-26T16:47:13.049Z",
+    "live_info": {
+      "duration": 5959049,
+      "date": {
+        "start": "2026-12-26T15:07:54.000Z",
+        "end": "2026-12-26T16:47:13.049Z"
+      },
+      "viewers": {
+        "peak": 22316,
+        "num": 22316,
+        "active": 5766,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4174,
+        "users": 693
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/equ1oZqbsyJW",
+      "username": "jkt48_trisha",
+      "slug": "haiii-261226220748",
+      "title": "haiii",
+      "image": "https://cdn.idn.app/livestream/7480d4a5eccc8212ab9dd8f27a30ca94.webp"
+    },
+    "points": 818,
+    "total_gifts": 818,
+    "c_gift": 2045000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jazzlyn Trisha",
+      "nickname": "Trisha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/jazzlyn_trisha.webp",
+      "url": "trisha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
