@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24463 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 22.39 WIB
+Total: **24464 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 22.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24464</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/9edeed9fabf0c2f58aba00ec11be608d.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">hai</td><td width="70">26/12 21.04</td><td width="72" align="right">10780</td></tr>
 <tr><td width="28" align="right">24463</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/fd866431c7dc4109bede11196540b84a.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">abis vc</td><td width="70">26/12 20.51</td><td width="72" align="right">9554</td></tr>
 <tr><td width="28" align="right">24462</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/72bdaadc4ff41947b43b02c279734eba.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Princess imup</td><td width="70">26/12 20.35</td><td width="72" align="right">10462</td></tr>
 <tr><td width="28" align="right">24461</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/17b3ce5b037bd192a718f7cb24c63673.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">temenin mam taichan</td><td width="70">26/12 19.51</td><td width="72" align="right">11904</td></tr>
