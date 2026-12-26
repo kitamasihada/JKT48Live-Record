@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24456 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 19.24 WIB
+Total: **24458 live** · Terbaru di atas, pertama di bawah · Diperbarui: 26/12/2026 19.29 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24458</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d6a25588209278583cc390f2336fedbc.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">26/12 18.25</td><td width="72" align="right">8400</td></tr>
+<tr><td width="28" align="right">24457</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4e2010113f762c1497bdca3cf315fa65.webp" width="56" alt="Mikaela"></td><td width="56">Mikaela</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 18.19</td><td width="72" align="right">9001</td></tr>
 <tr><td width="28" align="right">24456</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/12eb83171349d8d259fc7a614b9c56d8.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 18.28</td><td width="72" align="right">4137</td></tr>
 <tr><td width="28" align="right">24455</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/986f0f1fd0d31dcc488b2b5d0256abec.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">26/12 18.20</td><td width="72" align="right">11034</td></tr>
 <tr><td width="28" align="right">24454</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/decf272f2421a78b1df947faa8928467.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">26/12 18.20</td><td width="72" align="right">10150</td></tr>
