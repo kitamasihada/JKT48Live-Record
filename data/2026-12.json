@@ -36538,5 +36538,143 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470611798382503",
+    "data_id": "125470611798382503",
+    "slug": "Virgi27Dec2026Part1",
+    "live_id": "iya-261227214128",
+    "room_id": 547061,
+    "type": "idn",
+    "created_at": "2026-12-27T16:13:55.434Z",
+    "live_info": {
+      "duration": 5538434,
+      "date": {
+        "start": "2026-12-27T14:41:37.000Z",
+        "end": "2026-12-27T16:13:55.434Z"
+      },
+      "viewers": {
+        "peak": 11064,
+        "num": 11064,
+        "active": 3673,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2425,
+        "users": 381
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+      "username": "jkt48_virgi",
+      "slug": "iya-261227214128",
+      "title": "iya",
+      "image": "https://cdn.idn.app/livestream/62e89b80ddc51d2abe332e3b390f94dc.webp"
+    },
+    "points": 2766,
+    "total_gifts": 2766,
+    "c_gift": 6915000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Astrella Virgiananda",
+      "nickname": "Virgi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/astrella_virgiananda.webp",
+      "url": "virgi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470641798382533",
+    "data_id": "125470641798382533",
+    "slug": "Maira27Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261227214201",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2026-12-27T16:14:13.436Z",
+    "live_info": {
+      "duration": 5526436,
+      "date": {
+        "start": "2026-12-27T14:42:07.000Z",
+        "end": "2026-12-27T16:14:13.436Z"
+      },
+      "viewers": {
+        "peak": 7387,
+        "num": 7387,
+        "active": 2429,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1572,
+        "users": 209
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+      "username": "jkt48_maira",
+      "slug": "ayo-ngobrol-bareng-261227214201",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/e693a01a452f7dcc25edecf29b080294.webp"
+    },
+    "points": 520,
+    "total_gifts": 520,
+    "c_gift": 1300000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/humaira_ramadhani.webp",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470731798382527",
+    "data_id": "125470731798382527",
+    "slug": "Intan27Dec2026Part1",
+    "live_id": "mkn-261227214156",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-12-27T16:15:31.449Z",
+    "live_info": {
+      "duration": 5611449,
+      "date": {
+        "start": "2026-12-27T14:42:00.000Z",
+        "end": "2026-12-27T16:15:31.449Z"
+      },
+      "viewers": {
+        "peak": 14250,
+        "num": 14250,
+        "active": 5112,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 7124,
+        "users": 786
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "username": "jkt48_intan",
+      "slug": "mkn-261227214156",
+      "title": "mkn",
+      "image": "https://cdn.idn.app/livestream/2f3a8b493b225d73038ed66eb0800887.webp"
+    },
+    "points": 4214,
+    "total_gifts": 4214,
+    "c_gift": 10535000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

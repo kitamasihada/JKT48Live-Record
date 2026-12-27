@@ -1,12 +1,15 @@
 # JKT48 Live History
 
-Total: **24492 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 23.14 WIB
+Total: **24495 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 23.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24495</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2f3a8b493b225d73038ed66eb0800887.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">mkn</td><td width="70">27/12 21.42</td><td width="72" align="right">14250</td></tr>
+<tr><td width="28" align="right">24494</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e693a01a452f7dcc25edecf29b080294.webp" width="56" alt="Maira"></td><td width="56">Maira</td><td width="90">Ayo ngobrol bareng!</td><td width="70">27/12 21.42</td><td width="72" align="right">7387</td></tr>
+<tr><td width="28" align="right">24493</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/62e89b80ddc51d2abe332e3b390f94dc.webp" width="56" alt="Virgi"></td><td width="56">Virgi</td><td width="90">iya</td><td width="70">27/12 21.41</td><td width="72" align="right">11064</td></tr>
 <tr><td width="28" align="right">24492</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/69a3e8462508e54fed6fc3bfa219115f.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Helloooo 🫰🏻</td><td width="70">27/12 21.30</td><td width="72" align="right">8900</td></tr>
 <tr><td width="28" align="right">24491</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/cfd69c6c84ddc8ae0d9dc07587743ca8.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">27/12 21.58</td><td width="72" align="right">5214</td></tr>
 <tr><td width="28" align="right">24490</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8b9d7bf26561eee3edd0a48e4d5ab727.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">P</td><td width="70">27/12 21.23</td><td width="72" align="right">14166</td></tr>
