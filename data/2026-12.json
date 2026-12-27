@@ -36218,52 +36218,6 @@
     }
   },
   {
-    "_id": "124614781798381387",
-    "data_id": "124614781798381387",
-    "slug": "Gracie27Dec2026Part1",
-    "live_id": "ayo-ngobrol-bareng-261227212252",
-    "room_id": 461478,
-    "type": "idn",
-    "created_at": "2026-12-27T15:39:07.281Z",
-    "live_info": {
-      "duration": 4570281,
-      "date": {
-        "start": "2026-12-27T14:22:57.000Z",
-        "end": "2026-12-27T15:39:07.281Z"
-      },
-      "viewers": {
-        "peak": 11459,
-        "num": 11459,
-        "active": 4104,
-        "is_excitement": false
-      },
-      "comments": {
-        "num": 3030,
-        "users": 459
-      }
-    },
-    "idn": {
-      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
-      "username": "jkt48_gracie",
-      "slug": "ayo-ngobrol-bareng-261227212252",
-      "title": "Ayo ngobrol bareng!",
-      "image": "https://cdn.idn.app/livestream/65f041f81540ddda62e9423de922d5b5.webp"
-    },
-    "points": 4464,
-    "total_gifts": 4464,
-    "c_gift": 11160000,
-    "gift_rate": 2500,
-    "member": {
-      "name": "Grace Octaviani",
-      "nickname": "Gracie",
-      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
-      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
-      "url": "gracie",
-      "is_graduate": false,
-      "is_official": false
-    }
-  },
-  {
     "_id": "123182321798380480",
     "data_id": "123182321798380480",
     "slug": "Lulu27Dec2026Part1",
@@ -36397,6 +36351,190 @@
       "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
       "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/heidi_suyangga.webp",
       "url": "heidi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614781798381387",
+    "data_id": "124614781798381387",
+    "slug": "Gracie27Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261227212252",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-27T16:04:13.395Z",
+    "live_info": {
+      "duration": 6076395,
+      "date": {
+        "start": "2026-12-27T14:22:57.000Z",
+        "end": "2026-12-27T16:04:13.395Z"
+      },
+      "viewers": {
+        "peak": 13887,
+        "num": 13887,
+        "active": 4104,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3732,
+        "users": 459
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "ayo-ngobrol-bareng-261227212252",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/65f041f81540ddda62e9423de922d5b5.webp"
+    },
+    "points": 7058,
+    "total_gifts": 7058,
+    "c_gift": 17645000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100701798381387",
+    "data_id": "125100701798381387",
+    "slug": "Ribka27Dec2026Part1",
+    "live_id": "p-261227212256",
+    "room_id": 510070,
+    "type": "idn",
+    "created_at": "2026-12-27T16:05:13.397Z",
+    "live_info": {
+      "duration": 6131397,
+      "date": {
+        "start": "2026-12-27T14:23:02.000Z",
+        "end": "2026-12-27T16:05:13.397Z"
+      },
+      "viewers": {
+        "peak": 14166,
+        "num": 14166,
+        "active": 5145,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6472,
+        "users": 626
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
+      "username": "jkt48_ribka",
+      "slug": "p-261227212256",
+      "title": "P",
+      "image": "https://cdn.idn.app/livestream/8b9d7bf26561eee3edd0a48e4d5ab727.webp"
+    },
+    "points": 1719,
+    "total_gifts": 1719,
+    "c_gift": 4297500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Ribka Budiman",
+      "nickname": "Ribka",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/ribka_budiman.webp",
+      "url": "ribka",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725771798383547",
+    "data_id": "125725771798383547",
+    "slug": "Jazzy27Dec2026Part1",
+    "live_id": "ini-jeji-261227215854",
+    "room_id": 572577,
+    "type": "idn",
+    "created_at": "2026-12-27T16:06:37.402Z",
+    "live_info": {
+      "duration": 4058402,
+      "date": {
+        "start": "2026-12-27T14:58:59.000Z",
+        "end": "2026-12-27T16:06:37.402Z"
+      },
+      "viewers": {
+        "peak": 5214,
+        "num": 5214,
+        "active": 1874,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4654,
+        "users": 279
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/AxffR6zxB39X",
+      "username": "jkt48_jazzy",
+      "slug": "ini-jeji-261227215854",
+      "title": "ini jeji",
+      "image": "https://cdn.idn.app/livestream/cfd69c6c84ddc8ae0d9dc07587743ca8.webp"
+    },
+    "points": 1862,
+    "total_gifts": 1862,
+    "c_gift": 4655000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Putry Jazyta",
+      "nickname": "Jazzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/putry_jazyta.webp",
+      "url": "jazzy",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725721798381837",
+    "data_id": "125725721798381837",
+    "slug": "Carissa27Dec2026Part1",
+    "live_id": "helloooo-261227213026",
+    "room_id": 572572,
+    "type": "idn",
+    "created_at": "2026-12-27T16:08:19.411Z",
+    "live_info": {
+      "duration": 5868411,
+      "date": {
+        "start": "2026-12-27T14:30:31.000Z",
+        "end": "2026-12-27T16:08:19.411Z"
+      },
+      "viewers": {
+        "peak": 8900,
+        "num": 8900,
+        "active": 2737,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4145,
+        "users": 369
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uFfgGxueaWlO",
+      "username": "jkt48_carissa",
+      "slug": "helloooo-261227213026",
+      "title": "Helloooo 🫰🏻",
+      "image": "https://cdn.idn.app/livestream/69a3e8462508e54fed6fc3bfa219115f.webp"
+    },
+    "points": 1710,
+    "total_gifts": 1710,
+    "c_gift": 4275000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Carissa Dini",
+      "nickname": "Carissa",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/carissa_dini.webp",
+      "url": "carissa",
       "is_graduate": false,
       "is_official": false
     }
