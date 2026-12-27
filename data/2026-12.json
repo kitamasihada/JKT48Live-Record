@@ -36216,5 +36216,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614781798381387",
+    "data_id": "124614781798381387",
+    "slug": "Gracie27Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261227212252",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-27T15:39:07.281Z",
+    "live_info": {
+      "duration": 4570281,
+      "date": {
+        "start": "2026-12-27T14:22:57.000Z",
+        "end": "2026-12-27T15:39:07.281Z"
+      },
+      "viewers": {
+        "peak": 11459,
+        "num": 11459,
+        "active": 4104,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3030,
+        "users": 459
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "ayo-ngobrol-bareng-261227212252",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/65f041f81540ddda62e9423de922d5b5.webp"
+    },
+    "points": 4464,
+    "total_gifts": 4464,
+    "c_gift": 11160000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182321798380480",
+    "data_id": "123182321798380480",
+    "slug": "Lulu27Dec2026Part1",
+    "live_id": "hii-261227210754",
+    "room_id": 318232,
+    "type": "idn",
+    "created_at": "2026-12-27T15:40:13.287Z",
+    "live_info": {
+      "duration": 5534287,
+      "date": {
+        "start": "2026-12-27T14:07:59.000Z",
+        "end": "2026-12-27T15:40:13.287Z"
+      },
+      "viewers": {
+        "peak": 10397,
+        "num": 10397,
+        "active": 3517,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2990,
+        "users": 381
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+      "username": "jkt48_lulu",
+      "slug": "hii-261227210754",
+      "title": "hii",
+      "image": "https://cdn.idn.app/livestream/31baa0eeecf0b96126834970882eaa2a.webp"
+    },
+    "points": 1464,
+    "total_gifts": 1464,
+    "c_gift": 3660000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Lulu Salsabila",
+      "nickname": "Lulu",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/lulu_salsabila.webp",
+      "url": "lulu",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
