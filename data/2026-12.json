@@ -36768,5 +36768,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100161798385317",
+    "data_id": "125100161798385317",
+    "slug": "Levi27Dec2026Part1",
+    "live_id": "hai-261227222829",
+    "room_id": 510016,
+    "type": "idn",
+    "created_at": "2026-12-27T17:00:19.619Z",
+    "live_info": {
+      "duration": 5505619,
+      "date": {
+        "start": "2026-12-27T15:28:34.000Z",
+        "end": "2026-12-27T17:00:19.619Z"
+      },
+      "viewers": {
+        "peak": 9667,
+        "num": 9667,
+        "active": 3534,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3663,
+        "users": 357
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
+      "username": "jkt48_levi",
+      "slug": "hai-261227222829",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/16dc38e579c9e65c7b587464fb547d56.webp"
+    },
+    "points": 1232,
+    "total_gifts": 1232,
+    "c_gift": 3080000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Levia",
+      "nickname": "Levi",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/michelle_levia.webp",
+      "url": "levi",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "124614631798384927",
+    "data_id": "124614631798384927",
+    "slug": "Cynthia27Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261227222152",
+    "room_id": 461463,
+    "type": "idn",
+    "created_at": "2026-12-27T17:03:25.630Z",
+    "live_info": {
+      "duration": 6086630,
+      "date": {
+        "start": "2026-12-27T15:21:59.000Z",
+        "end": "2026-12-27T17:03:25.630Z"
+      },
+      "viewers": {
+        "peak": 10801,
+        "num": 10801,
+        "active": 3557,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2574,
+        "users": 342
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+      "username": "jkt48_cynthia",
+      "slug": "ayo-ngobrol-bareng-261227222152",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/ccf23d9e4276de150384d541b2f8e51e.webp"
+    },
+    "points": 3098,
+    "total_gifts": 3098,
+    "c_gift": 7745000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cynthia Yaputera",
+      "nickname": "Cynthia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/cynthia_yaputera.webp",
+      "url": "cynthia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
