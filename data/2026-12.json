@@ -36032,5 +36032,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725751798380613",
+    "data_id": "125725751798380613",
+    "slug": "Rara27Dec2026Part1",
+    "live_id": "halllooo-261227211003",
+    "room_id": 572575,
+    "type": "idn",
+    "created_at": "2026-12-27T15:23:19.235Z",
+    "live_info": {
+      "duration": 4390235,
+      "date": {
+        "start": "2026-12-27T14:10:09.000Z",
+        "end": "2026-12-27T15:23:19.235Z"
+      },
+      "viewers": {
+        "peak": 6504,
+        "num": 6504,
+        "active": 1716,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1195,
+        "users": 181
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+      "username": "jkt48_rara",
+      "slug": "halllooo-261227211003",
+      "title": "Halllooo",
+      "image": "https://cdn.idn.app/livestream/cf22c141379d8d79092ae55850e4d4e2.webp"
+    },
+    "points": 1583,
+    "total_gifts": 1583,
+    "c_gift": 3957500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fatimah Azzahra",
+      "nickname": "Rara",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fatimah_azzahra.webp",
+      "url": "rara",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725741798378974",
+    "data_id": "125725741798378974",
+    "slug": "Fahira27Dec2026Part1",
+    "live_id": "princess-imup-261227204236",
+    "room_id": 572574,
+    "type": "idn",
+    "created_at": "2026-12-27T15:25:13.242Z",
+    "live_info": {
+      "duration": 6151242,
+      "date": {
+        "start": "2026-12-27T13:42:42.000Z",
+        "end": "2026-12-27T15:25:13.242Z"
+      },
+      "viewers": {
+        "peak": 11469,
+        "num": 11469,
+        "active": 4016,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4175,
+        "users": 510
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "username": "jkt48_fahira",
+      "slug": "princess-imup-261227204236",
+      "title": "Princess imup",
+      "image": "https://cdn.idn.app/livestream/7b08656c1a18268920ced889a3ec03d4.webp"
+    },
+    "points": 1295,
+    "total_gifts": 1295,
+    "c_gift": 3237500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fahira Putri",
+      "nickname": "Fahira",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/fahira_putri.webp",
+      "url": "fahira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
