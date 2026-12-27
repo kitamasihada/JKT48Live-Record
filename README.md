@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24487 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 22.59 WIB
+Total: **24489 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 23.05 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24489</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1f39714fc9e9fa130c96f37ed2c34846.webp" width="56" alt="Heidi"></td><td width="56">Heidi</td><td width="90">hi</td><td width="70">27/12 21.47</td><td width="72" align="right">5423</td></tr>
+<tr><td width="28" align="right">24488</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/d1c3525cdc2648bf88a7b9852c38f15f.webp" width="56" alt="Nala"></td><td width="56">Nala</td><td width="90">oy</td><td width="70">27/12 22.58</td><td width="72" align="right">794</td></tr>
 <tr><td width="28" align="right">24487</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/31baa0eeecf0b96126834970882eaa2a.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">hii</td><td width="70">27/12 21.07</td><td width="72" align="right">10397</td></tr>
 <tr><td width="28" align="right">24486</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/65f041f81540ddda62e9423de922d5b5.webp" width="56" alt="Gracie"></td><td width="56">Gracie</td><td width="90">Ayo ngobrol bareng!</td><td width="70">27/12 21.22</td><td width="72" align="right">11459</td></tr>
 <tr><td width="28" align="right">24485</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5d732814eea6929c95b0acc4cef3ae03.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">27/12 21.00</td><td width="72" align="right">12161</td></tr>
