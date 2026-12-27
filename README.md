@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24480 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 21.44 WIB
+Total: **24481 live** · Terbaru di atas, pertama di bawah · Diperbarui: 27/12/2026 21.49 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24481</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5b6e5950ac8529826fc1fad6d6112917.webp" width="56" alt="Heidi"></td><td width="56">Heidi</td><td width="90">hi</td><td width="70">27/12 21.41</td><td width="72" align="right">673</td></tr>
 <tr><td width="28" align="right">24480</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/dfa743a14ca42475f0dd0f509dab5156.webp" width="56" alt="Eli"></td><td width="56">Eli</td><td width="90">Annyeong</td><td width="70">27/12 17.43</td><td width="72" align="right">5923</td></tr>
 <tr><td width="28" align="right">24479</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/eecb724fb09a88e3046cef5223adcbe7.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Pajama Drive - 2026/1…</td><td width="70">27/12 15.47</td><td width="72" align="right">829</td></tr>
 <tr><td width="28" align="right">24478</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/8f22ad8ae359f23fe82d712da7b56e6c.webp" width="56" alt="Jessi"></td><td width="56">Jessi</td><td width="90">grwm</td><td width="70">27/12 15.42</td><td width="72" align="right">5857</td></tr>
