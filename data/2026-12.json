@@ -36906,5 +36906,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100711798387327",
+    "data_id": "125100711798387327",
+    "slug": "Nala27Dec2026Part2",
+    "live_id": "bismillah-261227230138",
+    "room_id": 510071,
+    "type": "idn",
+    "created_at": "2026-12-27T17:16:49.714Z",
+    "live_info": {
+      "duration": 4490714,
+      "date": {
+        "start": "2026-12-27T16:01:59.000Z",
+        "end": "2026-12-27T17:16:49.714Z"
+      },
+      "viewers": {
+        "peak": 17347,
+        "num": 17347,
+        "active": 4756,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4163,
+        "users": 687
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/Pqb57KR18YXr",
+      "username": "jkt48_nala",
+      "slug": "bismillah-261227230138",
+      "title": "bismillah ",
+      "image": "https://cdn.idn.app/livestream/727e83f53a580b1a14aa623925b3e2aa.webp"
+    },
+    "points": 4377,
+    "total_gifts": 4377,
+    "c_gift": 10942500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Shabilqis Naila",
+      "nickname": "Nala",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/shabilqis_naila.webp",
+      "url": "nala",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100651798387135",
+    "data_id": "125100651798387135",
+    "slug": "Nachia27Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261227225845",
+    "room_id": 510065,
+    "type": "idn",
+    "created_at": "2026-12-27T17:16:49.714Z",
+    "live_info": {
+      "duration": 4677714,
+      "date": {
+        "start": "2026-12-27T15:58:52.000Z",
+        "end": "2026-12-27T17:16:49.714Z"
+      },
+      "viewers": {
+        "peak": 16477,
+        "num": 16477,
+        "active": 4158,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3192,
+        "users": 478
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/7GRCSbmwgd4L",
+      "username": "jkt48_nachia",
+      "slug": "ayo-ngobrol-bareng-261227225845",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/7c83ff7113cacbadbc501950680d0d0e.webp"
+    },
+    "points": 1478,
+    "total_gifts": 1478,
+    "c_gift": 3695000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nina Tutachia",
+      "nickname": "Nachia",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/nina_tutachia.webp",
+      "url": "nachia",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
