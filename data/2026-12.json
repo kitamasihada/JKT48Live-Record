@@ -37366,5 +37366,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123325031798458276",
+    "data_id": "123325031798458276",
+    "slug": "Official28Dec2026Part1",
+    "live_id": "pertaruhan-cinta-2026-12-28-261215214808",
+    "room_id": 332503,
+    "type": "idn",
+    "created_at": "2026-12-28T14:21:13.842Z",
+    "live_info": {
+      "duration": 9401842,
+      "date": {
+        "start": "2026-12-28T11:44:32.000Z",
+        "end": "2026-12-28T14:21:13.842Z"
+      },
+      "viewers": {
+        "peak": 2668,
+        "num": 2668,
+        "active": 573,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2399,
+        "users": 178
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+      "username": "jkt48-official",
+      "slug": "pertaruhan-cinta-2026-12-28-261215214808",
+      "title": "Pertaruhan Cinta - 2026/12/28",
+      "image": "https://cdn.idn.app/livestream/81cfe8b7f56fd56165f427157bf8e977.webp"
+    },
+    "points": 1384,
+    "total_gifts": 1384,
+    "c_gift": 3460000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "JKT48",
+      "nickname": "JKT48",
+      "img_alt": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "img": "https://img.wots48.my.id/assets/img/jkt48poster1_pemrgm.webp",
+      "url": "jkt48",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24510 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 21.19 WIB
+Total: **24511 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 21.24 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24511</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/81cfe8b7f56fd56165f427157bf8e977.webp" width="56" alt="JKT48"></td><td width="56">JKT48</td><td width="90">Pertaruhan Cinta - 20…</td><td width="70">28/12 18.44</td><td width="72" align="right">2668</td></tr>
 <tr><td width="28" align="right">24510</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7a7c2f23eeb971c14d6d6e8f1130a3c2.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">🙌🏻</td><td width="70">28/12 17.58</td><td width="72" align="right">12087</td></tr>
 <tr><td width="28" align="right">24509</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/99c655a16ed4aeb225ed1a55f316bbc3.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">28/12 17.58</td><td width="72" align="right">10735</td></tr>
 <tr><td width="28" align="right">24508</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/85f148309f643edbaa1ccc156d27857b.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">28/12 16.51</td><td width="72" align="right">2549</td></tr>
