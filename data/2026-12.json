@@ -37136,5 +37136,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614811798445914",
+    "data_id": "124614811798445914",
+    "slug": "Michie28Dec2026Part1",
+    "live_id": "hai-guys-261228151816",
+    "room_id": 461481,
+    "type": "idn",
+    "created_at": "2026-12-28T09:17:04.827Z",
+    "live_info": {
+      "duration": 3523827,
+      "date": {
+        "start": "2026-12-28T08:18:21.000Z",
+        "end": "2026-12-28T09:17:04.827Z"
+      },
+      "viewers": {
+        "peak": 14924,
+        "num": 14924,
+        "active": 5496,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6893,
+        "users": 964
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "username": "jkt48_michie",
+      "slug": "hai-guys-261228151816",
+      "title": "hai guys",
+      "image": "https://cdn.idn.app/livestream/98b5136ff34cc4d9618fcb8ae4f532e7.webp"
+    },
+    "points": 3554,
+    "total_gifts": 3554,
+    "c_gift": 8885000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Alexandra",
+      "nickname": "Michie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "url": "michie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
