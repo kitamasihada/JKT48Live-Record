@@ -1,6 +1,6 @@
 # JKT48 Live History
 
-Total: **24511 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 22.59 WIB
+Total: **24511 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 23.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
