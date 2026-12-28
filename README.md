@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24508 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 18.59 WIB
+Total: **24510 live** · Terbaru di atas, pertama di bawah · Diperbarui: 28/12/2026 19.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24510</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7a7c2f23eeb971c14d6d6e8f1130a3c2.webp" width="56" alt="Oniel"></td><td width="56">Oniel</td><td width="90">🙌🏻</td><td width="70">28/12 17.58</td><td width="72" align="right">12087</td></tr>
+<tr><td width="28" align="right">24509</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/99c655a16ed4aeb225ed1a55f316bbc3.webp" width="56" alt="Gita"></td><td width="56">Gita</td><td width="90">Gits</td><td width="70">28/12 17.58</td><td width="72" align="right">10735</td></tr>
 <tr><td width="28" align="right">24508</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/85f148309f643edbaa1ccc156d27857b.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">28/12 16.51</td><td width="72" align="right">2549</td></tr>
 <tr><td width="28" align="right">24507</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5f7af4976059e1b56313c9b50a0e8c04.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">28/12 15.18</td><td width="72" align="right">13953</td></tr>
 <tr><td width="28" align="right">24506</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/98b5136ff34cc4d9618fcb8ae4f532e7.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">28/12 15.18</td><td width="72" align="right">14924</td></tr>
