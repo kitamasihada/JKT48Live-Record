@@ -38594,5 +38594,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470721798556447",
+    "data_id": "125470721798556447",
+    "slug": "Jemima29Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261229215900",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-12-29T16:52:42.304Z",
+    "live_info": {
+      "duration": 6816304,
+      "date": {
+        "start": "2026-12-29T14:59:06.000Z",
+        "end": "2026-12-29T16:52:42.304Z"
+      },
+      "viewers": {
+        "peak": 12961,
+        "num": 12961,
+        "active": 4958,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4096,
+        "users": 443
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "username": "jkt48_jemima",
+      "slug": "ayo-ngobrol-bareng-261229215900",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/e368f6a2210f9e243f727f02023c13b4.webp"
+    },
+    "points": 6241,
+    "total_gifts": 6241,
+    "c_gift": 15602500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
