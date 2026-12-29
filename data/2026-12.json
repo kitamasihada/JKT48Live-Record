@@ -38778,5 +38778,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099851798561800",
+    "data_id": "125099851798561800",
+    "slug": "Aralie29Dec2026Part1",
+    "live_id": "absen-dulu-261229232952",
+    "room_id": 509985,
+    "type": "idn",
+    "created_at": "2026-12-29T18:10:12.567Z",
+    "live_info": {
+      "duration": 6015567,
+      "date": {
+        "start": "2026-12-29T16:29:57.000Z",
+        "end": "2026-12-29T18:10:12.567Z"
+      },
+      "viewers": {
+        "peak": 21506,
+        "num": 21506,
+        "active": 6491,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 9617,
+        "users": 1094
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
+      "username": "jkt48_aralie",
+      "slug": "absen-dulu-261229232952",
+      "title": "absen dulu ",
+      "image": "https://cdn.idn.app/livestream/dae997c0801c9f8022a4b27f34082924.webp"
+    },
+    "points": 6480,
+    "total_gifts": 6480,
+    "c_gift": 16200000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Abigail Rachel",
+      "nickname": "Aralie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/abigail_rachel.webp",
+      "url": "aralie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
