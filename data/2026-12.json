@@ -38141,5 +38141,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725761798533315",
+    "data_id": "125725761798533315",
+    "slug": "Maxine29Dec2026Part1",
+    "live_id": "hai-261229153500",
+    "room_id": 572576,
+    "type": "idn",
+    "created_at": "2026-12-29T10:30:34.296Z",
+    "live_info": {
+      "duration": 6928296,
+      "date": {
+        "start": "2026-12-29T08:35:06.000Z",
+        "end": "2026-12-29T10:30:34.296Z"
+      },
+      "viewers": {
+        "peak": 26414,
+        "num": 26414,
+        "active": 4025,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 11393,
+        "users": 693
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+      "username": "jkt48_maxine",
+      "slug": "hai-261229153500",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/13a5278fd005bf888b49b40db1c85283.webp"
+    },
+    "points": 2581,
+    "total_gifts": 2581,
+    "c_gift": 6452500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Maxine Faye",
+      "nickname": "Maxine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/maxine_faye.webp",
+      "url": "maxine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
