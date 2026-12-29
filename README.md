@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24526 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 17.14 WIB
+Total: **24527 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 17.19 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24527</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/love/nayla_<wbr>suji_<wbr>aurelia.webp" width="56" alt="Nayla"></td><td width="56">Nayla</td><td width="90">-</td><td width="70">29/12 16.38</td><td width="72" align="right">2846</td></tr>
 <tr><td width="28" align="right">24526</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/4aa29c484eeddade401b558eb4dc876a.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">temenin pergi</td><td width="70">29/12 16.05</td><td width="72" align="right">22605</td></tr>
 <tr><td width="28" align="right">24525</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/78b0d73900402e311919e537c06764e6.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">29/12 16.04</td><td width="72" align="right">40636</td></tr>
 <tr><td width="28" align="right">24524</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/542141eb128d74fe74d02e8deebf5924.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Haiiiuuu</td><td width="70">29/12 16.03</td><td width="72" align="right">39614</td></tr>
