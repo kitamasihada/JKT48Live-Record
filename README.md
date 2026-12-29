@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24535 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 23.05 WIB
+Total: **24536 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 23.14 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24536</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/5d54073c65a0e1ccef3fcf828b953a5a.webp" width="56" alt="Ribka"></td><td width="56">Ribka</td><td width="90">P</td><td width="70">29/12 21.58</td><td width="72" align="right">10985</td></tr>
 <tr><td width="28" align="right">24535</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_<wbr>kalyana.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">-</td><td width="70">29/12 21.00</td><td width="72" align="right">9107</td></tr>
 <tr><td width="28" align="right">24534</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b8a86ab6a7f1e29641a5c4b3f93094a3.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Princess imup</td><td width="70">29/12 19.33</td><td width="72" align="right">10009</td></tr>
 <tr><td width="28" align="right">24533</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ef3143916337ab328a6b452a86e707f1.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">29/12 19.54</td><td width="72" align="right">6173</td></tr>
