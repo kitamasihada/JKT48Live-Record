@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24518 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 11.39 WIB
+Total: **24520 live** · Terbaru di atas, pertama di bawah · Diperbarui: 29/12/2026 11.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24520</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/41e8c249d407bf74b85db9b4ec309527.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">29/12 10.56</td><td width="72" align="right">29829</td></tr>
+<tr><td width="28" align="right">24519</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1d3bea9bc97f2be6a9c4a991a4dda5ad.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">temenin pergi</td><td width="70">29/12 10.56</td><td width="72" align="right">27817</td></tr>
 <tr><td width="28" align="right">24518</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2e7bc279b7444f2a4a527ee9d1efb80d.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">29/12 11.02</td><td width="72" align="right">16869</td></tr>
 <tr><td width="28" align="right">24517</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/944a85b4af2e1005eee49c246845c5bd.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">29/12 10.57</td><td width="72" align="right">2697</td></tr>
 <tr><td width="28" align="right">24516</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/45af8782b348e5dd45159dbe84ee888b.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">29/12 10.52</td><td width="72" align="right">2468</td></tr>

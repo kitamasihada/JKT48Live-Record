@@ -37734,5 +37734,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182301798516579",
+    "data_id": "123182301798516579",
+    "slug": "Kathrina29Dec2026Part1",
+    "live_id": "temenin-pergi-261229105558",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2026-12-29T04:39:43.513Z",
+    "live_info": {
+      "duration": 2615513,
+      "date": {
+        "start": "2026-12-29T03:56:08.000Z",
+        "end": "2026-12-29T04:39:43.513Z"
+      },
+      "viewers": {
+        "peak": 27817,
+        "num": 27817,
+        "active": 5055,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 866,
+        "users": 270
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "temenin-pergi-261229105558",
+      "title": "temenin pergi",
+      "image": "https://cdn.idn.app/livestream/1d3bea9bc97f2be6a9c4a991a4dda5ad.webp"
+    },
+    "points": 347,
+    "total_gifts": 347,
+    "c_gift": 867500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123181121798516579",
+    "data_id": "123181121798516579",
+    "slug": "Christy29Dec2026Part1",
+    "live_id": "wedeh-261229105545",
+    "room_id": 318112,
+    "type": "idn",
+    "created_at": "2026-12-29T04:40:49.517Z",
+    "live_info": {
+      "duration": 2680517,
+      "date": {
+        "start": "2026-12-29T03:56:09.000Z",
+        "end": "2026-12-29T04:40:49.517Z"
+      },
+      "viewers": {
+        "peak": 29829,
+        "num": 29829,
+        "active": 6640,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3790,
+        "users": 899
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/m1hxktxu0xLI",
+      "username": "jkt48_christy",
+      "slug": "wedeh-261229105545",
+      "title": "Wedeh",
+      "image": "https://cdn.idn.app/livestream/41e8c249d407bf74b85db9b4ec309527.webp"
+    },
+    "points": 1477,
+    "total_gifts": 1477,
+    "c_gift": 3692500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Angelina Christy",
+      "nickname": "Christy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/angelina_christy.webp",
+      "url": "christy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
