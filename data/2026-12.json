@@ -37826,5 +37826,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725731798523078",
+    "data_id": "125725731798523078",
+    "slug": "Bella29Dec2026Part1",
+    "live_id": "hellooo-261229124429",
+    "room_id": 572573,
+    "type": "idn",
+    "created_at": "2026-12-29T07:19:57.168Z",
+    "live_info": {
+      "duration": 5724168,
+      "date": {
+        "start": "2026-12-29T05:44:33.000Z",
+        "end": "2026-12-29T07:19:57.168Z"
+      },
+      "viewers": {
+        "peak": 8026,
+        "num": 8026,
+        "active": 3362,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2777,
+        "users": 508
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+      "username": "jkt48_bella",
+      "slug": "hellooo-261229124429",
+      "title": "Hellooo",
+      "image": "https://cdn.idn.app/livestream/1ece3250459e33753ff271925fd919f0.webp"
+    },
+    "points": 2994,
+    "total_gifts": 2994,
+    "c_gift": 7485000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Christabella Bonita",
+      "nickname": "Bella",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/christabella_bonita.webp",
+      "url": "bella",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
