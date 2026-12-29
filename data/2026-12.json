@@ -37964,5 +37964,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182301798535116",
+    "data_id": "123182301798535116",
+    "slug": "Kathrina29Dec2026Part2",
+    "live_id": "temenin-pergi-261229160500",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2026-12-29T10:04:10.208Z",
+    "live_info": {
+      "duration": 3540208,
+      "date": {
+        "start": "2026-12-29T09:05:10.000Z",
+        "end": "2026-12-29T10:04:10.208Z"
+      },
+      "viewers": {
+        "peak": 20710,
+        "num": 20710,
+        "active": 5682,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1332,
+        "users": 369
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "temenin-pergi-261229160500",
+      "title": "temenin pergi",
+      "image": "https://cdn.idn.app/livestream/4aa29c484eeddade401b558eb4dc876a.webp"
+    },
+    "points": 700,
+    "total_gifts": 700,
+    "c_gift": 1750000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/kathrina_irene.webp",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182331798535008",
+    "data_id": "123182331798535008",
+    "slug": "Marsha29Dec2026Part4",
+    "live_id": "haiiiuuu-261229160312",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2026-12-29T10:07:28.217Z",
+    "live_info": {
+      "duration": 3849217,
+      "date": {
+        "start": "2026-12-29T09:03:19.000Z",
+        "end": "2026-12-29T10:07:28.217Z"
+      },
+      "viewers": {
+        "peak": 39614,
+        "num": 39614,
+        "active": 7545,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2342,
+        "users": 703
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "haiiiuuu-261229160312",
+      "title": "Haiiiuuu",
+      "image": "https://cdn.idn.app/livestream/542141eb128d74fe74d02e8deebf5924.webp"
+    },
+    "points": 424,
+    "total_gifts": 424,
+    "c_gift": 1060000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/dream/marsha_lenathea.webp",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
