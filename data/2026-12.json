@@ -39146,5 +39146,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470731798616591",
+    "data_id": "125470731798616591",
+    "slug": "Intan30Dec2026Part1",
+    "live_id": "tmnin-grwm-mau-maen-261230144302",
+    "room_id": 547073,
+    "type": "idn",
+    "created_at": "2026-12-30T09:05:59.509Z",
+    "live_info": {
+      "duration": 4971509,
+      "date": {
+        "start": "2026-12-30T07:43:08.000Z",
+        "end": "2026-12-30T09:05:59.509Z"
+      },
+      "viewers": {
+        "peak": 12865,
+        "num": 12865,
+        "active": 4624,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6189,
+        "users": 729
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "username": "jkt48_intan",
+      "slug": "tmnin-grwm-mau-maen-261230144302",
+      "title": "tmnin grwm mau maen",
+      "image": "https://cdn.idn.app/livestream/6aeeeb15663bfd3e80de2d9741421f94.webp"
+    },
+    "points": 5607,
+    "total_gifts": 5607,
+    "c_gift": 14017500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Nur Intan",
+      "nickname": "Intan",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/nur_intan.webp",
+      "url": "intan",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
