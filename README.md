@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24562 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 23.39 WIB
+Total: **24564 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 23.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24564</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/b8c9f4fda7fd9d931e8af539fda366eb.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 21.56</td><td width="72" align="right">11721</td></tr>
+<tr><td width="28" align="right">24563</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/54eb015979c7b49712979e7a06a51b3c.webp" width="56" alt="Lana"></td><td width="56">Lana</td><td width="90">Haii</td><td width="70">30/12 22.03</td><td width="72" align="right">14409</td></tr>
 <tr><td width="28" align="right">24562</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/41fc1063a8290f52a9915c4dfd6a1762.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">30/12 21.39</td><td width="72" align="right">19191</td></tr>
 <tr><td width="28" align="right">24561</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/44e422f13a12660c885adb6debb5e020.webp" width="56" alt="Gracie"></td><td width="56">Gracie</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 21.32</td><td width="72" align="right">13899</td></tr>
 <tr><td width="28" align="right">24560</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c0a81ccf678b20eb26632dba79c48dc9.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">30/12 21.50</td><td width="72" align="right">4997</td></tr>

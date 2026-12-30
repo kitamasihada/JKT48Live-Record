@@ -39744,5 +39744,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099971798643042",
+    "data_id": "125099971798643042",
+    "slug": "Lana30Dec2026Part1",
+    "live_id": "haii-261230220352",
+    "room_id": 509997,
+    "type": "idn",
+    "created_at": "2026-12-30T16:40:44.585Z",
+    "live_info": {
+      "duration": 5808585,
+      "date": {
+        "start": "2026-12-30T15:03:56.000Z",
+        "end": "2026-12-30T16:40:44.585Z"
+      },
+      "viewers": {
+        "peak": 14409,
+        "num": 14409,
+        "active": 5286,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4603,
+        "users": 569
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/MVoqsMnedwqz",
+      "username": "jkt48_lana",
+      "slug": "haii-261230220352",
+      "title": "Haii",
+      "image": "https://cdn.idn.app/livestream/54eb015979c7b49712979e7a06a51b3c.webp"
+    },
+    "points": 4760,
+    "total_gifts": 4760,
+    "c_gift": 11900000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Aurhel Alana",
+      "nickname": "Lana",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurhel_alana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/aurhel_alana.webp",
+      "url": "lana",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125470721798642580",
+    "data_id": "125470721798642580",
+    "slug": "Jemima30Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261230215611",
+    "room_id": 547072,
+    "type": "idn",
+    "created_at": "2026-12-30T16:41:50.586Z",
+    "live_info": {
+      "duration": 6333586,
+      "date": {
+        "start": "2026-12-30T14:56:17.000Z",
+        "end": "2026-12-30T16:41:50.586Z"
+      },
+      "viewers": {
+        "peak": 11721,
+        "num": 11721,
+        "active": 4232,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3668,
+        "users": 350
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "username": "jkt48_jemima",
+      "slug": "ayo-ngobrol-bareng-261230215611",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/b8c9f4fda7fd9d931e8af539fda366eb.webp"
+    },
+    "points": 2961,
+    "total_gifts": 2961,
+    "c_gift": 7402500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jemima Evodie",
+      "nickname": "Jemima",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/jemima_evodie.webp",
+      "url": "jemima",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
