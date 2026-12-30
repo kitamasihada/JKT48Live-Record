@@ -1,14 +1,14 @@
 # JKT48 Live History
 
-Total: **24554 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 21.39 WIB
+Total: **24554 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 21.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
-<tr><td width="28" align="right">24554</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/945db59b070c6db2a7ec788e2ab81cdb.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">30/12 19.51</td><td width="72" align="right">6582</td></tr>
-<tr><td width="28" align="right">24553</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/87b30fb5592d1a8a310bb0d6069e6936.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 20.26</td><td width="72" align="right">1808</td></tr>
+<tr><td width="28" align="right">24554</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/87b30fb5592d1a8a310bb0d6069e6936.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 20.26</td><td width="72" align="right">7878</td></tr>
+<tr><td width="28" align="right">24553</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/945db59b070c6db2a7ec788e2ab81cdb.webp" width="56" alt="Ralyne"></td><td width="56">Ralyne</td><td width="90">HAIII</td><td width="70">30/12 19.51</td><td width="72" align="right">6582</td></tr>
 <tr><td width="28" align="right">24552</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0989df37264ce289c3c83726819ca962.webp" width="56" alt="Fahira"></td><td width="56">Fahira</td><td width="90">Princess imup</td><td width="70">30/12 17.05</td><td width="72" align="right">6888</td></tr>
 <tr><td width="28" align="right">24551</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0019b0b0ed7b2b5d47500d718fd7c8b6.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">30/12 15.09</td><td width="72" align="right">7627</td></tr>
 <tr><td width="28" align="right">24550</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6aeeeb15663bfd3e80de2d9741421f94.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">tmnin grwm mau maen</td><td width="70">30/12 14.43</td><td width="72" align="right">12865</td></tr>
