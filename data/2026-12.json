@@ -39514,5 +39514,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725791798639226",
+    "data_id": "125725791798639226",
+    "slug": "Sona30Dec2026Part1",
+    "live_id": "haii-261230210011",
+    "room_id": 572579,
+    "type": "idn",
+    "created_at": "2026-12-30T15:36:08.340Z",
+    "live_info": {
+      "duration": 5753340,
+      "date": {
+        "start": "2026-12-30T14:00:15.000Z",
+        "end": "2026-12-30T15:36:08.340Z"
+      },
+      "viewers": {
+        "peak": 9197,
+        "num": 9197,
+        "active": 2898,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3817,
+        "users": 362
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+      "username": "jkt48_sona",
+      "slug": "haii-261230210011",
+      "title": "haii",
+      "image": "https://cdn.idn.app/livestream/fb1003479f8cf850eb17176e97224ca7.webp"
+    },
+    "points": 4655,
+    "total_gifts": 4655,
+    "c_gift": 11637500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Sona Kalyana",
+      "nickname": "Sona",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "url": "sona",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
