@@ -40059,5 +40059,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100001798648316",
+    "data_id": "125100001798648316",
+    "slug": "Erine30Dec2026Part2",
+    "live_id": "hai-261230233149",
+    "room_id": 510000,
+    "type": "idn",
+    "created_at": "2026-12-30T18:05:20.857Z",
+    "live_info": {
+      "duration": 5606857,
+      "date": {
+        "start": "2026-12-30T16:31:54.000Z",
+        "end": "2026-12-30T18:05:20.857Z"
+      },
+      "viewers": {
+        "peak": 19389,
+        "num": 19389,
+        "active": 6326,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 14821,
+        "users": 1368
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+      "username": "jkt48_erine",
+      "slug": "hai-261230233149",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/3877e3bd45286cb7be5d4450dc2ff282.webp"
+    },
+    "points": 6224,
+    "total_gifts": 6224,
+    "c_gift": 15560000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Catherina Vallencia",
+      "nickname": "Erine",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/catherina_vallencia.webp",
+      "url": "erine",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
