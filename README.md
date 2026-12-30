@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24550 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 16.39 WIB
+Total: **24551 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 16.44 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24551</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0019b0b0ed7b2b5d47500d718fd7c8b6.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">30/12 15.09</td><td width="72" align="right">7627</td></tr>
 <tr><td width="28" align="right">24550</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6aeeeb15663bfd3e80de2d9741421f94.webp" width="56" alt="Intan"></td><td width="56">Intan</td><td width="90">tmnin grwm mau maen</td><td width="70">30/12 14.43</td><td width="72" align="right">12865</td></tr>
 <tr><td width="28" align="right">24549</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f89effdb6b4b5ca3bcd485dbe8c031cc.webp" width="56" alt="Christy"></td><td width="56">Christy</td><td width="90">Wedeh</td><td width="70">30/12 14.15</td><td width="72" align="right">25154</td></tr>
 <tr><td width="28" align="right">24548</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/c7444070206e4f798e8c43b52bdf230c.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 13.48</td><td width="72" align="right">23589</td></tr>
