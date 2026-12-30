@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24556 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 22.24 WIB
+Total: **24557 live** · Terbaru di atas, pertama di bawah · Diperbarui: 30/12/2026 22.29 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24557</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/231ff6d1371975a63dfb067cfd86669e.webp" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">Ayo masuk</td><td width="70">30/12 20.59</td><td width="72" align="right">7394</td></tr>
 <tr><td width="28" align="right">24556</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f6c041dba5595eb969b6b29384ea5f50.webp" width="56" alt="Carissa"></td><td width="56">Carissa</td><td width="90">Tebak apa yang berbed…</td><td width="70">30/12 20.30</td><td width="72" align="right">9576</td></tr>
 <tr><td width="28" align="right">24555</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/77f54ea8e0847ed9f8d2f9fd193ad4a1.webp" width="56" alt="Greesel"></td><td width="56">Greesel</td><td width="90">helow</td><td width="70">30/12 20.09</td><td width="72" align="right">12968</td></tr>
 <tr><td width="28" align="right">24554</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/87b30fb5592d1a8a310bb0d6069e6936.webp" width="56" alt="Raisha"></td><td width="56">Raisha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">30/12 20.26</td><td width="72" align="right">7878</td></tr>
