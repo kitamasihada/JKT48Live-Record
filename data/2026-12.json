@@ -38962,5 +38962,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182181798608730",
+    "data_id": "123182181798608730",
+    "slug": "Oniel30Dec2026Part2",
+    "live_id": "261230123200",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2026-12-30T06:34:16.819Z",
+    "live_info": {
+      "duration": 3731819,
+      "date": {
+        "start": "2026-12-30T05:32:05.000Z",
+        "end": "2026-12-30T06:34:16.819Z"
+      },
+      "viewers": {
+        "peak": 5914,
+        "num": 5914,
+        "active": 3643,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2945,
+        "users": 572
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+      "username": "jkt48_oniel",
+      "slug": "261230123200",
+      "title": "🙌🏻",
+      "image": "https://cdn.idn.app/livestream/ba06ebf69c4e1fc896e3a9bfca009262.webp"
+    },
+    "points": 20557,
+    "total_gifts": 20557,
+    "c_gift": 51392500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/passion/cornelia_vanisa.webp",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
