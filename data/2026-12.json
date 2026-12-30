@@ -39652,5 +39652,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614781798641164",
+    "data_id": "124614781798641164",
+    "slug": "Gracie30Dec2026Part1",
+    "live_id": "ayo-ngobrol-bareng-261230213235",
+    "room_id": 461478,
+    "type": "idn",
+    "created_at": "2026-12-30T16:08:56.475Z",
+    "live_info": {
+      "duration": 5776475,
+      "date": {
+        "start": "2026-12-30T14:32:40.000Z",
+        "end": "2026-12-30T16:08:56.475Z"
+      },
+      "viewers": {
+        "peak": 13899,
+        "num": 13899,
+        "active": 5061,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4312,
+        "users": 528
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "username": "jkt48_gracie",
+      "slug": "ayo-ngobrol-bareng-261230213235",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/44e422f13a12660c885adb6debb5e020.webp"
+    },
+    "points": 7485,
+    "total_gifts": 7485,
+    "c_gift": 18712500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Grace Octaviani",
+      "nickname": "Gracie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/grace_octaviani.webp",
+      "url": "gracie",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
