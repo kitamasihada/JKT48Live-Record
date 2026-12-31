@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24580 live** · Terbaru di atas, pertama di bawah · Diperbarui: 31/12/2026 18.29 WIB
+Total: **24581 live** · Terbaru di atas, pertama di bawah · Diperbarui: 31/12/2026 18.34 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24581</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1de546c8e0cb578a2aa91894cc515e88.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">ak di paris</td><td width="70">31/12 18.30</td><td width="72" align="right">94</td></tr>
 <tr><td width="28" align="right">24580</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7899258bf92e30a6bf90285593258cec.webp" width="56" alt="Eli"></td><td width="56">Eli</td><td width="90">Annyeong</td><td width="70">31/12 15.59</td><td width="72" align="right">9403</td></tr>
 <tr><td width="28" align="right">24579</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ef8b43500446ed018a0ad429c4f263d5.webp" width="56" alt="Lily"></td><td width="56">Lily</td><td width="90">Hii</td><td width="70">31/12 16.18</td><td width="72" align="right">9677</td></tr>
 <tr><td width="28" align="right">24578</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/7e0e2444cb409ea25ca11cc3228e5d94.webp" width="56" alt="Bella"></td><td width="56">Bella</td><td width="90">Hellooo</td><td width="70">31/12 15.29</td><td width="72" align="right">8080</td></tr>
