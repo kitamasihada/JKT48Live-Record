@@ -40852,21 +40852,21 @@
     "live_id": "hai-guys-261231213221",
     "room_id": 461481,
     "type": "idn",
-    "created_at": "2026-12-31T14:59:05.830Z",
+    "created_at": "2026-12-31T15:14:05.874Z",
     "live_info": {
-      "duration": 1596830,
+      "duration": 2496874,
       "date": {
         "start": "2026-12-31T14:32:29.000Z",
-        "end": "2026-12-31T14:59:05.830Z"
+        "end": "2026-12-31T15:14:05.874Z"
       },
       "viewers": {
-        "peak": 10118,
-        "num": 10118,
+        "peak": 14646,
+        "num": 14646,
         "active": 4389,
         "is_excitement": false
       },
       "comments": {
-        "num": 2638,
+        "num": 3375,
         "users": 589
       }
     },
@@ -40877,9 +40877,9 @@
       "title": "hai guys",
       "image": "https://cdn.idn.app/livestream/68af5e24c1b4181f868762dbee58c99b.webp"
     },
-    "points": 932,
-    "total_gifts": 932,
-    "c_gift": 2330000,
+    "points": 988,
+    "total_gifts": 988,
+    "c_gift": 2470000,
     "gift_rate": 2500,
     "member": {
       "name": "Michelle Alexandra",
