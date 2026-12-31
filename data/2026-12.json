@@ -40975,5 +40975,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614811798730237",
+    "data_id": "124614811798730237",
+    "slug": "Michie31Dec2026Part2",
+    "live_id": "hai-guys-261231221704",
+    "room_id": 461481,
+    "type": "idn",
+    "created_at": "2026-12-31T16:16:30.125Z",
+    "live_info": {
+      "duration": 3559125,
+      "date": {
+        "start": "2026-12-31T15:17:11.000Z",
+        "end": "2026-12-31T16:16:30.125Z"
+      },
+      "viewers": {
+        "peak": 15534,
+        "num": 15534,
+        "active": 5569,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3651,
+        "users": 753
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "username": "jkt48_michie",
+      "slug": "hai-guys-261231221704",
+      "title": "hai guys",
+      "image": "https://cdn.idn.app/livestream/181993ad68da9412b937e8df830a7ea2.webp"
+    },
+    "points": 3765,
+    "total_gifts": 3765,
+    "c_gift": 9412500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Alexandra",
+      "nickname": "Michie",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/michelle_alexandra.webp",
+      "url": "michie",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100111798731167",
+    "data_id": "125100111798731167",
+    "slug": "Fritzy31Dec2026Part1",
+    "live_id": "hi-spesial-hehe-261231223238",
+    "room_id": 510011,
+    "type": "idn",
+    "created_at": "2026-12-31T16:17:12.126Z",
+    "live_info": {
+      "duration": 2668126,
+      "date": {
+        "start": "2026-12-31T15:32:44.000Z",
+        "end": "2026-12-31T16:17:12.126Z"
+      },
+      "viewers": {
+        "peak": 8630,
+        "num": 8630,
+        "active": 3705,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3305,
+        "users": 548
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+      "username": "jkt48_fritzy",
+      "slug": "hi-spesial-hehe-261231223238",
+      "title": "hi spesial hehe",
+      "image": "https://cdn.idn.app/livestream/6a400565009634f492dc50851c005dcb.webp"
+    },
+    "points": 7962,
+    "total_gifts": 7962,
+    "c_gift": 19905000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Fritzy Rosmerian",
+      "nickname": "Fritzy",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/fritzy_rosmerian.webp",
+      "url": "fritzy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
