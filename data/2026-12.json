@@ -40476,5 +40476,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100121798708743",
+    "data_id": "125100121798708743",
+    "slug": "Lily31Dec2026Part1",
+    "live_id": "hii-261231161853",
+    "room_id": 510012,
+    "type": "idn",
+    "created_at": "2026-12-31T10:06:40.020Z",
+    "live_info": {
+      "duration": 2863020,
+      "date": {
+        "start": "2026-12-31T09:18:57.000Z",
+        "end": "2026-12-31T10:06:40.020Z"
+      },
+      "viewers": {
+        "peak": 9677,
+        "num": 9677,
+        "active": 4405,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5198,
+        "users": 861
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ERh0u6azjSIB",
+      "username": "jkt48_lily",
+      "slug": "hii-261231161853",
+      "title": "Hii\n\n",
+      "image": "https://cdn.idn.app/livestream/ef8b43500446ed018a0ad429c4f263d5.webp"
+    },
+    "points": 8689,
+    "total_gifts": 8689,
+    "c_gift": 21722500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Hillary Abigail",
+      "nickname": "Lily",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/love/hillary_abigail.webp",
+      "url": "lily",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
