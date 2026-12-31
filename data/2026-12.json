@@ -40614,5 +40614,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725791798716809",
+    "data_id": "125725791798716809",
+    "slug": "Sona31Dec2026Part2",
+    "live_id": "ak-di-paris-261231183318",
+    "room_id": 572579,
+    "type": "idn",
+    "created_at": "2026-12-31T11:39:05.040Z",
+    "live_info": {
+      "duration": 343040,
+      "date": {
+        "start": "2026-12-31T11:33:22.000Z",
+        "end": "2026-12-31T11:39:05.040Z"
+      },
+      "viewers": {
+        "peak": 733,
+        "num": 733,
+        "active": 457,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 344,
+        "users": 110
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+      "username": "jkt48_sona",
+      "slug": "ak-di-paris-261231183318",
+      "title": "ak di paris",
+      "image": "https://cdn.idn.app/livestream/cf9d955696667870f63a39639b929529.webp"
+    },
+    "points": 15,
+    "total_gifts": 15,
+    "c_gift": 37500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Sona Kalyana",
+      "nickname": "Sona",
+      "img_alt": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "img": "https://img.wots48.my.id/uploads/kabesha/jkt48/trainee/sona_kalyana.webp",
+      "url": "sona",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
