@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24591 live** · Terbaru di atas, pertama di bawah · Diperbarui: 31/12/2026 23.19 WIB
+Total: **24592 live** · Terbaru di atas, pertama di bawah · Diperbarui: 31/12/2026 23.23 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24592</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6f345ed2ca73d4fcea80825cdb2ff119.webp" width="56" alt="Jemima"></td><td width="56">Jemima</td><td width="90">Ayo ngobrol bareng!</td><td width="70">31/12 21.52</td><td width="72" align="right">15033</td></tr>
 <tr><td width="28" align="right">24591</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/6a400565009634f492dc50851c005dcb.webp" width="56" alt="Fritzy"></td><td width="56">Fritzy</td><td width="90">hi spesial hehe</td><td width="70">31/12 22.32</td><td width="72" align="right">8630</td></tr>
 <tr><td width="28" align="right">24590</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/181993ad68da9412b937e8df830a7ea2.webp" width="56" alt="Michie"></td><td width="56">Michie</td><td width="90">hai guys</td><td width="70">31/12 22.17</td><td width="72" align="right">15534</td></tr>
 <tr><td width="28" align="right">24589</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/uploads/kabesha/jkt48/love/fiony_<wbr>alveria.webp" width="56" alt="Fiony"></td><td width="56">Fiony</td><td width="90">-</td><td width="70">31/12 21.21</td><td width="72" align="right">11305</td></tr>
