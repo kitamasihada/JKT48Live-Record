@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24606 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 00.59 WIB
+Total: **24607 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 01.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24607</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f2403b22d298271c4685bd62d351c9d2.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">01/01 22.53</td><td width="72" align="right">14308</td></tr>
 <tr><td width="28" align="right">24606</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f0ddd9fcb2fcbbbdd9ef4f0590017709.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">hlo</td><td width="70">01/01 23.13</td><td width="72" align="right">3774</td></tr>
 <tr><td width="28" align="right">24605</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/bdad980ea2b723945f8e575aa58f9728.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">01/01 22.02</td><td width="72" align="right">6588</td></tr>
 <tr><td width="28" align="right">24604</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/Member/Team%20Dream/Shabilqis_<wbr>Naila.jpg" width="56" alt="Nala"></td><td width="56">Nala</td><td width="90">-</td><td width="70">01/01 21.40</td><td width="72" align="right">7586</td></tr>
