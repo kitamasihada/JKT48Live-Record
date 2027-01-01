@@ -90,5 +90,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123181121798795047",
+    "data_id": "123181121798795047",
+    "slug": "Christy01Jan2027Part1",
+    "live_id": "wedeh-270101161712",
+    "room_id": 318112,
+    "type": "idn",
+    "created_at": "2027-01-01T09:57:57.623Z",
+    "live_info": {
+      "duration": 2437623,
+      "date": {
+        "start": "2027-01-01T09:17:20.000Z",
+        "end": "2027-01-01T09:57:57.623Z"
+      },
+      "viewers": {
+        "peak": 17088,
+        "num": 17088,
+        "active": 4614,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2822,
+        "users": 596
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/m1hxktxu0xLI",
+      "username": "jkt48_christy",
+      "slug": "wedeh-270101161712",
+      "title": "Wedeh",
+      "image": "https://cdn.idn.app/livestream/54ce4b3fd8773071309046bf3f5582a2.webp"
+    },
+    "points": 2001,
+    "total_gifts": 2001,
+    "c_gift": 5002500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Angelina Christy",
+      "nickname": "Christy",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Passion/Angelina_Christy.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Passion/Angelina_Christy.jpg",
+      "url": "christy",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
