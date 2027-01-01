@@ -136,5 +136,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182301798795251",
+    "data_id": "123182301798795251",
+    "slug": "Kathrina01Jan2027Part1",
+    "live_id": "jajan-270101162026",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2027-01-01T09:58:57.627Z",
+    "live_info": {
+      "duration": 2304627,
+      "date": {
+        "start": "2027-01-01T09:20:33.000Z",
+        "end": "2027-01-01T09:58:57.627Z"
+      },
+      "viewers": {
+        "peak": 12456,
+        "num": 12456,
+        "active": 3331,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 995,
+        "users": 258
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "jajan-270101162026",
+      "title": "jajan",
+      "image": "https://cdn.idn.app/livestream/023539ed76b2fe396126ee7d0f64e80d.webp"
+    },
+    "points": 812,
+    "total_gifts": 812,
+    "c_gift": 2030000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Passion/Kathrina_Irene.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Passion/Kathrina_Irene.jpg",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
