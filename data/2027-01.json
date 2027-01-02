@@ -589,5 +589,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182331798879666",
+    "data_id": "123182331798879666",
+    "slug": "Marsha02Jan2027Part1",
+    "live_id": "ayo-ngobrol-bareng-270102154731",
+    "room_id": 318233,
+    "type": "idn",
+    "created_at": "2027-01-02T09:51:16.313Z",
+    "live_info": {
+      "duration": 3819313,
+      "date": {
+        "start": "2027-01-02T08:47:37.000Z",
+        "end": "2027-01-02T09:51:16.313Z"
+      },
+      "viewers": {
+        "peak": 15783,
+        "num": 15783,
+        "active": 4880,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2818,
+        "users": 539
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "username": "jkt48_marsha",
+      "slug": "ayo-ngobrol-bareng-270102154731",
+      "title": "Ayo ngobrol bareng!",
+      "image": "https://cdn.idn.app/livestream/1e9baa30644cf03891a648aa4bdcd96d.webp"
+    },
+    "points": 1367,
+    "total_gifts": 1367,
+    "c_gift": 3417500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Marsha Lenathea",
+      "nickname": "Marsha",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Dream/Marsha_Lenathea.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Dream/Marsha_Lenathea.jpg",
+      "url": "marsha",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "123182301798879666",
+    "data_id": "123182301798879666",
+    "slug": "Kathrina02Jan2027Part1",
+    "live_id": "jajan-270102154734",
+    "room_id": 318230,
+    "type": "idn",
+    "created_at": "2027-01-02T09:52:28.319Z",
+    "live_info": {
+      "duration": 3887319,
+      "date": {
+        "start": "2027-01-02T08:47:41.000Z",
+        "end": "2027-01-02T09:52:28.319Z"
+      },
+      "viewers": {
+        "peak": 14310,
+        "num": 14310,
+        "active": 4321,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2830,
+        "users": 492
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "username": "jkt48_kathrina",
+      "slug": "jajan-270102154734",
+      "title": "jajan",
+      "image": "https://cdn.idn.app/livestream/f8f39e1d1e95fc32006d7822ce946dd5.webp"
+    },
+    "points": 1207,
+    "total_gifts": 1207,
+    "c_gift": 3017500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Kathrina Irene",
+      "nickname": "Kathrina",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Passion/Kathrina_Irene.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Passion/Kathrina_Irene.jpg",
+      "url": "kathrina",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
