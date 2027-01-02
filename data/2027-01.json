@@ -681,5 +681,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125099971798883998",
+    "data_id": "125099971798883998",
+    "slug": "Lana02Jan2027Part1",
+    "live_id": "haii-270102165940",
+    "room_id": 509997,
+    "type": "idn",
+    "created_at": "2027-01-02T11:00:46.667Z",
+    "live_info": {
+      "duration": 3661667,
+      "date": {
+        "start": "2027-01-02T09:59:45.000Z",
+        "end": "2027-01-02T11:00:46.667Z"
+      },
+      "viewers": {
+        "peak": 7633,
+        "num": 7633,
+        "active": 4010,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 3659,
+        "users": 619
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/MVoqsMnedwqz",
+      "username": "jkt48_lana",
+      "slug": "haii-270102165940",
+      "title": "Haii",
+      "image": "https://cdn.idn.app/livestream/dd4d377c49e65814a62a62648786a2d0.webp"
+    },
+    "points": 1068,
+    "total_gifts": 1068,
+    "c_gift": 2670000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Aurhel Alana",
+      "nickname": "Lana",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Love/Aurhel_Alana.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Love/Aurhel_Alana.jpg",
+      "url": "lana",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
