@@ -950,5 +950,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "123182181798894889",
+    "data_id": "123182181798894889",
+    "slug": "Oniel02Jan2027Part1",
+    "live_id": "270102200118",
+    "room_id": 318218,
+    "type": "idn",
+    "created_at": "2027-01-02T13:38:17.268Z",
+    "live_info": {
+      "duration": 2214268,
+      "date": {
+        "start": "2027-01-02T13:01:23.000Z",
+        "end": "2027-01-02T13:38:17.268Z"
+      },
+      "viewers": {
+        "peak": 10824,
+        "num": 10824,
+        "active": 2873,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 2941,
+        "users": 405
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+      "username": "jkt48_oniel",
+      "slug": "270102200118",
+      "title": "😁",
+      "image": "https://cdn.idn.app/livestream/706d36cdc42dc26f454464ffed34f62b.webp"
+    },
+    "points": 1248,
+    "total_gifts": 1248,
+    "c_gift": 3120000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Cornelia Vanisa",
+      "nickname": "Oniel",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Passion/Cornelia_Vanisa.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Passion/Cornelia_Vanisa.jpg",
+      "url": "oniel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
