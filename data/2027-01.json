@@ -1502,5 +1502,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470651798903679",
+    "data_id": "125470651798903679",
+    "slug": "Ekin02Jan2027Part1",
+    "live_id": "hai-hai-270102222751",
+    "room_id": 547065,
+    "type": "idn",
+    "created_at": "2027-01-02T17:07:53.932Z",
+    "live_info": {
+      "duration": 5996932,
+      "date": {
+        "start": "2027-01-02T15:27:57.000Z",
+        "end": "2027-01-02T17:07:53.932Z"
+      },
+      "viewers": {
+        "peak": 16747,
+        "num": 16747,
+        "active": 5798,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 17593,
+        "users": 1105
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/3GzmMqHzNnZY",
+      "username": "jkt48_ekin",
+      "slug": "hai-hai-270102222751",
+      "title": "hai hai",
+      "image": "https://cdn.idn.app/livestream/477d5cb72c144bfc723682db22a687e2.webp"
+    },
+    "points": 5171,
+    "total_gifts": 5171,
+    "c_gift": 12927500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jacqueline Immanuela",
+      "nickname": "Ekin",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Love/Jacqueline_Immanuela.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Love/Jacqueline_Immanuela.jpg",
+      "url": "ekin",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
