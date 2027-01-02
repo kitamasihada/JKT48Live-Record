@@ -1272,5 +1272,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125725761798898627",
+    "data_id": "125725761798898627",
+    "slug": "Maxine02Jan2027Part1",
+    "live_id": "baru-270102210337",
+    "room_id": 572576,
+    "type": "idn",
+    "created_at": "2027-01-02T15:42:29.664Z",
+    "live_info": {
+      "duration": 5926664,
+      "date": {
+        "start": "2027-01-02T14:03:43.000Z",
+        "end": "2027-01-02T15:42:29.664Z"
+      },
+      "viewers": {
+        "peak": 11014,
+        "num": 11014,
+        "active": 3482,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6950,
+        "users": 487
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+      "username": "jkt48_maxine",
+      "slug": "baru-270102210337",
+      "title": "baru",
+      "image": "https://cdn.idn.app/livestream/0cdb2baa61104d82f03aaa23f3e6dcbc.webp"
+    },
+    "points": 2135,
+    "total_gifts": 2135,
+    "c_gift": 5337500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Maxine Faye",
+      "nickname": "Maxine",
+      "img_alt": "https://img.wots48.my.id/Member/Trainee/Maxine_Faye.jpg",
+      "img": "https://img.wots48.my.id/Member/Trainee/Maxine_Faye.jpg",
+      "url": "maxine",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125100161798897175",
+    "data_id": "125100161798897175",
+    "slug": "Levi02Jan2027Part1",
+    "live_id": "hai-270102203926",
+    "room_id": 510016,
+    "type": "idn",
+    "created_at": "2027-01-02T15:42:59.668Z",
+    "live_info": {
+      "duration": 7408668,
+      "date": {
+        "start": "2027-01-02T13:39:31.000Z",
+        "end": "2027-01-02T15:42:59.668Z"
+      },
+      "viewers": {
+        "peak": 17094,
+        "num": 17094,
+        "active": 6047,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 6821,
+        "users": 680
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
+      "username": "jkt48_levi",
+      "slug": "hai-270102203926",
+      "title": "hai",
+      "image": "https://cdn.idn.app/livestream/e41323467311b45aba8195778f853bd9.webp"
+    },
+    "points": 902,
+    "total_gifts": 902,
+    "c_gift": 2255000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Michelle Levia",
+      "nickname": "Levi",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Passion/Michelle_Levia.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Passion/Michelle_Levia.jpg",
+      "url": "levi",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]

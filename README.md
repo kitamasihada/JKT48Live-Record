@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24622 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 22.39 WIB
+Total: **24624 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 22.45 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24624</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/e41323467311b45aba8195778f853bd9.webp" width="56" alt="Levi"></td><td width="56">Levi</td><td width="90">hai</td><td width="70">02/01 20.39</td><td width="72" align="right">17094</td></tr>
+<tr><td width="28" align="right">24623</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/0cdb2baa61104d82f03aaa23f3e6dcbc.webp" width="56" alt="Maxine"></td><td width="56">Maxine</td><td width="90">baru</td><td width="70">02/01 21.03</td><td width="72" align="right">11014</td></tr>
 <tr><td width="28" align="right">24622</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ba5a772c8694f3905413229c5bad7966.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">ak di paris</td><td width="70">02/01 20.44</td><td width="72" align="right">11702</td></tr>
 <tr><td width="28" align="right">24621</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ecc5e0de561712523af2ae28d8a043ad.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">yobro</td><td width="70">02/01 21.42</td><td width="72" align="right">4718</td></tr>
 <tr><td width="28" align="right">24620</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/53647c373b75a04b185dab7ac9def453.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">02/01 20.49</td><td width="72" align="right">11385</td></tr>
