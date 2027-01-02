@@ -1594,5 +1594,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125100131798906109",
+    "data_id": "125100131798906109",
+    "slug": "Trisha02Jan2027Part1",
+    "live_id": "haai-270102230821",
+    "room_id": 510013,
+    "type": "idn",
+    "created_at": "2027-01-02T18:38:18.306Z",
+    "live_info": {
+      "duration": 8991306,
+      "date": {
+        "start": "2027-01-02T16:08:27.000Z",
+        "end": "2027-01-02T18:38:18.306Z"
+      },
+      "viewers": {
+        "peak": 20000,
+        "num": 20000,
+        "active": 6308,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 12708,
+        "users": 1177
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/equ1oZqbsyJW",
+      "username": "jkt48_trisha",
+      "slug": "haai-270102230821",
+      "title": "haai",
+      "image": "https://cdn.idn.app/livestream/f10db69789042f019c243526fb6df2de.webp"
+    },
+    "points": 3141,
+    "total_gifts": 3141,
+    "c_gift": 7852500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Jazzlyn Trisha",
+      "nickname": "Trisha",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Love/Jazzlyn_Trisha.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Love/Jazzlyn_Trisha.jpg",
+      "url": "trisha",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
