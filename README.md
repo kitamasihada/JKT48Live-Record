@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24630 live** · Terbaru di atas, pertama di bawah · Diperbarui: 03/01/2027 02.04 WIB
+Total: **24631 live** · Terbaru di atas, pertama di bawah · Diperbarui: 03/01/2027 02.09 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24631</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/3a4ca6ca5b35ac80b5d140c7433cb754.webp" width="56" alt="Erine"></td><td width="56">Erine</td><td width="90">hai</td><td width="70">03/01 00.30</td><td width="72" align="right">12134</td></tr>
 <tr><td width="28" align="right">24630</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f10db69789042f019c243526fb6df2de.webp" width="56" alt="Trisha"></td><td width="56">Trisha</td><td width="90">haai</td><td width="70">02/01 23.08</td><td width="72" align="right">20000</td></tr>
 <tr><td width="28" align="right">24629</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/474748b70d350eaf57a69dad0c9e6f85.webp" width="56" alt="Lily"></td><td width="56">Lily</td><td width="90">Fahsion Centa</td><td width="70">02/01 23.37</td><td width="72" align="right">7609</td></tr>
 <tr><td width="28" align="right">24628</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/477d5cb72c144bfc723682db22a687e2.webp" width="56" alt="Ekin"></td><td width="56">Ekin</td><td width="90">hai hai</td><td width="70">02/01 22.27</td><td width="72" align="right">16747</td></tr>
