@@ -1364,5 +1364,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614791798898405",
+    "data_id": "124614791798898405",
+    "slug": "Greesel02Jan2027Part1",
+    "live_id": "helow-270102205951",
+    "room_id": 461479,
+    "type": "idn",
+    "created_at": "2027-01-02T16:05:29.735Z",
+    "live_info": {
+      "duration": 7531735,
+      "date": {
+        "start": "2027-01-02T13:59:58.000Z",
+        "end": "2027-01-02T16:05:29.735Z"
+      },
+      "viewers": {
+        "peak": 19748,
+        "num": 19748,
+        "active": 6784,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 5781,
+        "users": 732
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+      "username": "jkt48_greesel",
+      "slug": "helow-270102205951",
+      "title": "helow",
+      "image": "https://cdn.idn.app/livestream/c49f475937626da0608e7470da451569.webp"
+    },
+    "points": 18683,
+    "total_gifts": 18683,
+    "c_gift": 46707500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Greesella Adhalia",
+      "nickname": "Greesel",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Dream/Greesella_Adhalia.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Dream/Greesella_Adhalia.jpg",
+      "url": "greesel",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
