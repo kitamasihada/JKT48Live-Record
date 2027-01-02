@@ -858,5 +858,51 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "125470641798891378",
+    "data_id": "125470641798891378",
+    "slug": "Maira02Jan2027Part1",
+    "live_id": "kangen-maira-join-aja-270102190249",
+    "room_id": 547064,
+    "type": "idn",
+    "created_at": "2027-01-02T13:08:29.185Z",
+    "live_info": {
+      "duration": 3932185,
+      "date": {
+        "start": "2027-01-02T12:02:57.000Z",
+        "end": "2027-01-02T13:08:29.185Z"
+      },
+      "viewers": {
+        "peak": 6133,
+        "num": 6133,
+        "active": 2494,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1837,
+        "users": 316
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+      "username": "jkt48_maira",
+      "slug": "kangen-maira-join-aja-270102190249",
+      "title": "Kangen maira?, join aja",
+      "image": "https://cdn.idn.app/livestream/e3bd76e03ae7b3c18968d81f5ba48ce7.webp"
+    },
+    "points": 1495,
+    "total_gifts": 1495,
+    "c_gift": 3737500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Humaira Ramadhani",
+      "nickname": "Maira",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Love/Humaira_Ramadhani.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Love/Humaira_Ramadhani.jpg",
+      "url": "maira",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
