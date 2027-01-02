@@ -1,12 +1,14 @@
 # JKT48 Live History
 
-Total: **24620 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 22.15 WIB
+Total: **24622 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 22.24 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24622</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ba5a772c8694f3905413229c5bad7966.webp" width="56" alt="Sona"></td><td width="56">Sona</td><td width="90">ak di paris</td><td width="70">02/01 20.44</td><td width="72" align="right">11702</td></tr>
+<tr><td width="28" align="right">24621</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/ecc5e0de561712523af2ae28d8a043ad.webp" width="56" alt="Anindya"></td><td width="56">Anindya</td><td width="90">yobro</td><td width="70">02/01 21.42</td><td width="72" align="right">4718</td></tr>
 <tr><td width="28" align="right">24620</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/53647c373b75a04b185dab7ac9def453.webp" width="56" alt="Indah"></td><td width="56">Indah</td><td width="90">Ayo ngobrol bareng!</td><td width="70">02/01 20.49</td><td width="72" align="right">11385</td></tr>
 <tr><td width="28" align="right">24619</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/aeb276c83442d4414356711799243349.webp" width="56" alt="Jazzy"></td><td width="56">Jazzy</td><td width="90">ini jeji</td><td width="70">02/01 20.00</td><td width="72" align="right">13607</td></tr>
 <tr><td width="28" align="right">24618</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/2f3b548b01cf17e81098cce6b062bfcf.webp" width="56" alt="Lulu"></td><td width="56">Lulu</td><td width="90">hi</td><td width="70">02/01 19.47</td><td width="72" align="right">12042</td></tr>

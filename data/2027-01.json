@@ -1180,5 +1180,97 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "124614521798900925",
+    "data_id": "124614521798900925",
+    "slug": "Anindya02Jan2027Part1",
+    "live_id": "yobro-270102214156",
+    "room_id": 461452,
+    "type": "idn",
+    "created_at": "2027-01-02T15:22:59.601Z",
+    "live_info": {
+      "duration": 2456601,
+      "date": {
+        "start": "2027-01-02T14:42:03.000Z",
+        "end": "2027-01-02T15:22:59.601Z"
+      },
+      "viewers": {
+        "peak": 4718,
+        "num": 4718,
+        "active": 2309,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 1185,
+        "users": 240
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
+      "username": "jkt48_anindya",
+      "slug": "yobro-270102214156",
+      "title": "yobro",
+      "image": "https://cdn.idn.app/livestream/ecc5e0de561712523af2ae28d8a043ad.webp"
+    },
+    "points": 1505,
+    "total_gifts": 1505,
+    "c_gift": 3762500,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Anindya Ramadhani",
+      "nickname": "Anindya",
+      "img_alt": "https://img.wots48.my.id/Member/Team%20Love/Anindya_Ramadhani.jpg",
+      "img": "https://img.wots48.my.id/Member/Team%20Love/Anindya_Ramadhani.jpg",
+      "url": "anindya",
+      "is_graduate": false,
+      "is_official": false
+    }
+  },
+  {
+    "_id": "125725791798897505",
+    "data_id": "125725791798897505",
+    "slug": "Sona02Jan2027Part1",
+    "live_id": "ak-di-paris-270102204451",
+    "room_id": 572579,
+    "type": "idn",
+    "created_at": "2027-01-02T15:23:23.603Z",
+    "live_info": {
+      "duration": 5905603,
+      "date": {
+        "start": "2027-01-02T13:44:58.000Z",
+        "end": "2027-01-02T15:23:23.603Z"
+      },
+      "viewers": {
+        "peak": 11702,
+        "num": 11702,
+        "active": 3516,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 4411,
+        "users": 399
+      }
+    },
+    "idn": {
+      "id": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+      "username": "jkt48_sona",
+      "slug": "ak-di-paris-270102204451",
+      "title": "ak di paris",
+      "image": "https://cdn.idn.app/livestream/ba5a772c8694f3905413229c5bad7966.webp"
+    },
+    "points": 874,
+    "total_gifts": 874,
+    "c_gift": 2185000,
+    "gift_rate": 2500,
+    "member": {
+      "name": "Sona Kalyana",
+      "nickname": "Sona",
+      "img_alt": "https://img.wots48.my.id/Member/Trainee/Sona_Kalyana.jpg",
+      "img": "https://img.wots48.my.id/Member/Trainee/Sona_Kalyana.jpg",
+      "url": "sona",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
