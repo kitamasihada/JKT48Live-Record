@@ -1,12 +1,13 @@
 # JKT48 Live History
 
-Total: **24610 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 18.59 WIB
+Total: **24611 live** · Terbaru di atas, pertama di bawah · Diperbarui: 02/01/2027 19.04 WIB
 
 Semua waktu pada tabel menggunakan WIB.
 
 <table width="100%">
 <thead><tr><th width="32" align="right">No</th><th width="52">Platform</th><th width="62" align="center">Thumbnail</th><th width="70">Member</th><th width="125">Judul</th><th width="88">Waktu</th><th width="96" align="right">Jumlah penonton</th></tr></thead>
 <tbody>
+<tr><td width="28" align="right">24611</td><td width="44">SHOWROOM</td><td width="60" align="center"><img src="https://img.wots48.my.id/Member/Trainee/Afera_<wbr>Thalia.jpg" width="56" alt="Fera"></td><td width="56">Fera</td><td width="90">-</td><td width="70">02/01 18.59</td><td width="72" align="right">282</td></tr>
 <tr><td width="28" align="right">24610</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/dd4d377c49e65814a62a62648786a2d0.webp" width="56" alt="Lana"></td><td width="56">Lana</td><td width="90">Haii</td><td width="70">02/01 16.59</td><td width="72" align="right">7633</td></tr>
 <tr><td width="28" align="right">24609</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/f8f39e1d1e95fc32006d7822ce946dd5.webp" width="56" alt="Kathrina"></td><td width="56">Kathrina</td><td width="90">jajan</td><td width="70">02/01 15.47</td><td width="72" align="right">14310</td></tr>
 <tr><td width="28" align="right">24608</td><td width="44">IDN</td><td width="60" align="center"><img src="https://cdn.idn.app/livestream/1e9baa30644cf03891a648aa4bdcd96d.webp" width="56" alt="Marsha"></td><td width="56">Marsha</td><td width="90">Ayo ngobrol bareng!</td><td width="70">02/01 15.47</td><td width="72" align="right">15783</td></tr>

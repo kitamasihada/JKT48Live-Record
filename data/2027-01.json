@@ -727,5 +727,44 @@
       "is_graduate": false,
       "is_official": false
     }
+  },
+  {
+    "_id": "115725891798891186",
+    "data_id": "115725891798891186",
+    "slug": "Fera02Jan2027Part1",
+    "live_id": "sr_572589_1798891163",
+    "room_id": 572589,
+    "type": "showroom",
+    "created_at": "2027-01-02T12:02:46.950Z",
+    "live_info": {
+      "duration": 203950,
+      "date": {
+        "start": "2027-01-02T11:59:23.000Z",
+        "end": "2027-01-02T12:02:46.950Z"
+      },
+      "viewers": {
+        "peak": 282,
+        "num": 282,
+        "active": 282,
+        "is_excitement": false
+      },
+      "comments": {
+        "num": 100,
+        "users": 50
+      }
+    },
+    "points": 1191,
+    "total_gifts": 1191,
+    "c_gift": 136084,
+    "gift_rate": 114.26,
+    "member": {
+      "name": "Afera Thalia",
+      "nickname": "Fera",
+      "img_alt": "https://img.wots48.my.id/Member/Trainee/Afera_Thalia.jpg",
+      "img": "https://img.wots48.my.id/Member/Trainee/Afera_Thalia.jpg",
+      "url": "fera",
+      "is_graduate": false,
+      "is_official": false
+    }
   }
 ]
